@@ -403,3 +403,8 @@ class _GameScreenState extends State<GameScreen>
                 color: kNeonCyan,
                 fontSize: 34,
                 fontWeight: FontWeight.w900,
+              ),
+            ),
+            const SizedBox(height: 20),
+            const Text(
+              'TAP TO RESTART',
