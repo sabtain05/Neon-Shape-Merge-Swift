@@ -28,3 +28,8 @@ final class PhysicsEngine: ObservableObject {
 
     var activeDaySeed: Int = utcDateSeed()
     var rng = Xoshiro128()
+    var callbacks: EngineCallbacks
+
+    var orbs: [Orb] = []
+    var particles: [Particle] = []
+    var shockwaves: [Shockwave] = []
