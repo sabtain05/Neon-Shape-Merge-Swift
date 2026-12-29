@@ -248,3 +248,8 @@ class _GameScreenState extends State<GameScreen>
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 child: LayoutBuilder(
                   builder: (context, constraints) {
+                    final Size playSize = Size(
+                      constraints.maxWidth,
+                      constraints.maxHeight,
+                    );
+                    return Stack(
