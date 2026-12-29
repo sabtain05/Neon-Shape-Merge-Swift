@@ -158,3 +158,8 @@ class GameCanvasPainter extends CustomPainter {
         linePaint,
       );
     }
+  }
+
+  void _drawGhostAim(Canvas canvas) {
+    if (engine.phase != GamePhase.playing || engine.dropTimer > 0.0) return;
+    final double r = kLevelRadii[engine.currentLevel];
