@@ -13,3 +13,8 @@ class Orb {
   bool dead;
   bool armed;
   double scaleAnim;
+  double angle;
+  double angVel;
+  double squash;
+  double flash;
+
