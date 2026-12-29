@@ -503,3 +503,8 @@ final class PhysicsEngine: ObservableObject {
                   let vx = Double(f[2]), let vy = Double(f[3]),
                   let lvl = Int(f[4]), let ang = Double(f[5]),
                   let angV = Double(f[6]), let armedInt = Int(f[7]),
+                  (0..<10).contains(lvl) else { continue }
+            let r = GameConstants.levelRadii[lvl]
+            loaded.append(
+                Orb(
+                    x: rx, y: ry, vx: vx, vy: vy,
