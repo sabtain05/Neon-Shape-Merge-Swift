@@ -8,3 +8,8 @@ struct NameModalView: View {
 
     var body: some View {
         ZStack {
+            Color.black.opacity(0.78)
+                .ignoresSafeArea()
+
+            VStack(spacing: 14) {
+                Text("NEON NETWORK")
