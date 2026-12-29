@@ -93,3 +93,8 @@ class NetworkService {
     onUpdate?.call();
 
     final int nowMs = DateTime.now().millisecondsSinceEpoch;
+    await _requestJson(
+      'PUT',
+      '$kFirebaseDbUrl/players/$playerId.json',
+      {'name': username, 'time': nowMs},
+    );
