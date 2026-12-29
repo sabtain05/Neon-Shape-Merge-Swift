@@ -223,3 +223,8 @@ final class PhysicsEngine: ObservableObject {
                     }
                 }
             }
+        }
+
+        if hitRedLine {
+            triggerGameOver()
+            return
