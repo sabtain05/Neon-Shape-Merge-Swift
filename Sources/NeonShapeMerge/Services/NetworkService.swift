@@ -173,3 +173,8 @@ final class NetworkService: ObservableObject {
         let now = Date()
         let msg = tier >= 10
             ? "\(username) hit SUPERNOVA!"
+            : "\(username) forged Tier \(tier)!"
+        let diff = now.timeIntervalSince(lastTicker)
+        guard diff >= 5.0, !(msg == lastTickerMsg && diff < 30.0) else { return }
+        lastTicker = now
+        lastTickerMsg = msg
