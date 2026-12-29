@@ -48,3 +48,8 @@ class PhysicsEngine {
   int holdLevel = -1;
   int maxTierReached = 0;
 
+  double hoverX = kBoxWidth * 0.5;
+  double dropTimer = 0.0;
+  double hitstopTimer = 0.0;
+  int score = 0;
+  int highScoreClassic = 0;
