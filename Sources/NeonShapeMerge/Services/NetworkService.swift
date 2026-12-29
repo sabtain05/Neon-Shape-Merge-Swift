@@ -238,3 +238,8 @@ final class NetworkService: ObservableObject {
         urlString: String,
         body: [String: Any]? = nil
     ) async -> Any? {
+        guard let url = URL(string: urlString) else { return nil }
+        var req = URLRequest(url: url)
+        req.httpMethod = method
+        req.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        if let body {
