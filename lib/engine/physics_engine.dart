@@ -498,3 +498,8 @@ class PhysicsEngine {
               x: m.x,
               y: m.y,
               text: 'SUPERNOVA! +10000',
+              color: const Color(0xFFFFFFFF),
+              life: 1.2,
+              maxLife: 1.2,
+            ),
+          );
