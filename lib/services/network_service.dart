@@ -28,3 +28,8 @@ class NetworkService {
   String playerId = '';
   String username = '';
   int totalPlayers = 0;
+  List<LeaderboardEntry> classicBoard = const [];
+  List<LeaderboardEntry> dailyBoard = const [];
+  List<String> ticker = const [];
+
+  int _bestSubmittedClassic = 0;
