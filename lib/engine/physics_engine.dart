@@ -53,3 +53,8 @@ class PhysicsEngine {
   double hitstopTimer = 0.0;
   int score = 0;
   int highScoreClassic = 0;
+  int highScoreDaily = 0;
+  int combo = 0;
+  double comboTimer = 0.0;
+  double dangerGlow = 0.0;
+  double screenShake = 0.0;
