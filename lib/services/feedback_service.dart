@@ -28,3 +28,8 @@ class FeedbackService {
   void playSwap() {
     if (_muted) return;
     HapticFeedback.selectionClick();
+  }
+
+  void playCollision(double speed, int level) {
+    if (_muted || speed < 110.0) return;
+    final DateTime now = DateTime.now();
