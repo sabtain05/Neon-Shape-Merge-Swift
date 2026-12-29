@@ -538,3 +538,8 @@ class PhysicsEngine {
 
   void _spawnShockwave(double x, double y, double maxR, Color color, double life) {
     shockwaves.add(
+      Shockwave(
+        x: x,
+        y: y,
+        radius: 12.0,
+        maxRadius: maxR,
