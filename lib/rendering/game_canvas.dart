@@ -38,3 +38,8 @@ class GameCanvasPainter extends CustomPainter {
     );
     canvas.save();
     canvas.clipRRect(boxRRect);
+
+    _drawReactiveCyberGrid(canvas);
+    _drawDangerLine(canvas);
+    _drawGhostAim(canvas);
+
