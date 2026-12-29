@@ -38,3 +38,8 @@ class StorageService {
     if (raw == null) return fallback;
     return raw == '1' || raw == 'true';
   }
+
+  Future<void> setString(String key, String value) async {
+    _cache[key] = value;
+    await _flush();
+  }
