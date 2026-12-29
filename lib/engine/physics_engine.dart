@@ -108,3 +108,8 @@ class PhysicsEngine {
     callbacks.onSwap?.call();
     if (holdLevel < 0) {
       holdLevel = currentLevel;
+      advanceQueue();
+    } else {
+      final int retrieved = holdLevel;
+      holdLevel = -1;
+      queuedAfterNext = nextLevel;
