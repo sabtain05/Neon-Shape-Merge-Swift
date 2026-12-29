@@ -18,3 +18,8 @@ final class AudioHapticService: ObservableObject {
     private let selectionFeedback = UISelectionFeedbackGenerator()
 
     init(storage: StorageService) {
+        self.storage = storage
+        self.isMuted = storage.bool(forKey: "neon_muted", fallback: false)
+    }
+
+    func toggleMute() {
