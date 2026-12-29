@@ -353,3 +353,8 @@ class PhysicsEngine {
         for (int j = i + 1; j < orbs.length; j++) {
           final Orb b = orbs[j];
           if (b.dead) continue;
+
+          final double dx = b.x - a.x;
+          final double dy = b.y - a.y;
+          final double dist2 = dx * dx + dy * dy;
+          final double rSum = a.radius + b.radius;
