@@ -23,3 +23,8 @@ enum OrbRenderer {
             layer.translateBy(x: center.x, y: center.y)
             layer.scaleBy(x: sqX, y: sqY)
 
+            let haloRect = CGRect(x: -sr * 1.12, y: -sr * 1.12, width: sr * 2.24, height: sr * 2.24)
+            layer.drawLayer { halo in
+                halo.addFilter(.blur(radius: sr * 0.36))
+                halo.fill(
+                    Path(ellipseIn: haloRect),
