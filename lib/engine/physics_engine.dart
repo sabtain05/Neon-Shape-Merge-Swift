@@ -283,3 +283,8 @@ class PhysicsEngine {
       t.y -= 36.0 * dt;
       t.life -= dt;
     }
+    floatingTexts.removeWhere((t) => t.life <= 0.0);
+  }
+
+  void stepPhysics(double dt) {
+    final double sdt = dt / kSubsteps;
