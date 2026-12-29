@@ -103,3 +103,8 @@ class _GameScreenState extends State<GameScreen>
     final bool hasName = await _network.initProfile();
     _network.startPolling();
     if (!mounted) return;
+    setState(() => _ready = true);
+    if (!hasName && mounted) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(_openNameModal(isEdit: false));
+      });
