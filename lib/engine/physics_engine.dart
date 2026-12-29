@@ -603,3 +603,8 @@ class PhysicsEngine {
             vx: vx,
             vy: vy,
             level: lvl,
+            radius: r,
+            mass: r * r,
+            armed: armedInt != 0,
+            scaleAnim: 1.0,
+            angle: ang,
