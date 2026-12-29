@@ -518,3 +518,8 @@ class PhysicsEngine {
 
   void _spawnParticles(double x, double y, Color color, int count, double speedScale) {
     for (int i = 0; i < count; i++) {
+      final double ang = _vfxRng.nextDouble() * math.pi * 2.0;
+      final double spd = (70.0 + _vfxRng.nextDouble() * 190.0) * speedScale;
+      final double life = 0.45 + _vfxRng.nextDouble() * 0.50;
+      particles.add(
+        Particle(
