@@ -303,3 +303,8 @@ class _MiniOrbPainter extends CustomPainter {
       level: level,
       angle: angle,
       alpha: alpha,
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant _MiniOrbPainter oldDelegate) =>
