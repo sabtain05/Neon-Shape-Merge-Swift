@@ -218,3 +218,8 @@ class PhysicsEngine {
     } else {
       _accumulator += clampedDt;
       while (_accumulator >= kFixedDt) {
+        stepPhysics(kFixedDt);
+        _accumulator -= kFixedDt;
+      }
+    }
+
