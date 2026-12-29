@@ -118,3 +118,8 @@ struct GameCanvasView: View {
             )
         }
     }
+
+    private func drawDangerLine(in context: inout GraphicsContext) {
+        let alpha = 0.5 + 0.45 * sin(engine.elapsedTime * (4.0 + engine.dangerGlow * 10.0))
+        var path = Path()
+        var x = 0.0
