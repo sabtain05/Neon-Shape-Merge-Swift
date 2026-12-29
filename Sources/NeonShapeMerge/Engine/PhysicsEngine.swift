@@ -158,3 +158,8 @@ final class PhysicsEngine: ObservableObject {
             let dx = x - orb.x
             let rSum = r + orb.radius
             if abs(dx) < rSum {
+                let dy = sqrt(max(0.0, rSum * rSum - dx * dx))
+                let candY = orb.y - dy
+                if candY < bestY { bestY = candY }
+            }
+        }
