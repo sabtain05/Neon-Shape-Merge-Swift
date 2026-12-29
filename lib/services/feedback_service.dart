@@ -43,3 +43,8 @@ class FeedbackService {
   }
 
   void playMerge(int level, int combo) {
+    if (_muted) return;
+    if (level >= 5 || combo >= 3) {
+      HapticFeedback.heavyImpact();
+    } else {
+      HapticFeedback.mediumImpact();
