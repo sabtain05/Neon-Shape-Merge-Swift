@@ -18,3 +18,8 @@ class GlobalNetworkPanel extends StatelessWidget {
     required this.board,
     required this.ticker,
   });
+
+  @override
+  Widget build(BuildContext context) {
+    final Color modeCol = isDailyMode ? kNeonGold : kNeonCyan;
+    return Container(
