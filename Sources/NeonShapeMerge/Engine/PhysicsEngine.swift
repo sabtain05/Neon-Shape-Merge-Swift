@@ -378,3 +378,8 @@ final class PhysicsEngine: ObservableObject {
                             if imp > 85.0 {
                                 let sq = min(0.22, imp / 1450.0)
                                 orbs[i].squash = max(orbs[i].squash, sq)
+                                orbs[j].squash = max(orbs[j].squash, sq)
+                                if imp > maxImpact {
+                                    maxImpact = imp
+                                    maxImpactLvl = max(orbs[i].level, orbs[j].level)
+                                }
