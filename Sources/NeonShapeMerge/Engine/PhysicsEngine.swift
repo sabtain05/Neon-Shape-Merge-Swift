@@ -528,3 +528,7 @@ final class PhysicsEngine: ObservableObject {
         for i in 0..<4 {
             rng.state[i] = UInt32(parts[7 + i]) ?? 0
         }
+        phase = .playing
+        return true
+    }
+}
