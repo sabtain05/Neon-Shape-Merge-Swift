@@ -298,3 +298,8 @@ final class PhysicsEngine: ObservableObject {
 
                 if orbs[i].y + orbs[i].radius > GameConstants.boxHeight {
                     let imp = abs(orbs[i].vy)
+                    orbs[i].y = GameConstants.boxHeight - orbs[i].radius
+                    orbs[i].vy *= -GameConstants.restitution
+                    orbs[i].vx *= GameConstants.friction
+                    orbs[i].armed = true
+                    let targetAng = orbs[i].vx / max(orbs[i].radius, 12.0)
