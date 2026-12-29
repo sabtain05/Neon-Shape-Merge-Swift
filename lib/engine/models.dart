@@ -68,3 +68,8 @@ class Shockwave {
   double maxLife;
 
   Shockwave({
+    required this.x,
+    required this.y,
+    required this.radius,
+    required this.maxRadius,
+    required this.color,
