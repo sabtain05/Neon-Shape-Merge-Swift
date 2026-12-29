@@ -238,3 +238,8 @@ final class PhysicsEngine: ObservableObject {
     private func updateVfx(dt: Double) {
         let drag = exp(-2.6 * dt)
         for i in particles.indices {
+            particles[i].vx *= drag
+            particles[i].vy *= drag
+            particles[i].x += particles[i].vx * dt
+            particles[i].y += particles[i].vy * dt
+            particles[i].life -= dt
