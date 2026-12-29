@@ -108,3 +108,8 @@ struct PillButton: View {
     }
 }
 
+struct SlotBox: View {
+    let label: String
+    let borderColor: Color
+    let orbLevel: Int
+    let angle: Double
