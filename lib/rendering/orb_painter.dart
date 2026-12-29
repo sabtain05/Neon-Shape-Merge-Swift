@@ -108,3 +108,8 @@ void _drawTierGlyph(
     case 2:
       _drawPolygon(canvas, r * 0.38, 3, stroke);
     case 3:
+      _drawPolygon(canvas, r * 0.40, 4, stroke);
+    case 4:
+      _drawPolygon(canvas, r * 0.42, 5, stroke);
+    case 5:
+      _drawPolygon(canvas, r * 0.44, 6, stroke);
