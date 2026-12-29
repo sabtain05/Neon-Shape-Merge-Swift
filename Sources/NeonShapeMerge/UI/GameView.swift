@@ -253,3 +253,8 @@ final class GameController: ObservableObject {
     private func loadScores() {
         engine.highScoreClassic = storage.int(forKey: "neon_high_classic")
         engine.highScoreDaily = storage.int(forKey: "neon_high_daily_\(utcDateSeed())")
+    }
+
+    private func saveScores() {
+        storage.set(engine.highScoreClassic, forKey: "neon_high_classic")
+        storage.set(engine.highScoreDaily, forKey: "neon_high_daily_\(engine.activeDaySeed)")
