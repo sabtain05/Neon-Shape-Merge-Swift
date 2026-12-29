@@ -108,3 +108,8 @@ class GameCanvasPainter extends CustomPainter {
     for (int j = 1; j < rows; j++) {
       final double y = j * cellH;
       canvas.drawLine(Offset(0, y), Offset(kBoxWidth, y), gridPaint);
+    }
+
+    final int waveCount = math.min(4, engine.shockwaves.length);
+    for (int i = 0; i < waveCount; i++) {
+      final Shockwave sw = engine.shockwaves[engine.shockwaves.length - 1 - i];
