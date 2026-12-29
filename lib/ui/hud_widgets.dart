@@ -238,3 +238,8 @@ class _SlotBox extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
+              label,
+              style: TextStyle(
+                color: borderColor,
+                fontSize: 9,
+                fontWeight: FontWeight.w800,
