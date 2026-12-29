@@ -183,3 +183,8 @@ final class PhysicsEngine: ObservableObject {
     func update(dt: Double) {
         let clampedDt = min(max(dt, 0.0), 0.1)
         elapsedTime += clampedDt
+        guard phase == .playing else { return }
+
+        if screenShake > 0 { screenShake = max(0, screenShake - clampedDt * 55.0) }
+        if comboTimer > 0 {
+            comboTimer -= clampedDt
