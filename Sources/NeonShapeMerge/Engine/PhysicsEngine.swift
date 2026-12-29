@@ -163,3 +163,8 @@ final class PhysicsEngine: ObservableObject {
                 if candY < bestY { bestY = candY }
             }
         }
+        return min(max(bestY, GameConstants.spawnOffsetY), GameConstants.boxHeight - r)
+    }
+
+    func triggerGameOver() {
+        guard phase != .gameOver else { return }
