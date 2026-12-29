@@ -248,3 +248,8 @@ class _SlotBox extends StatelessWidget {
             const SizedBox(height: 3),
             if (orbLevel >= 0)
               MiniOrbWidget(
+                level: orbLevel,
+                radius: 13.0,
+                angle: angle,
+              )
+            else
