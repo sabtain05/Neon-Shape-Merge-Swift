@@ -463,3 +463,8 @@ final class PhysicsEngine: ObservableObject {
             particles.append(
                 Particle(
                     x: x, y: y,
+                    vx: cos(ang) * spd, vy: sin(ang) * spd,
+                    color: color, life: life, maxLife: life,
+                    radius: Double.random(in: 3...7)
+                )
+            )
