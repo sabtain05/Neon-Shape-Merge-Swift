@@ -28,3 +28,8 @@ Future<void> main() async {
       systemNavigationBarIconBrightness: Brightness.light,
     ),
   );
+  runApp(const NeonShapeMergeApp());
+}
+
+class NeonShapeMergeApp extends StatelessWidget {
+  const NeonShapeMergeApp({super.key});
