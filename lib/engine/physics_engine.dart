@@ -148,3 +148,8 @@ class PhysicsEngine {
     if (phase != GamePhase.playing || dropTimer > 0.0) return false;
     final double r = kLevelRadii[currentLevel];
     final double clampedX = hoverX.clamp(r + 5.0, kBoxWidth - r - 5.0);
+    orbs.add(
+      Orb(
+        x: clampedX,
+        y: kSpawnOffsetY,
+        level: currentLevel,
