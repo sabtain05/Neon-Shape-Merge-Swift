@@ -48,3 +48,4 @@ func utcDateSeed(date: Date = Date()) -> Int {
     let m = comps.month ?? 1
     let d = comps.day ?? 1
     return y * 10000 + m * 100 + d
+}
