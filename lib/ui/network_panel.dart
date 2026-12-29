@@ -128,3 +128,8 @@ class GlobalNetworkPanel extends StatelessWidget {
           ),
           const SizedBox(height: 4),
           Text(
+            'A Sabtain Ali production',
+            style: TextStyle(
+              color: Colors.white.withValues(alpha: 0.42),
+              fontSize: 10,
+              fontWeight: FontWeight.w500,
