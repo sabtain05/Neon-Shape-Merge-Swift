@@ -23,3 +23,8 @@ final class PhysicsEngine: ObservableObject {
     @Published var currentLevel: Int = 0
     @Published var nextLevel: Int = 0
     @Published var holdLevel: Int = -1
+    @Published var maxTierReached: Int = 0
+    @Published var elapsedTime: Double = 0
+
+    var activeDaySeed: Int = utcDateSeed()
+    var rng = Xoshiro128()
