@@ -168,3 +168,8 @@ final class PhysicsEngine: ObservableObject {
 
     func triggerGameOver() {
         guard phase != .gameOver else { return }
+        phase = .gameOver
+        dangerGlow = 1.0
+        screenShake = 14.0
+        callbacks.onGameOver?()
+        if score > activeHighScore {
