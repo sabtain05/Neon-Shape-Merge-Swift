@@ -143,3 +143,8 @@ class PhysicsEngine {
     hoverX = kBoxWidth * 0.5;
     callbacks.onBoardChanged?.call();
   }
+
+  bool dropCurrentOrb() {
+    if (phase != GamePhase.playing || dropTimer > 0.0) return false;
+    final double r = kLevelRadii[currentLevel];
+    final double clampedX = hoverX.clamp(r + 5.0, kBoxWidth - r - 5.0);
