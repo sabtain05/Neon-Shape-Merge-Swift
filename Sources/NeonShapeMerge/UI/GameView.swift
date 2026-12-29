@@ -268,3 +268,8 @@ final class GameController: ObservableObject {
     private func loadBoardState() {
         if let saved = storage.string(forKey: boardKey(daily: engine.isDailyMode)),
            engine.deserializeBoard(saved) {
+            return
+        }
+        engine.phase = .title
+    }
+}
