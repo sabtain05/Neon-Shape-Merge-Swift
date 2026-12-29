@@ -218,3 +218,8 @@ final class NetworkService: ObservableObject {
         return Array(entries.prefix(10))
     }
 
+    nonisolated static func parseTickerData(_ data: [String: Any]) -> [String] {
+        var items: [(Int, String)] = []
+        for value in data.values {
+            guard let dict = value as? [String: Any] else { continue }
+            let raw = (dict["text"] as? String) ?? ""
