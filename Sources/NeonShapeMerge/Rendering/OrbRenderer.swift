@@ -33,3 +33,8 @@ enum OrbRenderer {
             }
 
             let bodyRect = CGRect(x: -sr, y: -sr, width: sr * 2, height: sr * 2)
+            let bodyGradient = Gradient(stops: [
+                .init(color: Color(red: 10 / 255, green: 15 / 255, blue: 33 / 255).opacity(alpha), location: 0.0),
+                .init(color: baseCol.opacity(0.48 * alpha), location: 0.72),
+                .init(color: baseCol.opacity(0.95 * alpha), location: 1.0)
+            ])
