@@ -43,3 +43,8 @@ class NeonShapeMergeApp extends StatelessWidget {
         scaffoldBackgroundColor: kBgColor,
         colorScheme: const ColorScheme.dark(
           primary: kNeonCyan,
+          secondary: kNeonGold,
+          surface: kPanelBg,
+        ),
+      ),
+      home: const GameScreen(),
