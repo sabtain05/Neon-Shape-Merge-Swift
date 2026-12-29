@@ -98,3 +98,8 @@ class PhysicsEngine {
       nextLevel = queuedAfterNext;
       queuedAfterNext = -1;
     } else {
+      nextLevel = rng.nextInt(0, 4);
+    }
+    setAimX(hoverX);
+  }
+
