@@ -73,3 +73,8 @@ struct TopHudBar: View {
             Text("RIVAL: +\(rival.pointsNeeded) to pass \(name)")
                 .font(.system(size: 10, weight: .bold))
                 .foregroundColor(GameConstants.neonGold)
+                .lineLimit(1)
+        } else if rival.isRankOne {
+            Text("RANK #1 IN ARENA!")
+                .font(.system(size: 10, weight: .bold))
+                .foregroundColor(GameConstants.neonCyan)
