@@ -358,3 +358,8 @@ class _GameScreenState extends State<GameScreen>
                 fontSize: 18,
                 fontWeight: FontWeight.w800,
                 letterSpacing: 1.2,
+              ),
+            ),
+          ],
+        ),
+      ),
