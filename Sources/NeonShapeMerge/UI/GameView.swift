@@ -13,3 +13,8 @@ public struct GameView: View {
             GameConstants.bgColor
                 .ignoresSafeArea()
 
+            VStack(spacing: 0) {
+                TopHudBar(
+                    score: controller.engine.score,
+                    highScore: controller.engine.activeHighScore,
+                    rival: controller.network.computeNextRival(
