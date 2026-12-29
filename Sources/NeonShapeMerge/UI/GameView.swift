@@ -28,3 +28,8 @@ public struct GameView: View {
                     elapsedTime: controller.engine.elapsedTime,
                     onToggleMode: { controller.switchMode() },
                     onToggleMute: { controller.audio.toggleMute() },
+                    onRestart: { controller.restart() },
+                    onOpenName: {
+                        nameInput = controller.network.username
+                        nameModalIsEdit = true
+                        showNameModal = true
