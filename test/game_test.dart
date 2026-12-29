@@ -93,3 +93,8 @@ void main() {
         vx: 12,
         vy: -40,
         level: 2,
+        radius: kLevelRadii[2],
+        mass: kLevelRadii[2] * kLevelRadii[2],
+        armed: true,
+        scaleAnim: 1.0,
+      ),
