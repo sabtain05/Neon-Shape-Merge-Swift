@@ -18,3 +18,8 @@ class EngineCallbacks {
 
   const EngineCallbacks({
     this.onDrop,
+    this.onSwap,
+    this.onCollision,
+    this.onMerge,
+    this.onSupernova,
+    this.onGameOver,
