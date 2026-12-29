@@ -123,3 +123,8 @@ public struct GameView: View {
                     .font(.system(size: 12, weight: .semibold))
                     .foregroundColor(.white.opacity(0.72))
                     .tracking(1.0)
+                Text("TAP TO START")
+                    .font(.system(size: 18, weight: .heavy))
+                    .foregroundColor(.white)
+                    .padding(.top, 6)
+            }
