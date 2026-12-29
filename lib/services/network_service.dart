@@ -223,3 +223,8 @@ class NetworkService {
     for (final entry in data.entries) {
       final dynamic v = entry.value;
       if (v is! Map<String, dynamic>) continue;
+      final String rawName = (v['name'] ?? 'Anon').toString();
+      final String name =
+          rawName.length > 15 ? rawName.substring(0, 15) : rawName;
+      final int sc = (v['score'] is num) ? (v['score'] as num).toInt() : 0;
+      if (sc > 0 && sc <= 500000) {
