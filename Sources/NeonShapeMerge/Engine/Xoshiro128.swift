@@ -28,3 +28,8 @@ struct Xoshiro128 {
         state[2] ^= state[0]
         state[3] ^= state[1]
         state[1] ^= state[2]
+        state[0] ^= state[3]
+        state[2] ^= t
+        state[3] = Self.rotl(state[3], 11)
+        return res
+    }
