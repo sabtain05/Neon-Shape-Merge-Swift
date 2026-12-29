@@ -213,3 +213,8 @@ class NetworkService {
       }
     }
     if (currentScore > 0 && board.isNotEmpty) {
+      return const RivalInfo(isRankOne: true);
+    }
+    return const RivalInfo();
+  }
+
