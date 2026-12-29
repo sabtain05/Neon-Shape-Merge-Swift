@@ -173,3 +173,8 @@ class NetworkService {
       'time': now.millisecondsSinceEpoch,
     });
     if (res != null) {
+      if (isDaily) {
+        _bestSubmittedDaily = math.max(_bestSubmittedDaily, score);
+      } else {
+        _bestSubmittedClassic = math.max(_bestSubmittedClassic, score);
+      }
