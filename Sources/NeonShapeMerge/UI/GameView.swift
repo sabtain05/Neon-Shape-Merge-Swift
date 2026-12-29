@@ -198,3 +198,8 @@ final class GameController: ObservableObject {
                 self?.saveScores()
                 Task { await self?.network.submitScore(isDaily: isDaily, score: score) }
             },
+            onHighTierMerge: { [weak netService] tier in
+                Task { await netService?.pushMergeTicker(tier: tier) }
+            },
+            onBoardChanged: { [weak self] in
+                self?.saveBoardState()
