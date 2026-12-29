@@ -168,3 +168,8 @@ class NetworkService {
         : '/leaderboard_classic/$playerId.json';
 
     final dynamic res = await _requestJson('PUT', '$kFirebaseDbUrl$path', {
+      'name': username,
+      'score': score,
+      'time': now.millisecondsSinceEpoch,
+    });
+    if (res != null) {
