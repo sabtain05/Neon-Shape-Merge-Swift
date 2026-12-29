@@ -148,3 +148,4 @@ final class AudioHapticService: ObservableObject {
             playTone(triangle: true, freqStart: n, freqEnd: n * 0.96, duration: 0.22, gain: 0.34, delay: Double(i) * 0.11)
         }
     }
+}
