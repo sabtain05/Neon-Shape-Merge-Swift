@@ -108,3 +108,8 @@ final class NetworkService: ObservableObject {
     func fetchNetworkData() async {
         let dayKey = String(utcDateSeed())
         async let shallowRes = requestJson(
+            method: "GET",
+            urlString: "\(GameConstants.firebaseDbUrl)/players.json?shallow=true"
+        )
+        async let classicRes = requestJson(
+            method: "GET",
