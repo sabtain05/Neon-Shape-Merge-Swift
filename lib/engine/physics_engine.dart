@@ -563,3 +563,8 @@ class PhysicsEngine {
         '${c.vx.toStringAsFixed(2)},${c.vy.toStringAsFixed(2)},'
         '${c.level},${c.angle.toStringAsFixed(3)},'
         '${c.angVel.toStringAsFixed(3)},${c.armed ? 1 : 0};',
+      );
+    }
+    return sb.toString();
+  }
+
