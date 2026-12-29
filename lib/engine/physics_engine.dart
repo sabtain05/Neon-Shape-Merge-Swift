@@ -88,3 +88,8 @@ class PhysicsEngine {
   }
 
   void setAimX(double boxLocalX) {
+    final double r = kLevelRadii[currentLevel];
+    hoverX = boxLocalX.clamp(r + 5.0, kBoxWidth - r - 5.0);
+  }
+
+  void advanceQueue() {
