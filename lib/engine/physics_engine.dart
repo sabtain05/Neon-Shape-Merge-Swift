@@ -483,3 +483,8 @@ class PhysicsEngine {
               armed: true,
               scaleAnim: 0.25,
               angVel: (_vfxRng.nextInt(41) - 20) * 0.08,
+              squash: 0.28,
+              flash: 0.95,
+            ),
+          );
+        } else {
