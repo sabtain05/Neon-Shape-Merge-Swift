@@ -18,3 +18,8 @@ struct NameModalView: View {
                     .tracking(0.8)
 
                 Text("Enter your username for Global & Daily Leaderboards")
+                    .font(.system(size: 13))
+                    .foregroundColor(.white.opacity(0.68))
+                    .multilineTextAlignment(.center)
+
+                TextField("Type username...", text: $text)
