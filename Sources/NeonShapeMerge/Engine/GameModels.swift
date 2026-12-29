@@ -23,3 +23,8 @@ struct Orb {
     var flash: Double = 0
 }
 
+struct Particle {
+    var x: Double
+    var y: Double
+    var vx: Double
+    var vy: Double
