@@ -3,3 +3,8 @@ import PackageDescription
 
 let package = Package(
     name: "NeonShapeMerge",
+    platforms: [
+        .iOS(.v16)
+    ],
+    products: [
+        .library(
