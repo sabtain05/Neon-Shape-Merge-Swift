@@ -408,3 +408,8 @@ class PhysicsEngine {
               a.vx -= impX / a.mass;
               a.vy -= impY / a.mass;
               b.vx += impX / b.mass;
+              b.vy += impY / b.mass;
+
+              final double tx = -ny;
+              final double ty = nx;
+              final double vt = relVx * tx + relVy * ty;
