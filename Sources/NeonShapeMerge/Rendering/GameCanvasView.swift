@@ -33,3 +33,8 @@ struct GameCanvasView: View {
                             center: CGPoint(x: orb.x, y: orb.y),
                             radius: orb.radius,
                             level: orb.level,
+                            scale: orb.scaleAnim,
+                            angle: orb.angle,
+                            squash: orb.squash,
+                            flash: orb.flash
+                        )
