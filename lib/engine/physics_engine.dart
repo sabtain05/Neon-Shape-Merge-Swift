@@ -468,3 +468,8 @@ class PhysicsEngine {
         }
 
         if (m.nextLevel < 10) {
+          if (m.nextLevel > maxTierReached) maxTierReached = m.nextLevel;
+          callbacks.onMerge?.call(m.nextLevel, combo);
+          final double r = kLevelRadii[m.nextLevel];
+          orbs.add(
+            Orb(
