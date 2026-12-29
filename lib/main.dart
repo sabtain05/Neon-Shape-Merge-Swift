@@ -168,3 +168,8 @@ class _GameScreenState extends State<GameScreen>
   }
 
   void _handleHighScore(bool isDaily, int score) {
+    _saveScores();
+    unawaited(_network.submitScore(isDaily, score));
+  }
+
+  void _switchMode() {
