@@ -68,3 +68,8 @@ class GameCanvasPainter extends CustomPainter {
     }
 
     _drawShockwaves(canvas);
+    _drawParticles(canvas);
+    _drawFloatingTexts(canvas);
+
+    canvas.restore();
+
