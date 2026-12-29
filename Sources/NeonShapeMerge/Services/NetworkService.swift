@@ -228,3 +228,8 @@ final class NetworkService: ObservableObject {
             if !text.isEmpty {
                 items.append((time, text))
             }
+        }
+        items.sort { $0.0 > $1.0 }
+        return Array(items.prefix(5).map(\.1))
+    }
+
