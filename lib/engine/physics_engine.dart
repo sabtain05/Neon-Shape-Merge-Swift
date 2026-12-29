@@ -28,3 +28,8 @@ class EngineCallbacks {
     this.onBoardChanged,
   });
 }
+
+class PhysicsEngine {
+  GamePhase phase = GamePhase.title;
+  bool isDailyMode = false;
+  int activeDaySeed = utcDateSeed();
