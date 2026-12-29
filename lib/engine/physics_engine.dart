@@ -343,3 +343,8 @@ class PhysicsEngine {
               maxImpact = imp;
               maxImpactLvl = c.level;
             }
+          }
+        }
+      }
+
+      for (int i = 0; i < orbs.length; i++) {
