@@ -13,3 +13,8 @@ let package = Package(
         )
     ],
     targets: [
+        .target(
+            name: "NeonShapeMerge",
+            path: "Sources/NeonShapeMerge"
+        ),
+        .executableTarget(
