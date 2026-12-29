@@ -123,3 +123,8 @@ final class NetworkService: ObservableObject {
             method: "GET",
             urlString: "\(GameConstants.firebaseDbUrl)/ticker.json?orderBy=%22time%22&limitToLast=5"
         )
+
+        let (shallow, classic, daily, tick) = await (shallowRes, classicRes, dailyRes, tickerRes)
+        if let map = shallow as? [String: Any] {
+            totalPlayers = map.count
+        }
