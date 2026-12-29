@@ -58,3 +58,8 @@ struct NameModalView: View {
                     Button {
                         onSave(text)
                     } label: {
+                        Text("SAVE & PLAY")
+                            .font(.system(size: 15, weight: .heavy))
+                            .foregroundColor(Color(red: 6 / 255, green: 16 / 255, blue: 31 / 255))
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 12)
