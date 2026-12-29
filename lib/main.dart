@@ -108,3 +108,8 @@ class _GameScreenState extends State<GameScreen>
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) unawaited(_openNameModal(isEdit: false));
       });
+    }
+  }
+
+  @override
+  void dispose() {
