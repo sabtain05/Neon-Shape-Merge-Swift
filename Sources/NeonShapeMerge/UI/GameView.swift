@@ -78,3 +78,8 @@ public struct GameView: View {
                     totalPlayers: controller.network.totalPlayers,
                     playerId: controller.network.playerId,
                     board: controller.engine.isDailyMode
+                        ? controller.network.dailyBoard
+                        : controller.network.classicBoard,
+                    ticker: controller.network.ticker
+                )
+            }
