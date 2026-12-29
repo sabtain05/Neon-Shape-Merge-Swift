@@ -23,3 +23,8 @@ struct TopHudBar: View {
                     Text("SCORE")
                         .font(.system(size: 11, weight: .bold))
                         .foregroundColor(.white.opacity(0.72))
+                    Text("\(score)")
+                        .font(.system(size: 21, weight: .heavy, design: .rounded))
+                        .foregroundColor(.white)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
