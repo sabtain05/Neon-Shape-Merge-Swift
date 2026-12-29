@@ -123,3 +123,8 @@ class _GameScreenState extends State<GameScreen>
       _lastTick = elapsed;
       return;
     }
+    final double dt = (elapsed - _lastTick).inMicroseconds / 1000000.0;
+    _lastTick = elapsed;
+    _engine.update(dt);
+    if (mounted) setState(() {});
+  }
