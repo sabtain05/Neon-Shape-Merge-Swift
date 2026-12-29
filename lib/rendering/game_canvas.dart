@@ -33,3 +33,8 @@ class GameCanvasPainter extends CustomPainter {
     canvas.scale(scale, scale);
 
     final RRect boxRRect = RRect.fromRectAndRadius(
+      const Rect.fromLTWH(0, 0, kBoxWidth, kBoxHeight),
+      const Radius.circular(14),
+    );
+    canvas.save();
+    canvas.clipRRect(boxRRect);
