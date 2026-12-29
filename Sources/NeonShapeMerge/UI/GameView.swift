@@ -73,3 +73,8 @@ public struct GameView: View {
                     elapsedTime: controller.engine.elapsedTime
                 )
 
+                NetworkPanelView(
+                    isDailyMode: controller.engine.isDailyMode,
+                    totalPlayers: controller.network.totalPlayers,
+                    playerId: controller.network.playerId,
+                    board: controller.engine.isDailyMode
