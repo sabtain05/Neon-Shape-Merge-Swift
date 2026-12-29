@@ -118,3 +118,8 @@ class GameCanvasPainter extends CustomPainter {
         ..style = PaintingStyle.stroke
         ..strokeWidth = 16.0 * a
         ..color = kNeonCyan.withValues(alpha: 0.16 * a)
+        ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 10.0);
+      canvas.drawCircle(Offset(sw.x, sw.y), sw.radius, waveGlow);
+    }
+
+    if (engine.dangerGlow > 0.01) {
