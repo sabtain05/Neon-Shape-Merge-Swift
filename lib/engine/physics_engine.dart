@@ -268,3 +268,8 @@ class PhysicsEngine {
       p.vy *= drag;
       p.x += p.vx * dt;
       p.y += p.vy * dt;
+      p.life -= dt;
+    }
+    particles.removeWhere((p) => p.life <= 0.0);
+
+    for (final sw in shockwaves) {
