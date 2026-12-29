@@ -18,3 +18,8 @@ Future<String?> showNeonNameModal(
       return Dialog(
         backgroundColor: const Color(0xF50F162C),
         shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: BorderSide(color: kNeonCyan.withValues(alpha: 0.55)),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(20),
