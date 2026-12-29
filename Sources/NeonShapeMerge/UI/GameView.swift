@@ -33,3 +33,8 @@ public struct GameView: View {
                         nameInput = controller.network.username
                         nameModalIsEdit = true
                         showNameModal = true
+                    },
+                    onHoldSwap: { controller.engine.doHoldSwap() }
+                )
+
+                GeometryReader { geo in
