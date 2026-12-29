@@ -38,3 +38,8 @@ public struct GameView: View {
                 )
 
                 GeometryReader { geo in
+                    ZStack {
+                        TimelineView(.animation) { timeline in
+                            GameCanvasView(engine: controller.engine)
+                                .onChange(of: timeline.date) { date in
+                                    controller.stepFrame(at: date)
