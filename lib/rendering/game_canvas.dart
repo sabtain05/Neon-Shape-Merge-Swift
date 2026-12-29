@@ -83,3 +83,8 @@ class GameCanvasPainter extends CustomPainter {
     canvas.restore();
   }
 
+  void _drawReactiveCyberGrid(Canvas canvas) {
+    final Rect full = const Rect.fromLTWH(0, 0, kBoxWidth, kBoxHeight);
+    final Paint bgPaint = Paint()
+      ..shader = const RadialGradient(
+        colors: [Color(0xFF0A1024), Color(0xFF050814)],
