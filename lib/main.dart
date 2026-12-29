@@ -88,3 +88,8 @@ class _GameScreenState extends State<GameScreen>
         onSupernova: _feedback.playSupernova,
         onGameOver: _handleGameOver,
         onHighScore: _handleHighScore,
+        onHighTierMerge: (tier) => unawaited(_network.pushMergeTicker(tier)),
+        onBoardChanged: _saveBoardState,
+      ),
+    );
+    _ticker = createTicker(_onTick)..start();
