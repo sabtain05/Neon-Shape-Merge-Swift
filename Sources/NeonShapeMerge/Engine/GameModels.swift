@@ -18,3 +18,8 @@ struct Orb {
     var armed: Bool = false
     var scaleAnim: Double = 0
     var angle: Double = 0
+    var angVel: Double = 0
+    var squash: Double = 0
+    var flash: Double = 0
+}
+
