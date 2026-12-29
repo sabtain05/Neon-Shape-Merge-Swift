@@ -98,3 +98,8 @@ Future<String?> showNeonNameModal(
                         foregroundColor: const Color(0xFF06101F),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(10),
+                        ),
+                      ),
+                      onPressed: () => Navigator.of(ctx).pop(controller.text),
+                      child: const Text(
+                        'SAVE & PLAY',
