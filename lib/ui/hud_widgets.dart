@@ -103,3 +103,8 @@ class TopHudBar extends StatelessWidget {
                     label: isMuted ? 'SFX OFF' : 'SFX ON',
                     color: isMuted ? kDangerRed : kNeonCyan,
                     onTap: onToggleMute,
+                  ),
+                ],
+              ),
+              const SizedBox(height: 5),
+              Row(
