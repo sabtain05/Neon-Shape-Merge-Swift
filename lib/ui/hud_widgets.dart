@@ -178,3 +178,8 @@ class _PillButton extends StatelessWidget {
 
   const _PillButton({
     required this.label,
+    required this.color,
+    required this.onTap,
+  });
+
+  @override
