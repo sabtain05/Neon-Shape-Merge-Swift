@@ -203,3 +203,8 @@ final class PhysicsEngine: ObservableObject {
         }
 
         var closestDist = 999.0
+        var hitRedLine = false
+        for i in orbs.indices {
+            if orbs[i].scaleAnim < 1.0 {
+                orbs[i].scaleAnim = min(1.0, orbs[i].scaleAnim + clampedDt * 6.5)
+            }
