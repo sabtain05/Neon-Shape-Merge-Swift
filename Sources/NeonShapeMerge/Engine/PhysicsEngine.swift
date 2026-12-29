@@ -393,3 +393,8 @@ final class PhysicsEngine: ObservableObject {
         if maxImpact > 85.0 {
             callbacks.onCollision?(maxImpact, maxImpactLvl)
         }
+
+        orbs.removeAll { $0.dead }
+
+        if !merges.isEmpty {
+            for m in merges {
