@@ -43,3 +43,6 @@ const List<double> kLevelRadii = [
   60.0,
   78.0,
   101.0,
+  131.0,
+  170.0,
+];
