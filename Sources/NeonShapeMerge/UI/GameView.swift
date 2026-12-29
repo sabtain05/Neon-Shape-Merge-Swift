@@ -188,3 +188,8 @@ final class GameController: ObservableObject {
             onCollision: { [weak audioService] spd, lvl in audioService?.playCollision(speed: spd, level: lvl) },
             onMerge: { [weak audioService] lvl, combo in audioService?.playMerge(level: lvl, combo: combo) },
             onSupernova: { [weak audioService] in audioService?.playSupernova() },
+            onGameOver: { [weak self] in
+                self?.audio.playGameOver()
+                if let daily = self?.engine.isDailyMode {
+                    self?.storage.remove(forKey: self?.boardKey(daily: daily) ?? "")
+                }
