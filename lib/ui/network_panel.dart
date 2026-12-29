@@ -123,3 +123,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                         ),
                   ],
                 ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Text(
