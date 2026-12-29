@@ -83,3 +83,8 @@ Future<String?> showNeonNameModal(
                       ),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(10),
+                      ),
+                    ),
+                    onPressed: () {
+                      Navigator.of(ctx).pop(isEdit ? null : '');
+                    },
