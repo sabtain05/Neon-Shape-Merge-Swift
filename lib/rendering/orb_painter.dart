@@ -13,3 +13,8 @@ void drawNeonOrb(
   double angle = 0.0,
   double squash = 0.0,
   double flash = 0.0,
+  double alpha = 1.0,
+}) {
+  final double sr = radius * scale;
+  if (sr < 1.0 || alpha <= 0.01) return;
+
