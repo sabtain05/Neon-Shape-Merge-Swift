@@ -18,3 +18,8 @@ class Xoshiro128 {
 
   static int _rotl(int x, int k) {
     final int u = x & _mask32;
+    return ((u << k) | (u >>> (32 - k))) & _mask32;
+  }
+
+  static int _splitMix32(List<int> box) {
+    box[0] = (box[0] + 0x9E3779B9) & _mask32;
