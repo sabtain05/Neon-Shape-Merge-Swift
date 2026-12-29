@@ -213,3 +213,8 @@ final class GameController: ObservableObject {
         let hasName = await network.initProfile()
         network.startPolling()
         return hasName
+    }
+
+    func stepFrame(at date: Date) {
+        defer { lastFrameDate = date }
+        guard let prev = lastFrameDate else { return }
