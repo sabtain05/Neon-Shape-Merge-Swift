@@ -238,3 +238,8 @@ class PhysicsEngine {
 
       if (!orb.dead) {
         if (!orb.armed && (orb.y - orb.radius > kDangerOffsetY + 4.0)) {
+          orb.armed = true;
+        }
+        if (orb.armed) {
+          final double distToLine = (orb.y - orb.radius) - kDangerOffsetY;
+          if (distToLine < closestDist) closestDist = distToLine;
