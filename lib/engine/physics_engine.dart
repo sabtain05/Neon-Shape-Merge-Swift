@@ -533,3 +533,8 @@ class PhysicsEngine {
           radius: 3.0 + _vfxRng.nextDouble() * 4.0,
         ),
       );
+    }
+  }
+
+  void _spawnShockwave(double x, double y, double maxR, Color color, double life) {
+    shockwaves.add(
