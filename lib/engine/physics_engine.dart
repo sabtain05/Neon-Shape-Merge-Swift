@@ -68,3 +68,8 @@ class PhysicsEngine {
   }
 
   int get activeHighScore => isDailyMode ? highScoreDaily : highScoreClassic;
+
+  set activeHighScore(int value) {
+    if (isDailyMode) {
+      highScoreDaily = value;
+    } else {
