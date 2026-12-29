@@ -393,3 +393,8 @@ class PhysicsEngine {
             a.x -= nx * overlap * ratioI;
             a.y -= ny * overlap * ratioI;
             b.x += nx * overlap * ratioJ;
+            b.y += ny * overlap * ratioJ;
+
+            final double relVx = b.vx - a.vx;
+            final double relVy = b.vy - a.vy;
+            final double vn = relVx * nx + relVy * ny;
