@@ -73,3 +73,8 @@ Future<String?> showNeonNameModal(
                 onSubmitted: (value) => Navigator.of(ctx).pop(value),
               ),
               const SizedBox(height: 14),
+              Row(
+                children: [
+                  OutlinedButton(
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: Colors.white.withValues(alpha: 0.85),
