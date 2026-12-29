@@ -223,3 +223,8 @@ class PhysicsEngine {
       }
     }
 
+    double closestDist = 999.0;
+    bool hitRedLine = false;
+    for (final orb in orbs) {
+      if (orb.scaleAnim < 1.0) {
+        orb.scaleAnim = math.min(1.0, orb.scaleAnim + clampedDt * 6.5);
