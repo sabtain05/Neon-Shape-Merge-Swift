@@ -18,3 +18,8 @@ class TopHudBar extends StatelessWidget {
   final VoidCallback onRestart;
   final VoidCallback onOpenName;
   final VoidCallback onHoldSwap;
+
+  const TopHudBar({
+    super.key,
+    required this.score,
+    required this.highScore,
