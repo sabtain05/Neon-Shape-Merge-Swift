@@ -133,3 +133,8 @@ struct SlotBox: View {
         .background(GameConstants.panelBg.opacity(0.92))
         .overlay(
             RoundedRectangle(cornerRadius: 10)
+                .stroke(borderColor.opacity(0.7), lineWidth: 1.2)
+        )
+        .cornerRadius(10)
+
+        if let action {
