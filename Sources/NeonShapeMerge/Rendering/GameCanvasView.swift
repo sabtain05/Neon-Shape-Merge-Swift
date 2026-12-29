@@ -173,3 +173,8 @@ struct GameCanvasView: View {
                 let pos = CGPoint(x: p.x, y: p.y)
                 let tail = CGPoint(x: p.x - p.vx * 0.025, y: p.y - p.vy * 0.025)
 
+                var line = Path()
+                line.move(to: pos)
+                line.addLine(to: tail)
+                layer.stroke(line, with: .color(p.color.opacity(a * 0.6)), style: StrokeStyle(lineWidth: max(1.0, p.radius * a * 0.9), lineCap: .round))
+
