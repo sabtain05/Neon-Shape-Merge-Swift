@@ -103,3 +103,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                         color: modeCol,
                         fontSize: 11,
                         fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    const SizedBox(height: 3),
+                    if (board.isEmpty)
+                      Text(
