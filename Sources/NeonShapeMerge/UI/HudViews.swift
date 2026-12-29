@@ -33,3 +33,8 @@ struct TopHudBar: View {
                     .font(.system(size: 11, weight: .semibold))
                     .foregroundColor(.white.opacity(0.65))
                 rivalLabel
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+
+            VStack(spacing: 5) {
+                HStack(spacing: 5) {
