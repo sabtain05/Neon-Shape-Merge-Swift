@@ -163,3 +163,8 @@ class _LeaderboardRow extends StatelessWidget {
         children: [
           Expanded(
             child: Text(
+              '$rank. ${entry.name}',
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                color: col,
