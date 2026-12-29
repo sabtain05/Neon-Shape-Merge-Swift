@@ -43,3 +43,8 @@ class PhysicsEngine {
   final List<FloatingText> floatingTexts = [];
 
   int currentLevel = 0;
+  int nextLevel = 0;
+  int queuedAfterNext = -1;
+  int holdLevel = -1;
+  int maxTierReached = 0;
+
