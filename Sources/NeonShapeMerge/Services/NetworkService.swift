@@ -38,3 +38,8 @@ final class NetworkService: ObservableObject {
 
     func stopPolling() {
         pollTask?.cancel()
+        pollTask = nil
+    }
+
+    func sanitizeName(_ raw: String) -> String {
+        let allowed = CharacterSet(charactersIn: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 _-")
