@@ -268,3 +268,8 @@ class MiniOrbWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final double dim = radius * 2.6;
+    return CustomPaint(
+      size: Size(dim, dim),
+      painter: _MiniOrbPainter(
+        level: level,
