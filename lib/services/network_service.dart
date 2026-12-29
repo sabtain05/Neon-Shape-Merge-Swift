@@ -268,3 +268,8 @@ class NetworkService {
       }
       final HttpClientResponse res =
           await req.close().timeout(const Duration(seconds: 8));
+      if (res.statusCode < 200 || res.statusCode >= 300) return null;
+      final String text = await res.transform(utf8.decoder).join();
+      if (text.isEmpty || text == 'null') return null;
+      return jsonDecode(text);
+    } catch (_) {
