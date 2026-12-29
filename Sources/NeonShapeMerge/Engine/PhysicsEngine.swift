@@ -198,3 +198,8 @@ final class PhysicsEngine: ObservableObject {
             accumulator += clampedDt
             while accumulator >= GameConstants.fixedDt {
                 stepPhysics(dt: GameConstants.fixedDt)
+                accumulator -= GameConstants.fixedDt
+            }
+        }
+
+        var closestDist = 999.0
