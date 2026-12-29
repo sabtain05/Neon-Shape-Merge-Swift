@@ -53,3 +53,8 @@ struct NameModalView: View {
                                     .stroke(.white.opacity(0.28), lineWidth: 1)
                             )
                     }
+                    .buttonStyle(.plain)
+
+                    Button {
+                        onSave(text)
+                    } label: {
