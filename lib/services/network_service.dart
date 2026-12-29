@@ -208,3 +208,8 @@ class NetworkService {
       if (entry.id != playerId && entry.score > currentScore) {
         return RivalInfo(
           name: entry.name,
+          pointsNeeded: entry.score - currentScore,
+        );
+      }
+    }
+    if (currentScore > 0 && board.isNotEmpty) {
