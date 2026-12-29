@@ -373,3 +373,8 @@ class PhysicsEngine {
                 MergeEvent(
                   x: (a.x + b.x) * 0.5,
                   y: (a.y + b.y) * 0.5,
+                  nextLevel: a.level + 1,
+                  v1x: a.vx,
+                  v1y: a.vy,
+                  v2x: b.vx,
+                  v2y: b.vy,
