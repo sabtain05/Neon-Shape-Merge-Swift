@@ -88,3 +88,8 @@ class TopHudBar extends StatelessWidget {
               ],
             ),
           ),
+          const SizedBox(width: 6),
+          Column(
+            children: [
+              Row(
+                children: [
