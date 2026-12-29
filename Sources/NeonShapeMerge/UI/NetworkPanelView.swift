@@ -33,3 +33,8 @@ struct NetworkPanelView: View {
                                 .font(.system(size: 10))
                                 .foregroundColor(.white.opacity(0.82))
                                 .lineLimit(1)
+                        }
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+
