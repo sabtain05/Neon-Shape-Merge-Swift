@@ -78,3 +78,8 @@ void main() {
     expect(engine.holdLevel, equals(-1));
     expect(engine.currentLevel, equals(2));
     expect(engine.nextLevel, equals(4));
+    expect(engine.queuedAfterNext, equals(third));
+  });
+
+  test('Board serialization round-trips cleanly', () {
+    final engine = PhysicsEngine();
