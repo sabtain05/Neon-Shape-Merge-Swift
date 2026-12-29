@@ -208,3 +208,8 @@ class GameCanvasPainter extends CustomPainter {
         ..color = p.color.withValues(alpha: (a * 0.6).clamp(0.0, 1.0))
         ..strokeWidth = math.max(1.0, p.radius * a * 0.9)
         ..blendMode = BlendMode.plus
+        ..strokeCap = StrokeCap.round;
+      canvas.drawLine(pos, tail, trailPaint);
+
+      final Paint corePaint = Paint()
+        ..color = const Color(0xFFFFFFFF).withValues(alpha: (a * 0.72).clamp(0.0, 1.0))
