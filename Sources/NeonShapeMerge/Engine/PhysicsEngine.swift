@@ -193,3 +193,8 @@ final class PhysicsEngine: ObservableObject {
         if dropTimer > 0 { dropTimer = max(0, dropTimer - clampedDt) }
 
         if hitstopTimer > 0 {
+            hitstopTimer -= clampedDt
+        } else {
+            accumulator += clampedDt
+            while accumulator >= GameConstants.fixedDt {
+                stepPhysics(dt: GameConstants.fixedDt)
