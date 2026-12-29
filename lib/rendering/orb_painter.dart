@@ -43,3 +43,8 @@ void drawNeonOrb(
         coreDark.withValues(alpha: alpha),
         baseCol.withValues(alpha: (0.48 * alpha).clamp(0.0, 1.0)),
         baseCol.withValues(alpha: (0.94 * alpha).clamp(0.0, 1.0)),
+      ],
+      stops: const [0.0, 0.72, 1.0],
+    ).createShader(rect);
+  canvas.drawCircle(Offset.zero, sr, bodyPaint);
+
