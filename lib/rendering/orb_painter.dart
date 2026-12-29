@@ -98,3 +98,8 @@ void _drawTierGlyph(
   final Paint fill = Paint()
     ..style = PaintingStyle.fill
     ..color = glyphCol;
+
+  switch (level) {
+    case 0:
+      canvas.drawCircle(Offset.zero, r * 0.24, stroke);
+    case 1:
