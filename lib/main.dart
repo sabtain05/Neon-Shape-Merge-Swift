@@ -188,3 +188,8 @@ class _GameScreenState extends State<GameScreen>
   }
 
   Future<void> _openNameModal({required bool isEdit}) async {
+    final String? entered = await showNeonNameModal(
+      context,
+      currentName: _network.username,
+      isEdit: isEdit,
+    );
