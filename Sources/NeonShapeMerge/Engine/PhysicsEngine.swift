@@ -248,3 +248,8 @@ final class PhysicsEngine: ObservableObject {
 
         for i in shockwaves.indices {
             shockwaves[i].life -= dt
+            let prog = 1.0 - min(max(shockwaves[i].life / shockwaves[i].maxLife, 0), 1)
+            shockwaves[i].radius = 14.0 + (shockwaves[i].maxRadius - 14.0) * (1.0 - pow(1.0 - prog, 2.5))
+        }
+        shockwaves.removeAll { $0.life <= 0 }
+
