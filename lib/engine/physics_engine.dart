@@ -228,3 +228,8 @@ class PhysicsEngine {
     for (final orb in orbs) {
       if (orb.scaleAnim < 1.0) {
         orb.scaleAnim = math.min(1.0, orb.scaleAnim + clampedDt * 6.5);
+      }
+      orb.squash = orb.squash > 0.001
+          ? orb.squash * math.exp(-12.0 * clampedDt)
+          : 0.0;
+      orb.flash = orb.flash > 0.001
