@@ -553,3 +553,8 @@ class PhysicsEngine {
   String serializeBoard() {
     final sb = StringBuffer()
       ..write('$activeDaySeed|$score|$currentLevel|$nextLevel|$holdLevel|')
+      ..write('$queuedAfterNext|$maxTierReached|')
+      ..write('${rng.state[0]}|${rng.state[1]}|${rng.state[2]}|${rng.state[3]}|')
+      ..write('${orbs.length}|');
+    for (final c in orbs) {
+      if (c.dead) continue;
