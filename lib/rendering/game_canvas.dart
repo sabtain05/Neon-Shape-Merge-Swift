@@ -273,3 +273,8 @@ class MiniOrbWidget extends StatelessWidget {
       size: Size(dim, dim),
       painter: _MiniOrbPainter(
         level: level,
+        radius: radius,
+        alpha: alpha,
+        angle: angle,
+      ),
+    );
