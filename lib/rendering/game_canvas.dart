@@ -183,3 +183,8 @@ class GameCanvasPainter extends CustomPainter {
     final Paint ringPaint = Paint()
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2.2
+      ..color = curCol.withValues(alpha: 0.34);
+    canvas.drawCircle(Offset(engine.hoverX, ghostY), r, ringPaint);
+  }
+
+  void _drawShockwaves(Canvas canvas) {
