@@ -13,3 +13,8 @@ void main() {
       expect(a.nextInt(0, 4), equals(b.nextInt(0, 4)));
     }
   });
+
+  test('PhysicsEngine merges two identical orbs and awards combo points', () {
+    final engine = PhysicsEngine();
+    engine.reset();
+    engine.orbs.addAll([
