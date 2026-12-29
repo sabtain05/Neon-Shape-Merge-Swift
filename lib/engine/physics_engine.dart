@@ -233,3 +233,8 @@ class PhysicsEngine {
           ? orb.squash * math.exp(-12.0 * clampedDt)
           : 0.0;
       orb.flash = orb.flash > 0.001
+          ? orb.flash * math.exp(-9.0 * clampedDt)
+          : 0.0;
+
+      if (!orb.dead) {
+        if (!orb.armed && (orb.y - orb.radius > kDangerOffsetY + 4.0)) {
