@@ -228,3 +228,8 @@ final class GameController: ObservableObject {
         engine.reset()
         objectWillChange.send()
     }
+
+    func switchMode() {
+        if engine.phase == .playing { saveBoardState() }
+        engine.isDailyMode.toggle()
+        engine.activeDaySeed = utcDateSeed()
