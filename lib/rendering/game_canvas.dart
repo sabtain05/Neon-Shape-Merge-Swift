@@ -58,3 +58,8 @@ class GameCanvasPainter extends CustomPainter {
 
     if (engine.phase == GamePhase.playing && engine.dropTimer <= 0.0) {
       drawNeonOrb(
+        canvas,
+        center: Offset(engine.hoverX, kSpawnOffsetY),
+        radius: kLevelRadii[engine.currentLevel],
+        level: engine.currentLevel,
+        angle: engine.elapsedTime * 0.8,
