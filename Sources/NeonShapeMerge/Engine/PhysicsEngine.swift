@@ -398,3 +398,8 @@ final class PhysicsEngine: ObservableObject {
 
         if !merges.isEmpty {
             for m in merges {
+                combo += 1
+                comboTimer = 1.15
+                let pts = m.nextLevel * m.nextLevel * 10 * combo
+                score += pts
+
