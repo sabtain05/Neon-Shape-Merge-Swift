@@ -88,3 +88,8 @@ struct TopHudBar: View {
 struct PillButton: View {
     let label: String
     let color: Color
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            Text(label)
