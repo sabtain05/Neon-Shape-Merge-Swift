@@ -88,3 +88,8 @@ final class NeonShapeMergeTests: XCTestCase {
     }
 
     func testLeaderboardParsingAndSorting() {
+        let entries = NetworkService.parseBoardData([
+            "a": ["name": "PlayerA", "score": 1200],
+            "b": ["name": "Sabtain05", "score": 18420],
+            "c": ["name": "Invalid", "score": 9_999_999]
+        ])
