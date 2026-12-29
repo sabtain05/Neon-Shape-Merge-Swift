@@ -28,3 +28,8 @@ final class AudioHapticService: ObservableObject {
     }
 
     private func ensureAudioStarted() {
+        guard !audioStarted else { return }
+        do {
+            try AVAudioSession.sharedInstance().setCategory(.ambient, options: [.mixWithOthers])
+            try AVAudioSession.sharedInstance().setActive(true)
+            try engine.start()
