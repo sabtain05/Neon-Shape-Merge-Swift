@@ -188,3 +188,8 @@ class PhysicsEngine {
     phase = GamePhase.gameOver;
     dangerGlow = 1.0;
     screenShake = 14.0;
+    callbacks.onGameOver?.call();
+    if (score > activeHighScore) {
+      activeHighScore = score;
+      callbacks.onHighScore?.call(isDailyMode, score);
+    } else if (score > 0) {
