@@ -123,3 +123,8 @@ enum OrbRenderer {
             let a = (Double(i) * 2.0 * Double.pi / Double(sides)) - Double.pi * 0.5
             let pt = CGPoint(x: cos(a) * radius, y: sin(a) * radius)
             if i == 0 { path.move(to: pt) } else { path.addLine(to: pt) }
+        }
+        path.closeSubpath()
+        return path
+    }
+
