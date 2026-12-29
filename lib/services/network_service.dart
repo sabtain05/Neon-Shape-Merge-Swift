@@ -158,3 +158,8 @@ class NetworkService {
     }
     final int best = isDaily ? _bestSubmittedDaily : _bestSubmittedClassic;
     if (score <= best) return;
+
+    final DateTime now = DateTime.now();
+    if (now.difference(_lastSubmit).inMilliseconds < 3000) return;
+    _lastSubmit = now;
+
