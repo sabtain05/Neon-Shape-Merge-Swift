@@ -18,3 +18,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Live Global Network** (`NetworkService`): async/await `URLSession` client for Firebase Realtime Database providing Total Players count, Classic & Daily Top 5 leaderboards, Next Rival HUD tracker, username modal, and Live Merge Feed.
 - **Local Persistence** (`StorageService`): `UserDefaults`-backed saving of Classic/Daily high scores, in-progress board state, username, player ID, and `SFX ON/OFF` preference.
 - **Unit Test Suite** (`NeonShapeMergeTests`): `XCTest` coverage for `Xoshiro128` determinism, physics merging & combos, Supernova, Hold swap queue preservation, board serialization, and leaderboard parsing.
+- **MIT License** (`LICENSE`).
