@@ -73,3 +73,8 @@ enum OrbRenderer {
                 )
             }
         }
+    }
+
+    private static func drawTierGlyph(
+        in context: inout GraphicsContext,
+        radius r: Double,
