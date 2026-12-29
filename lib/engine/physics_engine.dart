@@ -558,3 +558,8 @@ class PhysicsEngine {
       ..write('${orbs.length}|');
     for (final c in orbs) {
       if (c.dead) continue;
+      sb.write(
+        '${c.x.toStringAsFixed(2)},${c.y.toStringAsFixed(2)},'
+        '${c.vx.toStringAsFixed(2)},${c.vy.toStringAsFixed(2)},'
+        '${c.level},${c.angle.toStringAsFixed(3)},'
+        '${c.angVel.toStringAsFixed(3)},${c.armed ? 1 : 0};',
