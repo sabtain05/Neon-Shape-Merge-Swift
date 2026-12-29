@@ -478,3 +478,8 @@ class PhysicsEngine {
               vx: (m.v1x + m.v2x) * 0.5,
               vy: (m.v1y + m.v2y) * 0.5 - 220.0,
               level: m.nextLevel,
+              radius: r,
+              mass: r * r,
+              armed: true,
+              scaleAnim: 0.25,
+              angVel: (_vfxRng.nextInt(41) - 20) * 0.08,
