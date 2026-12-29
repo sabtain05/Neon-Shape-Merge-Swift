@@ -43,3 +43,8 @@ struct NameModalView: View {
 
                 HStack(spacing: 10) {
                     Button(action: onSecondary) {
+                        Text(isEdit ? "CANCEL" : "GUEST")
+                            .font(.system(size: 14, weight: .semibold))
+                            .foregroundColor(.white.opacity(0.85))
+                            .padding(.vertical, 12)
+                            .padding(.horizontal, 16)
