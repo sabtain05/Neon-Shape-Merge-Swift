@@ -123,3 +123,8 @@ void _drawTierGlyph(
       _drawPolygon(canvas, r * 0.26, 4, stroke);
     default:
       _drawStar(canvas, r * 0.54, r * 0.28, 8, stroke);
+      canvas.drawCircle(Offset.zero, r * 0.18, fill);
+  }
+}
+
+void _drawPolygon(Canvas canvas, double radius, int sides, Paint paint) {
