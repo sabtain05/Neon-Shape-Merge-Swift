@@ -38,3 +38,8 @@ class PhysicsEngine {
   final EngineCallbacks callbacks;
 
   final List<Orb> orbs = [];
+  final List<Particle> particles = [];
+  final List<Shockwave> shockwaves = [];
+  final List<FloatingText> floatingTexts = [];
+
+  int currentLevel = 0;
