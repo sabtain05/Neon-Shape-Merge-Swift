@@ -68,3 +68,8 @@ final class PhysicsEngine: ObservableObject {
             let ms = UInt32(truncatingIfNeeded: Int(date.timeIntervalSince1970 * 1000))
             rng.seed(ms ^ 0x9E3779B9)
         }
+    }
+
+    func setAimX(_ boxLocalX: Double) {
+        let r = GameConstants.levelRadii[currentLevel]
+        hoverX = min(max(boxLocalX, r + 5.0), GameConstants.boxWidth - r - 5.0)
