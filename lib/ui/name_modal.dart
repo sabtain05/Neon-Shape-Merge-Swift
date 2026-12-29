@@ -103,3 +103,8 @@ Future<String?> showNeonNameModal(
                       onPressed: () => Navigator.of(ctx).pop(controller.text),
                       child: const Text(
                         'SAVE & PLAY',
+                        style: TextStyle(fontWeight: FontWeight.w800),
+                      ),
+                    ),
+                  ),
+                ],
