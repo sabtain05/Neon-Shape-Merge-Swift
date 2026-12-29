@@ -88,3 +88,8 @@ void _drawTierGlyph(
   double alpha,
 ) {
   final Color glyphCol = Color.lerp(baseCol, const Color(0xFFFFFFFF), 0.72)!
+      .withValues(alpha: (0.92 * alpha).clamp(0.0, 1.0));
+  final double sw = math.max(1.2, r * 0.085);
+  final Paint stroke = Paint()
+    ..style = PaintingStyle.stroke
+    ..strokeWidth = sw
