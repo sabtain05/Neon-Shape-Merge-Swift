@@ -228,3 +228,8 @@ class NetworkService {
           rawName.length > 15 ? rawName.substring(0, 15) : rawName;
       final int sc = (v['score'] is num) ? (v['score'] as num).toInt() : 0;
       if (sc > 0 && sc <= 500000) {
+        entries.add(LeaderboardEntry(id: entry.key, name: name, score: sc));
+      }
+    }
+    entries.sort((a, b) => b.score.compareTo(a.score));
+    return entries.take(10).toList(growable: false);
