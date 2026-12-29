@@ -103,3 +103,8 @@ final class PhysicsEngine: ObservableObject {
         callbacks.onBoardChanged?()
     }
 
+    func reset(date: Date = Date()) {
+        orbs.removeAll()
+        particles.removeAll()
+        shockwaves.removeAll()
+        floatingTexts.removeAll()
