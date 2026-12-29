@@ -13,3 +13,8 @@ const double kDropCooldown = 0.45;
 
 const String kFirebaseDbUrl =
     'https://neonshapemerge-default-rtdb.firebaseio.com';
+
+const Color kBgColor = Color(0xFF0A0F1E);
+const Color kPanelBg = Color(0xFF0F1428);
+const Color kBoxBorderBg = Color(0xFF283C64);
+const Color kNeonCyan = Color(0xFF00FFFF);
