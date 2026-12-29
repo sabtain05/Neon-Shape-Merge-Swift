@@ -368,3 +368,8 @@ class _GameScreenState extends State<GameScreen>
 
   Widget _buildGameOverOverlay() {
     return GestureDetector(
+      onTap: () {
+        _engine.reset();
+        setState(() {});
+      },
+      child: Container(
