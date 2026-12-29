@@ -58,3 +58,8 @@ class StorageService {
     final File? target = _file;
     if (target == null) return;
     try {
+      await target.writeAsString(jsonEncode(_cache), flush: true);
+    } catch (_) {
+      // Ignore write errors so gameplay is never interrupted.
+    }
+  }
