@@ -38,3 +38,8 @@ struct Xoshiro128 {
         let span = UInt32(range.upperBound - range.lowerBound + 1)
         return range.lowerBound + Int(nextUInt32() % span)
     }
+}
+
+func utcDateSeed(date: Date = Date()) -> Int {
+    var cal = Calendar(identifier: .gregorian)
+    cal.timeZone = TimeZone(secondsFromGMT: 0)!
