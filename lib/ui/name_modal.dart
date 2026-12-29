@@ -63,3 +63,8 @@ Future<String?> showNeonNameModal(
                     borderRadius: BorderRadius.circular(10),
                     borderSide: BorderSide(
                       color: kNeonCyan.withValues(alpha: 0.45),
+                    ),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(10),
+                    borderSide: const BorderSide(color: kNeonCyan, width: 1.6),
