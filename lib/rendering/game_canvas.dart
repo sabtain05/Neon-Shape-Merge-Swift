@@ -253,3 +253,8 @@ class GameCanvasPainter extends CustomPainter {
 }
 
 class MiniOrbWidget extends StatelessWidget {
+  final int level;
+  final double radius;
+  final double alpha;
+  final double angle;
+
