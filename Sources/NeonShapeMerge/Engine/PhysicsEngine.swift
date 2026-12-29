@@ -173,3 +173,8 @@ final class PhysicsEngine: ObservableObject {
         screenShake = 14.0
         callbacks.onGameOver?()
         if score > activeHighScore {
+            activeHighScore = score
+            callbacks.onHighScore?(isDailyMode, score)
+        } else if score > 0 {
+            callbacks.onHighScore?(isDailyMode, score)
+        }
