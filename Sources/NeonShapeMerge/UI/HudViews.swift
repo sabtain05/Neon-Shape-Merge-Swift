@@ -118,3 +118,8 @@ struct SlotBox: View {
     var body: some View {
         let content = VStack(spacing: 3) {
             Text(label)
+                .font(.system(size: 9, weight: .heavy))
+                .foregroundColor(borderColor)
+            if orbLevel >= 0 {
+                MiniOrbView(level: orbLevel, radius: 12.5, angle: angle)
+            } else {
