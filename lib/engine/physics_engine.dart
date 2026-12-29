@@ -243,3 +243,8 @@ class PhysicsEngine {
         if (orb.armed) {
           final double distToLine = (orb.y - orb.radius) - kDangerOffsetY;
           if (distToLine < closestDist) closestDist = distToLine;
+          if (orb.y - orb.radius <= kDangerOffsetY) {
+            hitRedLine = true;
+          }
+        }
+      }
