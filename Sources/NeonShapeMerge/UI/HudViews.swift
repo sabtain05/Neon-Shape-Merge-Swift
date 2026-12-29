@@ -83,3 +83,8 @@ struct TopHudBar: View {
                 .font(.system(size: 10))
         }
     }
+}
+
+struct PillButton: View {
+    let label: String
+    let color: Color
