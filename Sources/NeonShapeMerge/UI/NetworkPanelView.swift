@@ -83,3 +83,7 @@ struct NetworkPanelView: View {
             Rectangle()
                 .frame(height: 1)
                 .foregroundColor(GameConstants.neonCyan.opacity(0.45)),
+            alignment: .top
+        )
+    }
+}
