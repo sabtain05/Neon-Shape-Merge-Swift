@@ -48,3 +48,8 @@ class Particle {
 
   Particle({
     required this.x,
+    required this.y,
+    required this.vx,
+    required this.vy,
+    required this.color,
+    required this.life,
