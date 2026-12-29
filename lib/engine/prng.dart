@@ -13,3 +13,8 @@ class Xoshiro128 {
     0x12345678,
     0x9ABCDEF0,
     0xFEDCBA98,
+    0x76543210,
+  ];
+
+  static int _rotl(int x, int k) {
+    final int u = x & _mask32;
