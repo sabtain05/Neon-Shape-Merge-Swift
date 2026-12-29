@@ -148,3 +148,8 @@ public struct GameView: View {
                 Text("\(controller.engine.score)")
                     .font(.system(size: 34, weight: .black, design: .rounded))
                     .foregroundColor(GameConstants.neonCyan)
+                Text("TAP TO RESTART")
+                    .font(.system(size: 16, weight: .bold))
+                    .foregroundColor(.white)
+                    .padding(.top, 8)
+            }
