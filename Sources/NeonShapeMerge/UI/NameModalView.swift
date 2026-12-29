@@ -28,3 +28,8 @@ struct NameModalView: View {
                     .multilineTextAlignment(.center)
                     .foregroundColor(.white)
                     .padding(.vertical, 12)
+                    .padding(.horizontal, 14)
+                    .background(Color(red: 8 / 255, green: 13 / 255, blue: 28 / 255))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 10)
+                            .stroke(GameConstants.neonCyan.opacity(0.55), lineWidth: 1.2)
