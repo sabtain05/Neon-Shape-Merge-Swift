@@ -193,3 +193,8 @@ final class NetworkService: ObservableObject {
     func computeNextRival(isDaily: Bool, currentScore: Int) -> RivalInfo {
         let board = isDaily ? dailyBoard : classicBoard
         for entry in board.reversed() {
+            if entry.id != playerId && entry.score > currentScore {
+                return RivalInfo(name: entry.name, pointsNeeded: entry.score - currentScore, isRankOne: false)
+            }
+        }
+        if currentScore > 0 && !board.isEmpty {
