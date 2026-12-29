@@ -163,3 +163,8 @@ final class NetworkService: ObservableObject {
         )
         if res != nil {
             if isDaily { bestSubmittedDaily = max(bestSubmittedDaily, score) }
+            else { bestSubmittedClassic = max(bestSubmittedClassic, score) }
+            await fetchNetworkData()
+        }
+    }
+
