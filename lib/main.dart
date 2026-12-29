@@ -68,3 +68,8 @@ class _GameScreenState extends State<GameScreen>
   late final Ticker _ticker;
   Duration _lastTick = Duration.zero;
   bool _ready = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _feedback = FeedbackService(_storage);
