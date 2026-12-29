@@ -48,3 +48,8 @@ class GameCanvasPainter extends CustomPainter {
         canvas,
         center: Offset(orb.x, orb.y),
         radius: orb.radius,
+        level: orb.level,
+        scale: orb.scaleAnim,
+        angle: orb.angle,
+        squash: orb.squash,
+        flash: orb.flash,
