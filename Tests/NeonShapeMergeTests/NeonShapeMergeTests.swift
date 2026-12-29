@@ -33,3 +33,8 @@ final class NeonShapeMergeTests: XCTestCase {
     func testSupernovaOnTier9Merge() {
         var supernovaTriggered = false
         let engine = PhysicsEngine(
+            callbacks: EngineCallbacks(onSupernova: { supernovaTriggered = true })
+        )
+        engine.reset()
+        let r = GameConstants.levelRadii[9]
+        engine.orbs = [
