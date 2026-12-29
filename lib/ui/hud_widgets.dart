@@ -73,3 +73,8 @@ class TopHudBar extends StatelessWidget {
                       ),
                     ),
                   ],
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  'HIGH: $highScore',
+                  style: TextStyle(
