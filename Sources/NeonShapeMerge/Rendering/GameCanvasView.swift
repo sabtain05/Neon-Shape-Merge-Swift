@@ -73,3 +73,8 @@ struct GameCanvasView: View {
                 bgGrad,
                 center: CGPoint(x: boxRect.midX, y: boxRect.midY),
                 startRadius: 0,
+                endRadius: GameConstants.boxHeight * 0.7
+            )
+        )
+
+        var gridPath = Path()
