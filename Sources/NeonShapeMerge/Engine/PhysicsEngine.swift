@@ -433,3 +433,8 @@ final class PhysicsEngine: ObservableObject {
                             angVel: Double.random(in: -20...20) * 0.08,
                             squash: 0.28,
                             flash: 0.95
+                        )
+                    )
+                } else {
+                    maxTierReached = 9
+                    callbacks.onSupernova?()
