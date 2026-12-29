@@ -78,3 +78,8 @@ final class PhysicsEngine: ObservableObject {
     func advanceQueue() {
         currentLevel = nextLevel
         if queuedAfterNext >= 0 {
+            nextLevel = queuedAfterNext
+            queuedAfterNext = -1
+        } else {
+            nextLevel = rng.nextInt(in: 0...4)
+        }
