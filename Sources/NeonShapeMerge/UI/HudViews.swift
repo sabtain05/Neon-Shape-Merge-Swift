@@ -103,3 +103,8 @@ struct PillButton: View {
                         .stroke(color.opacity(0.65), lineWidth: 1)
                 )
                 .cornerRadius(7)
+        }
+        .buttonStyle(.plain)
+    }
+}
+
