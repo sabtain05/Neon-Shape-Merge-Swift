@@ -68,3 +68,8 @@ final class AudioHapticService: ObservableObject {
             let attack = min(1.0, (Double(i) / sampleRate) / 0.005)
             let decay = pow(0.001, t)
             data[i] = Float(wave * attack * decay) * gain
+        }
+
+        let player = AVAudioPlayerNode()
+        engine.attach(player)
+        engine.connect(player, to: engine.mainMixerNode, format: format)
