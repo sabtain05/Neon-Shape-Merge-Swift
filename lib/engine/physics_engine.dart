@@ -263,3 +263,8 @@ class PhysicsEngine {
 
   void _updateVfx(double dt) {
     final double drag = math.exp(-2.6 * dt);
+    for (final p in particles) {
+      p.vx *= drag;
+      p.vy *= drag;
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
