@@ -208,3 +208,8 @@ final class PhysicsEngine: ObservableObject {
             if orbs[i].scaleAnim < 1.0 {
                 orbs[i].scaleAnim = min(1.0, orbs[i].scaleAnim + clampedDt * 6.5)
             }
+            orbs[i].squash = orbs[i].squash > 0.001 ? orbs[i].squash * exp(-12.0 * clampedDt) : 0
+            orbs[i].flash = orbs[i].flash > 0.001 ? orbs[i].flash * exp(-9.0 * clampedDt) : 0
+
+            if !orbs[i].dead {
+                if !orbs[i].armed && (orbs[i].y - orbs[i].radius > GameConstants.dangerOffsetY + 4.0) {
