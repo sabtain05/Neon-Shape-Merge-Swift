@@ -8,3 +8,8 @@ final class NeonShapeMergeTests: XCTestCase {
         a.seed(UInt32(20261229) ^ 0x51A7F3C1)
         b.seed(UInt32(20261229) ^ 0x51A7F3C1)
         for _ in 0..<20 {
+            XCTAssertEqual(a.nextInt(in: 0...4), b.nextInt(in: 0...4))
+        }
+    }
+
+    @MainActor
