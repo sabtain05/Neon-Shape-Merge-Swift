@@ -43,3 +43,8 @@ public struct GameView: View {
                             GameCanvasView(engine: controller.engine)
                                 .onChange(of: timeline.date) { date in
                                     controller.stepFrame(at: date)
+                                }
+                        }
+                        .contentShape(Rectangle())
+                        .gesture(
+                            DragGesture(minimumDistance: 0)
