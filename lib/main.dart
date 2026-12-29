@@ -133,3 +133,8 @@ class _GameScreenState extends State<GameScreen>
       daily ? 'neon_board_daily' : 'neon_board_classic';
 
   void _loadScores() {
+    _engine.highScoreClassic = _storage.getInt('neon_high_classic', 0);
+    final String dailyKey = 'neon_high_daily_${utcDateSeed()}';
+    _engine.highScoreDaily = _storage.getInt(dailyKey, 0);
+  }
+
