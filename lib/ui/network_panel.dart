@@ -13,3 +13,8 @@ class GlobalNetworkPanel extends StatelessWidget {
   const GlobalNetworkPanel({
     super.key,
     required this.isDailyMode,
+    required this.totalPlayers,
+    required this.playerId,
+    required this.board,
+    required this.ticker,
+  });
