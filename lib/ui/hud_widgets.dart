@@ -13,3 +13,8 @@ class TopHudBar extends StatelessWidget {
   final int holdLevel;
   final int nextLevel;
   final double elapsedTime;
+  final VoidCallback onToggleMode;
+  final VoidCallback onToggleMute;
+  final VoidCallback onRestart;
+  final VoidCallback onOpenName;
+  final VoidCallback onHoldSwap;
