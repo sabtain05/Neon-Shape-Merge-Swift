@@ -88,3 +88,8 @@ struct GameCanvasView: View {
         for j in 1..<rows {
             let y = Double(j) * (GameConstants.boxHeight / Double(rows))
             gridPath.move(to: CGPoint(x: 0, y: y))
+            gridPath.addLine(to: CGPoint(x: GameConstants.boxWidth, y: y))
+        }
+        context.stroke(gridPath, with: .color(GameConstants.neonCyan.opacity(0.08)), lineWidth: 1.2)
+
+        for sw in engine.shockwaves.suffix(4) {
