@@ -118,3 +118,8 @@ final class PhysicsEngine: ObservableObject {
         accumulator = 0
         holdLevel = -1
         queuedAfterNext = -1
+        maxTierReached = 0
+        phase = .playing
+        seedForMode(date: date)
+        currentLevel = rng.nextInt(in: 0...4)
+        nextLevel = rng.nextInt(in: 0...4)
