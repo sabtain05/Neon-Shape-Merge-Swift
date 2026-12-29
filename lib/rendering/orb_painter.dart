@@ -58,3 +58,8 @@ void drawNeonOrb(
     ).createShader(Rect.fromCircle(center: specPos, radius: sr * 0.38));
   canvas.drawCircle(specPos, sr * 0.38, specPaint);
 
+  canvas.save();
+  canvas.rotate(angle);
+  _drawTierGlyph(canvas, sr, level, baseCol, alpha);
+  canvas.restore();
+
