@@ -63,3 +63,8 @@ final class AudioHapticService: ObservableObject {
             let freq = max(24.0, freqStart * pow(max(24.0, freqEnd) / max(24.0, freqStart), t))
             phase += 2.0 * Double.pi * freq / sampleRate
             let wave: Double = triangle
+                ? (2.0 / Double.pi) * asin(sin(phase))
+                : sin(phase)
+            let attack = min(1.0, (Double(i) / sampleRate) / 0.005)
+            let decay = pow(0.001, t)
+            data[i] = Float(wave * attack * decay) * gain
