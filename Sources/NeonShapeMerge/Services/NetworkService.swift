@@ -93,3 +93,8 @@ final class NetworkService: ObservableObject {
     private func syncLeaderboardName(path: String) async {
         let existing = await requestJson(method: "GET", urlString: "\(GameConstants.firebaseDbUrl)\(path)")
         if let dict = existing as? [String: Any], let sc = dict["score"] as? NSNumber {
+            _ = await requestJson(
+                method: "PUT",
+                urlString: "\(GameConstants.firebaseDbUrl)\(path)",
+                body: [
+                    "name": username,
