@@ -8,3 +8,8 @@ import 'package:neon_shape_merge/services/network_service.dart';
 void main() {
   test('Xoshiro128 produces deterministic sequence for daily seed', () {
     final a = Xoshiro128()..seed(20261229 ^ 0x51A7F3C1);
+    final b = Xoshiro128()..seed(20261229 ^ 0x51A7F3C1);
+    for (int i = 0; i < 20; i++) {
+      expect(a.nextInt(0, 4), equals(b.nextInt(0, 4)));
+    }
+  });
