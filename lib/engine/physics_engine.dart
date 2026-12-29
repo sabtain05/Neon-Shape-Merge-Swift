@@ -198,3 +198,8 @@ class PhysicsEngine {
   }
 
   void update(double dt) {
+    final double clampedDt = dt.clamp(0.0, 0.1);
+    elapsedTime += clampedDt;
+    if (phase != GamePhase.playing) return;
+
+    if (screenShake > 0.0) {
