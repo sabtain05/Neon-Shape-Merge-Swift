@@ -13,3 +13,8 @@ class StorageService {
       if (await target.exists()) {
         final String raw = await target.readAsString();
         final dynamic decoded = jsonDecode(raw);
+        if (decoded is Map<String, dynamic>) {
+          for (final entry in decoded.entries) {
+            if (entry.value is String) {
+              _cache[entry.key] = entry.value as String;
+            }
