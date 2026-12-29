@@ -153,3 +153,8 @@ final class PhysicsEngine: ObservableObject {
     }
 
     func computeGhostY(x: Double, radius r: Double) -> Double {
+        var bestY = GameConstants.boxHeight - r
+        for orb in orbs where !orb.dead {
+            let dx = x - orb.x
+            let rSum = r + orb.radius
+            if abs(dx) < rSum {
