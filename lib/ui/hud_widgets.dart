@@ -28,3 +28,8 @@ class TopHudBar extends StatelessWidget {
     required this.isMuted,
     required this.holdLevel,
     required this.nextLevel,
+    required this.elapsedTime,
+    required this.onToggleMode,
+    required this.onToggleMute,
+    required this.onRestart,
+    required this.onOpenName,
