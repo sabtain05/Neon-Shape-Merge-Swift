@@ -98,3 +98,8 @@ void main() {
         armed: true,
         scaleAnim: 1.0,
       ),
+    );
+    final String raw = engine.serializeBoard();
+
+    final restored = PhysicsEngine();
+    expect(restored.deserializeBoard(raw), isTrue);
