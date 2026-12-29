@@ -523,3 +523,8 @@ class PhysicsEngine {
       final double life = 0.45 + _vfxRng.nextDouble() * 0.50;
       particles.add(
         Particle(
+          x: x,
+          y: y,
+          vx: math.cos(ang) * spd,
+          vy: math.sin(ang) * spd,
+          color: color,
