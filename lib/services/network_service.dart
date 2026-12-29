@@ -68,3 +68,8 @@ class NetworkService {
     final String? saved = _storage.getString('neon_player_id');
     if (saved != null && RegExp(r'^[a-zA-Z0-9_-]{6,32}$').hasMatch(saved)) {
       return saved;
+    }
+    final String ts = DateTime.now().millisecondsSinceEpoch.toRadixString(36);
+    final String salt = _rand.nextInt(1 << 30).toRadixString(36);
+    final String generated = 'p_${ts}_$salt';
+    await _storage.setString('neon_player_id', generated);
