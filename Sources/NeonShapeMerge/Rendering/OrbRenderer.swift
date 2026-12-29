@@ -63,3 +63,8 @@ enum OrbRenderer {
             layer.stroke(
                 Path(ellipseIn: rimRect),
                 with: .color(Color.white.opacity(0.75 * alpha)),
+                lineWidth: rimWidth
+            )
+
+            if flash > 0.01 {
+                layer.fill(
