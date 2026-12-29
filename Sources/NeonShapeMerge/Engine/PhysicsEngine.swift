@@ -98,3 +98,8 @@ final class PhysicsEngine: ObservableObject {
             queuedAfterNext = nextLevel
             nextLevel = currentLevel
             currentLevel = retrieved
+            setAimX(hoverX)
+        }
+        callbacks.onBoardChanged?()
+    }
+
