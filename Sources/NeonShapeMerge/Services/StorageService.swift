@@ -33,3 +33,5 @@ final class StorageService {
 
     func remove(forKey key: String) {
         defaults.removeObject(forKey: key)
+    }
+}
