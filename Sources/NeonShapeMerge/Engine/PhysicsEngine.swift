@@ -408,3 +408,8 @@ final class PhysicsEngine: ObservableObject {
                 spawnShockwave(x: m.x, y: m.y, maxR: GameConstants.levelRadii[min(m.nextLevel, 9)] * 2.5 + 40.0, color: mCol, life: 0.42 + Double(m.nextLevel) * 0.03)
                 let label = "+\(pts)\(combo > 1 ? " (x\(combo))" : "")"
                 floatingTexts.append(FloatingText(x: m.x, y: m.y, text: label, color: mCol, life: 1.0, maxLife: 1.0))
+
+                if m.nextLevel >= 6 || combo >= 3 { hitstopTimer = max(hitstopTimer, 0.038) }
+                if m.nextLevel >= 7 {
+                    screenShake += Double(m.nextLevel - 6) * 4.5
+                    callbacks.onHighTierMerge?(m.nextLevel + 1)
