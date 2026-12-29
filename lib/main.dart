@@ -63,3 +63,8 @@ class _GameScreenState extends State<GameScreen>
     with SingleTickerProviderStateMixin {
   final StorageService _storage = StorageService();
   late final FeedbackService _feedback;
+  late final NetworkService _network;
+  late final PhysicsEngine _engine;
+  late final Ticker _ticker;
+  Duration _lastTick = Duration.zero;
+  bool _ready = false;
