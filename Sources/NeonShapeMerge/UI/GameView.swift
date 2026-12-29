@@ -98,3 +98,8 @@ public struct GameView: View {
                             Task { await controller.network.registerProfile("") }
                         }
                     }
+                )
+            }
+        }
+        .task {
+            let hasName = await controller.bootstrap()
