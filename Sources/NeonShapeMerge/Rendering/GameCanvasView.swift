@@ -98,3 +98,8 @@ struct GameCanvasView: View {
             context.drawLayer { wave in
                 wave.addFilter(.blur(radius: 10))
                 wave.stroke(
+                    Path(ellipseIn: rect),
+                    with: .color(GameConstants.neonCyan.opacity(0.18 * a)),
+                    lineWidth: 16 * a
+                )
+            }
