@@ -13,3 +13,8 @@ enum GameConstants {
     static let dropCooldown: Double = 0.45
 
     static let firebaseDbUrl = "https://neonshapemerge-default-rtdb.firebaseio.com"
+
+    static let bgColor = Color(red: 10 / 255, green: 15 / 255, blue: 30 / 255)
+    static let panelBg = Color(red: 15 / 255, green: 20 / 255, blue: 40 / 255)
+    static let neonCyan = Color(red: 0, green: 1, blue: 1)
+    static let neonGold = Color(red: 1, green: 215 / 255, blue: 0)
