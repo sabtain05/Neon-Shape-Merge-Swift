@@ -93,3 +93,8 @@ final class PhysicsEngine: ObservableObject {
             holdLevel = currentLevel
             advanceQueue()
         } else {
+            let retrieved = holdLevel
+            holdLevel = -1
+            queuedAfterNext = nextLevel
+            nextLevel = currentLevel
+            currentLevel = retrieved
