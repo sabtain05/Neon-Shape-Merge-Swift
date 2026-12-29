@@ -218,3 +218,8 @@ class _GameScreenState extends State<GameScreen>
         child: Column(
           children: [
             TopHudBar(
+              score: _engine.score,
+              highScore: _engine.activeHighScore,
+              rival: rival,
+              isDailyMode: _engine.isDailyMode,
+              isMuted: _feedback.isMuted,
