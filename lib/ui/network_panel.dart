@@ -73,3 +73,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                       Text(
                         'Waiting for Tier 8+ merges...',
                         style: TextStyle(
+                          color: Colors.white.withValues(alpha: 0.45),
+                          fontSize: 10,
+                        ),
+                      )
+                    else
