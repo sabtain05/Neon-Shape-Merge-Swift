@@ -13,3 +13,8 @@ struct TopHudBar: View {
     let onToggleMute: () -> Void
     let onRestart: () -> Void
     let onOpenName: () -> Void
+    let onHoldSwap: () -> Void
+
+    var body: some View {
+        let modeCol = isDailyMode ? GameConstants.neonGold : GameConstants.neonCyan
+        HStack(alignment: .top, spacing: 6) {
