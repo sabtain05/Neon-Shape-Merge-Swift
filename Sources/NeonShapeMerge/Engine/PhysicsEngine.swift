@@ -363,3 +363,8 @@ final class PhysicsEngine: ObservableObject {
                             let invM = (1.0 / orbs[i].mass) + (1.0 / orbs[j].mass)
                             let jImp = -(1.0 + GameConstants.restitution) * vn / invM
                             let impX = nx * jImp
+                            let impY = ny * jImp
+
+                            orbs[i].vx -= impX / orbs[i].mass
+                            orbs[i].vy -= impY / orbs[i].mass
+                            orbs[j].vx += impX / orbs[j].mass
