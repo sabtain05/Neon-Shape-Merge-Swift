@@ -273,3 +273,8 @@ class PhysicsEngine {
     particles.removeWhere((p) => p.life <= 0.0);
 
     for (final sw in shockwaves) {
+      sw.life -= dt;
+      final double prog = 1.0 - (sw.life / sw.maxLife).clamp(0.0, 1.0);
+      sw.radius = 14.0 + (sw.maxRadius - 14.0) * (1.0 - math.pow(1.0 - prog, 2.5));
+    }
+    shockwaves.removeWhere((sw) => sw.life <= 0.0);
