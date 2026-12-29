@@ -283,3 +283,8 @@ final class PhysicsEngine: ObservableObject {
                     if imp > 85.0 {
                         orbs[i].squash = min(0.22, imp / 1400.0)
                         if imp > maxImpact { maxImpact = imp; maxImpactLvl = orbs[i].level }
+                    }
+                } else if orbs[i].x + orbs[i].radius > GameConstants.boxWidth {
+                    let imp = abs(orbs[i].vx)
+                    orbs[i].x = GameConstants.boxWidth - orbs[i].radius
+                    orbs[i].vx *= -GameConstants.restitution
