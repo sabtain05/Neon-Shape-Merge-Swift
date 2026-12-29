@@ -58,3 +58,8 @@ struct TopHudBar: View {
             SlotBox(
                 label: "NEXT",
                 borderColor: .white.opacity(0.4),
+                orbLevel: nextLevel,
+                angle: elapsedTime * 0.6,
+                action: nil
+            )
+        }
