@@ -93,3 +93,8 @@ class TopHudBar extends StatelessWidget {
             children: [
               Row(
                 children: [
+                  _PillButton(
+                    label: isDailyMode ? 'DAILY' : 'CLASSIC',
+                    color: modeCol,
+                    onTap: onToggleMode,
+                  ),
