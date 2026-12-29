@@ -288,3 +288,8 @@ class EvolutionRingBar extends StatelessWidget {
           final bool unlocked = i <= maxTierReached;
           return MiniOrbWidget(
             level: i,
+            radius: 5.5 + i * 0.72,
+            alpha: unlocked ? 1.0 : 0.25,
+            angle: unlocked ? elapsedTime * 0.5 : 0.0,
+          );
+        }),
