@@ -398,3 +398,8 @@ class PhysicsEngine {
             final double relVx = b.vx - a.vx;
             final double relVy = b.vy - a.vy;
             final double vn = relVx * nx + relVy * ny;
+
+            if (vn < 0.0) {
+              final double invM = (1.0 / a.mass) + (1.0 / b.mass);
+              final double jImp = -(1.0 + kRestitution) * vn / invM;
+              final double impX = nx * jImp;
