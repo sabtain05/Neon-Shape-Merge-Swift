@@ -308,3 +308,8 @@ final class PhysicsEngine: ObservableObject {
                         orbs[i].squash = min(0.26, imp / 1300.0)
                         if imp > maxImpact { maxImpact = imp; maxImpactLvl = orbs[i].level }
                     }
+                }
+            }
+
+            let count = orbs.count
+            for i in 0..<count where !orbs[i].dead {
