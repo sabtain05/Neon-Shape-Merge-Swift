@@ -193,3 +193,8 @@ class _GameScreenState extends State<GameScreen>
       currentName: _network.username,
       isEdit: isEdit,
     );
+    if (entered != null) {
+      await _network.registerProfile(entered);
+    }
+  }
+
