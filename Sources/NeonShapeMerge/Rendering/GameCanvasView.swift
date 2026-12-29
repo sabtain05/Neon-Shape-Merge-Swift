@@ -138,3 +138,8 @@ struct GameCanvasView: View {
     private func drawGhostAim(in context: inout GraphicsContext) {
         guard engine.phase == .playing, engine.dropTimer <= 0 else { return }
         let r = GameConstants.levelRadii[engine.currentLevel]
+        let ghostY = engine.computeGhostY(x: engine.hoverX, radius: r)
+        let curCol = GameConstants.levelColors[engine.currentLevel]
+
+        var dash = Path()
+        var y = GameConstants.spawnOffsetY + r
