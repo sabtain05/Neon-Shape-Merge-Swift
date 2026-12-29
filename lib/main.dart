@@ -268,3 +268,8 @@ class _GameScreenState extends State<GameScreen>
                               _engine.setAimX(
                                 _toBoxX(details.localPosition, playSize),
                               );
+                            }
+                          },
+                          onPanEnd: (_) {
+                            if (_engine.phase == GamePhase.playing) {
+                              _engine.dropCurrentOrb();
