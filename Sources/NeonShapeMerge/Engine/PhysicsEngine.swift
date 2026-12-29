@@ -323,3 +323,8 @@ final class PhysicsEngine: ObservableObject {
                         var dist = sqrt(dist2)
                         if dist == 0 { dist = 0.1 }
 
+                        orbs[i].armed = true
+                        orbs[j].armed = true
+
+                        if orbs[i].level == orbs[j].level {
+                            orbs[i].dead = true
