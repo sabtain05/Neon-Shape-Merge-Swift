@@ -48,3 +48,8 @@ public struct GameView: View {
                         .contentShape(Rectangle())
                         .gesture(
                             DragGesture(minimumDistance: 0)
+                                .onChanged { value in
+                                    guard controller.engine.phase == .playing, !showNameModal else { return }
+                                    controller.engine.setAimX(toBoxX(value.location.x, in: geo.size))
+                                }
+                                .onEnded { value in
