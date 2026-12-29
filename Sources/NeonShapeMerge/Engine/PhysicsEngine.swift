@@ -383,3 +383,8 @@ final class PhysicsEngine: ObservableObject {
                                     maxImpact = imp
                                     maxImpactLvl = max(orbs[i].level, orbs[j].level)
                                 }
+                            }
+                        }
+                    }
+                }
+            }
