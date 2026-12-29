@@ -183,3 +183,8 @@ struct GameCanvasView: View {
 
                 let r2 = r1 * 1.4
                 layer.fill(Path(ellipseIn: CGRect(x: pos.x - r2, y: pos.y - r2, width: r2 * 2, height: r2 * 2)), with: .color(p.color.opacity(a * 0.55)))
+            }
+        }
+    }
+
+    private func drawFloatingTexts(in context: inout GraphicsContext) {
