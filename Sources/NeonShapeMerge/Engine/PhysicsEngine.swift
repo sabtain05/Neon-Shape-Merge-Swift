@@ -448,3 +448,8 @@ final class PhysicsEngine: ObservableObject {
             }
 
             if score > activeHighScore {
+                activeHighScore = score
+                callbacks.onHighScore?(isDailyMode, score)
+            }
+            callbacks.onBoardChanged?()
+        }
