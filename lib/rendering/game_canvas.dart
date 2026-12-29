@@ -133,3 +133,8 @@ class GameCanvasPainter extends CustomPainter {
             kDangerRed.withValues(
               alpha: (engine.dangerGlow * pulse).clamp(0.0, 0.7),
             ),
+            kDangerRed.withValues(alpha: 0.0),
+          ],
+        ).createShader(const Rect.fromLTWH(0, 0, kBoxWidth, kBoxHeight * 0.24));
+      canvas.drawRect(
+        const Rect.fromLTWH(0, 0, kBoxWidth, kBoxHeight * 0.24),
