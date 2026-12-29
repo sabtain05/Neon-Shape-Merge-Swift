@@ -268,3 +268,8 @@ final class PhysicsEngine: ObservableObject {
 
         for _ in 0..<GameConstants.substeps {
             for i in orbs.indices where !orbs[i].dead {
+                orbs[i].vy += GameConstants.gravity * sdt
+                orbs[i].x += orbs[i].vx * sdt
+                orbs[i].y += orbs[i].vy * sdt
+                orbs[i].angle += orbs[i].angVel * sdt
+                orbs[i].angVel *= 0.997
