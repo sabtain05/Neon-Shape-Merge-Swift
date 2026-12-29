@@ -228,3 +228,8 @@ class GameCanvasPainter extends CustomPainter {
       final double a = (t.life / t.maxLife).clamp(0.0, 1.0);
       final TextPainter tp = TextPainter(
         text: TextSpan(
+          text: t.text,
+          style: TextStyle(
+            color: t.color.withValues(alpha: a),
+            fontSize: 22,
+            fontWeight: FontWeight.w800,
