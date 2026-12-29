@@ -203,3 +203,8 @@ final class NetworkService: ObservableObject {
         return .none
     }
 
+    nonisolated static func parseBoardData(_ data: [String: Any]) -> [LeaderboardEntry] {
+        var entries: [LeaderboardEntry] = []
+        for (key, value) in data {
+            guard let dict = value as? [String: Any] else { continue }
+            let rawName = (dict["name"] as? String) ?? "Anon"
