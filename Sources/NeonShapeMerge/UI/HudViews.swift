@@ -128,3 +128,8 @@ struct SlotBox: View {
                     .foregroundColor(.white.opacity(0.35))
                     .frame(height: 32)
             }
+        }
+        .frame(width: 50, height: 56)
+        .background(GameConstants.panelBg.opacity(0.92))
+        .overlay(
+            RoundedRectangle(cornerRadius: 10)
