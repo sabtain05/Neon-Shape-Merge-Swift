@@ -163,3 +163,8 @@ class NetworkService {
     if (now.difference(_lastSubmit).inMilliseconds < 3000) return;
     _lastSubmit = now;
 
+    final String path = isDaily
+        ? '/leaderboard_daily/${utcDateSeed()}/$playerId.json'
+        : '/leaderboard_classic/$playerId.json';
+
+    final dynamic res = await _requestJson('PUT', '$kFirebaseDbUrl$path', {
