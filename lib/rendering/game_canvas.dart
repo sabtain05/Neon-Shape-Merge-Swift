@@ -143,3 +143,8 @@ class GameCanvasPainter extends CustomPainter {
     }
   }
 
+  void _drawDangerLine(Canvas canvas) {
+    final double alpha = 0.5 +
+        0.45 * math.sin(engine.elapsedTime * (4.0 + engine.dangerGlow * 10.0));
+    final Paint linePaint = Paint()
+      ..color = kDangerRed.withValues(alpha: alpha.clamp(0.0, 1.0))
