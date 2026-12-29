@@ -33,3 +33,8 @@ final class PhysicsEngine: ObservableObject {
     var orbs: [Orb] = []
     var particles: [Particle] = []
     var shockwaves: [Shockwave] = []
+    var floatingTexts: [FloatingText] = []
+
+    var queuedAfterNext: Int = -1
+    var hoverX: Double = GameConstants.boxWidth * 0.5
+    var dropTimer: Double = 0
