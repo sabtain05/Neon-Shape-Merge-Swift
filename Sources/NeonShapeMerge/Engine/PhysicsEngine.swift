@@ -303,3 +303,8 @@ final class PhysicsEngine: ObservableObject {
                     orbs[i].vx *= GameConstants.friction
                     orbs[i].armed = true
                     let targetAng = orbs[i].vx / max(orbs[i].radius, 12.0)
+                    orbs[i].angVel += (targetAng - orbs[i].angVel) * 0.15
+                    if imp > 95.0 {
+                        orbs[i].squash = min(0.26, imp / 1300.0)
+                        if imp > maxImpact { maxImpact = imp; maxImpactLvl = orbs[i].level }
+                    }
