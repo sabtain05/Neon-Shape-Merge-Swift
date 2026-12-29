@@ -93,3 +93,8 @@ class _GameScreenState extends State<GameScreen>
       ),
     );
     _ticker = createTicker(_onTick)..start();
+    unawaited(_bootstrap());
+  }
+
+  Future<void> _bootstrap() async {
+    await _storage.init();
