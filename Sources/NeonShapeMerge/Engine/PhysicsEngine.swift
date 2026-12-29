@@ -88,3 +88,8 @@ final class PhysicsEngine: ObservableObject {
 
     func doHoldSwap() {
         guard phase == .playing else { return }
+        callbacks.onSwap?()
+        if holdLevel < 0 {
+            holdLevel = currentLevel
+            advanceQueue()
+        } else {
