@@ -38,3 +38,8 @@ class NetworkService {
   DateTime _lastTicker = DateTime.fromMillisecondsSinceEpoch(0);
   String _lastTickerMsg = '';
   Timer? _pollTimer;
+
+  NetworkService(this._storage, {this.onUpdate});
+
+  void startPolling() {
+    _pollTimer?.cancel();
