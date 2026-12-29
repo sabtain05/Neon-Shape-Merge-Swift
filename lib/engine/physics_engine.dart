@@ -453,3 +453,8 @@ class PhysicsEngine {
           kLevelRadii[math.min(m.nextLevel, 9)] * 2.5 + 40.0,
           mCol,
           0.42 + m.nextLevel * 0.03,
+        );
+        final String label = '+$pts${combo > 1 ? ' (x$combo)' : ''}';
+        floatingTexts.add(
+          FloatingText(x: m.x, y: m.y, text: label, color: mCol, life: 1.0, maxLife: 1.0),
+        );
