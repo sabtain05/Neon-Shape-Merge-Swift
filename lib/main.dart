@@ -128,3 +128,8 @@ class _GameScreenState extends State<GameScreen>
     _engine.update(dt);
     if (mounted) setState(() {});
   }
+
+  String _boardKey(bool daily) =>
+      daily ? 'neon_board_daily' : 'neon_board_classic';
+
+  void _loadScores() {
