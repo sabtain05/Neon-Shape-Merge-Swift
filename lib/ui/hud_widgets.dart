@@ -63,3 +63,8 @@ class TopHudBar extends StatelessWidget {
                     ),
                     Flexible(
                       child: Text(
+                        '$score',
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 22,
