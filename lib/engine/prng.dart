@@ -48,3 +48,8 @@ class Xoshiro128 {
     return res;
   }
 
+  int nextInt(int lo, int hi) {
+    final int span = hi - lo + 1;
+    return lo + (nextUint32() % span);
+  }
+}
