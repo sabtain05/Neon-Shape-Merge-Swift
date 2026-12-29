@@ -153,3 +153,8 @@ class PhysicsEngine {
         x: clampedX,
         y: kSpawnOffsetY,
         level: currentLevel,
+        radius: r,
+        mass: r * r,
+        angVel: (_vfxRng.nextInt(31) - 15) * 0.05,
+        squash: 0.18,
+        flash: 0.25,
