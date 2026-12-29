@@ -58,3 +58,8 @@ struct GameCanvasView: View {
 
                 let borderCol = engine.isDailyMode ? GameConstants.neonGold : GameConstants.neonCyan
                 scene.stroke(boxPath, with: .color(borderCol.opacity(0.65)), lineWidth: 3.0)
+            }
+        }
+    }
+
+    private func drawReactiveGrid(in context: inout GraphicsContext, boxRect: CGRect) {
