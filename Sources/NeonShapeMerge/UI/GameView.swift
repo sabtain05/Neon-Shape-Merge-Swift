@@ -83,3 +83,8 @@ public struct GameView: View {
                     ticker: controller.network.ticker
                 )
             }
+
+            if showNameModal {
+                NameModalView(
+                    text: $nameInput,
+                    isEdit: nameModalIsEdit,
