@@ -198,3 +198,8 @@ class GameCanvasPainter extends CustomPainter {
       canvas.drawCircle(Offset(sw.x, sw.y), sw.radius, paint);
     }
   }
+
+  void _drawParticles(Canvas canvas) {
+    for (final p in engine.particles) {
+      final double a = (p.life / p.maxLife).clamp(0.0, 1.0);
+      final Offset pos = Offset(p.x, p.y);
