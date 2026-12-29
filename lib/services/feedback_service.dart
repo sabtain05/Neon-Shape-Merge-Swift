@@ -8,3 +8,8 @@ class FeedbackService {
   DateTime _lastCollision = DateTime.fromMillisecondsSinceEpoch(0);
 
   FeedbackService(this._storage) {
+    _muted = _storage.getBool('neon_muted', false);
+  }
+
+  bool get isMuted => _muted;
+
