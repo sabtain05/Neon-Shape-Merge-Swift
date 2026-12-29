@@ -133,3 +133,8 @@ class PhysicsEngine {
     hitstopTimer = 0.0;
     screenShake = 0.0;
     _accumulator = 0.0;
+    holdLevel = -1;
+    queuedAfterNext = -1;
+    maxTierReached = 0;
+    phase = GamePhase.playing;
+    seedForMode(now);
