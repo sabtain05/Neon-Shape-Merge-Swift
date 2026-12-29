@@ -188,3 +188,8 @@ class NetworkService {
     final String msg = tier >= 10
         ? '$username hit SUPERNOVA!'
         : '$username forged Tier $tier!';
+    final int diffMs = now.difference(_lastTicker).inMilliseconds;
+    if (diffMs < 5000 || (msg == _lastTickerMsg && diffMs < 30000)) return;
+    _lastTicker = now;
+    _lastTickerMsg = msg;
+
