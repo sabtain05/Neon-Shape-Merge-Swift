@@ -15,7 +15,7 @@ A **100% pure Swift & SwiftUI** iOS mobile game ported from [Neon Shape-Merge](h
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/sabtain05/Neon-Shape-Merge-Mobile.git
+   git clone https://github.com/sabtain05/Neon-Shape-Merge-Swift.git
    ```
 2. Open `Package.swift` in **Xcode 15+** (macOS) or **Swift Playgrounds** (iPad).
 3. Select the **`NeonShapeMergeApp`** scheme and an iOS 16+ Simulator or iPhone, then press **⌘R** to run (or **⌘U** to run `NeonShapeMergeTests`).
