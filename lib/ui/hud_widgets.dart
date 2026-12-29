@@ -163,3 +163,8 @@ class TopHudBar extends StatelessWidget {
         style: TextStyle(
           color: kNeonCyan,
           fontSize: 11,
+          fontWeight: FontWeight.w700,
+        ),
+      );
+    }
+    return const SizedBox(height: 13);
