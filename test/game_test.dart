@@ -83,3 +83,8 @@ void main() {
 
   test('Board serialization round-trips cleanly', () {
     final engine = PhysicsEngine();
+    engine.reset();
+    engine.score = 1240;
+    engine.holdLevel = 3;
+    engine.orbs.add(
+      Orb(
