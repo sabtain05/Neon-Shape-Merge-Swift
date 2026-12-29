@@ -148,3 +148,8 @@ struct GameCanvasView: View {
             dash.addLine(to: CGPoint(x: engine.hoverX, y: min(y + 9.0, ghostY - r)))
             y += 18.0
         }
+        context.stroke(dash, with: .color(curCol.opacity(0.38)), style: StrokeStyle(lineWidth: 2.2, lineCap: .round))
+
+        let ringRect = CGRect(x: engine.hoverX - r, y: ghostY - r, width: r * 2, height: r * 2)
+        context.stroke(Path(ellipseIn: ringRect), with: .color(curCol.opacity(0.34)), lineWidth: 2.2)
+    }
