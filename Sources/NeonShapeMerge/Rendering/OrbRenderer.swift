@@ -103,3 +103,8 @@ enum OrbRenderer {
             context.stroke(polygonPath(radius: r * 0.44, sides: 6), with: .color(col), style: style)
         case 6:
             context.stroke(starPath(outerR: r * 0.48, innerR: r * 0.24, points: 4), with: .color(col), style: style)
+        case 7:
+            context.stroke(starPath(outerR: r * 0.48, innerR: r * 0.25, points: 6), with: .color(col), style: style)
+            let ringR = r * 0.58
+            context.stroke(Path(ellipseIn: CGRect(x: -ringR, y: -ringR, width: ringR * 2, height: ringR * 2)), with: .color(col), lineWidth: sw * 0.7)
+        case 8:
