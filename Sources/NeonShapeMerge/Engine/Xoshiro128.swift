@@ -8,3 +8,8 @@ struct Xoshiro128 {
     }
 
     private static func splitMix32(_ x: inout UInt32) -> UInt32 {
+        x = x &+ 0x9E3779B9
+        var z = x
+        z = (z ^ (z >> 16)) &* 0x85EBCA6B
+        z = (z ^ (z >> 13)) &* 0xC2B2AE35
+        return z ^ (z >> 16)
