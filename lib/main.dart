@@ -198,3 +198,8 @@ class _GameScreenState extends State<GameScreen>
     }
   }
 
+  double _toBoxX(Offset localPos, Size renderSize) {
+    final double scale = math.min(
+      renderSize.width / kBoxWidth,
+      renderSize.height / kBoxHeight,
+    );
