@@ -213,3 +213,8 @@ class _SlotBox extends StatelessWidget {
   final int orbLevel;
   final double angle;
   final VoidCallback? onTap;
+
+  const _SlotBox({
+    required this.label,
+    required this.borderColor,
+    required this.orbLevel,
