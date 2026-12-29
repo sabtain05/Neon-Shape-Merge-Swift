@@ -18,3 +18,8 @@ final class PhysicsEngine: ObservableObject {
     @Published var phase: GamePhase = .title
     @Published var isDailyMode: Bool = false
     @Published var score: Int = 0
+    @Published var highScoreClassic: Int = 0
+    @Published var highScoreDaily: Int = 0
+    @Published var currentLevel: Int = 0
+    @Published var nextLevel: Int = 0
+    @Published var holdLevel: Int = -1
