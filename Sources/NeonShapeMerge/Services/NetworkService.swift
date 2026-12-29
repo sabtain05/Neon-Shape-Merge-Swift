@@ -83,3 +83,8 @@ final class NetworkService: ObservableObject {
         _ = await requestJson(
             method: "PUT",
             urlString: "\(GameConstants.firebaseDbUrl)/players/\(playerId).json",
+            body: ["name": username, "time": nowMs]
+        )
+        await syncLeaderboardName(path: "/leaderboard_classic/\(playerId).json")
+        await syncLeaderboardName(path: "/leaderboard_daily/\(utcDateSeed())/\(playerId).json")
+        await fetchNetworkData()
