@@ -33,3 +33,8 @@ void drawNeonOrb(
 
   final Rect rect = Rect.fromCircle(center: Offset.zero, radius: sr);
   final Color coreDark = Color.lerp(
+    const Color(0xFF0A0F21),
+    baseCol,
+    0.26,
+  )!;
+  final Paint bodyPaint = Paint()
