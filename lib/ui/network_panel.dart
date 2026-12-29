@@ -118,3 +118,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                       for (int i = 0; i < board.length && i < 5; i++)
                         _LeaderboardRow(
                           rank: i + 1,
+                          entry: board[i],
+                          isSelf: board[i].id == playerId,
+                        ),
+                  ],
+                ),
