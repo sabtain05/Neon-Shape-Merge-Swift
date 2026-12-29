@@ -168,3 +168,8 @@ public struct GameView: View {
 
 @MainActor
 final class GameController: ObservableObject {
+    let storage = StorageService()
+    let audio: AudioHapticService
+    let network: NetworkService
+    let engine: PhysicsEngine
+    private var lastFrameDate: Date?
