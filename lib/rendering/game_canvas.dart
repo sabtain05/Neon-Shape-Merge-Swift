@@ -168,3 +168,8 @@ class GameCanvasPainter extends CustomPainter {
 
     final Paint dashPaint = Paint()
       ..color = curCol.withValues(alpha: 0.38)
+      ..strokeWidth = 2.2
+      ..strokeCap = StrokeCap.round;
+
+    for (double y = kSpawnOffsetY + r; y < ghostY - r; y += 18.0) {
+      final double segEnd = math.min(y + 9.0, ghostY - r);
