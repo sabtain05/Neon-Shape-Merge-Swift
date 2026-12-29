@@ -488,3 +488,8 @@ final class PhysicsEngine: ObservableObject {
     @discardableResult
     func deserializeBoard(_ raw: String) -> Bool {
         let parts = raw.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
+        guard parts.count >= 13 else { return false }
+        let savedDay = Int(parts[0]) ?? 0
+        if isDailyMode && savedDay != activeDaySeed { return false }
+
+        let savedCount = Int(parts[11]) ?? 0
