@@ -83,3 +83,8 @@ final class PhysicsEngine: ObservableObject {
         } else {
             nextLevel = rng.nextInt(in: 0...4)
         }
+        setAimX(hoverX)
+    }
+
+    func doHoldSwap() {
+        guard phase == .playing else { return }
