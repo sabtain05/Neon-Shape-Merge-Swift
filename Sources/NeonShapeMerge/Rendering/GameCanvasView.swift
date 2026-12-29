@@ -128,3 +128,8 @@ struct GameCanvasView: View {
             path.addLine(to: CGPoint(x: min(x + 12.0, GameConstants.boxWidth), y: GameConstants.dangerOffsetY))
             x += 22.0
         }
+        context.stroke(
+            path,
+            with: .color(GameConstants.dangerRed.opacity(min(max(alpha, 0), 1))),
+            style: StrokeStyle(lineWidth: 2.5 + engine.dangerGlow * 1.5, lineCap: .round)
+        )
