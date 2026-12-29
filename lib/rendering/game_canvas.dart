@@ -203,3 +203,8 @@ class GameCanvasPainter extends CustomPainter {
     for (final p in engine.particles) {
       final double a = (p.life / p.maxLife).clamp(0.0, 1.0);
       final Offset pos = Offset(p.x, p.y);
+      final Offset tail = Offset(p.x - p.vx * 0.025, p.y - p.vy * 0.025);
+      final Paint trailPaint = Paint()
+        ..color = p.color.withValues(alpha: (a * 0.6).clamp(0.0, 1.0))
+        ..strokeWidth = math.max(1.0, p.radius * a * 0.9)
+        ..blendMode = BlendMode.plus
