@@ -78,3 +78,8 @@ struct NetworkPanelView: View {
         .padding(.horizontal, 12)
         .padding(.vertical, 7)
         .frame(maxWidth: .infinity)
+        .background(GameConstants.panelBg)
+        .overlay(
+            Rectangle()
+                .frame(height: 1)
+                .foregroundColor(GameConstants.neonCyan.opacity(0.45)),
