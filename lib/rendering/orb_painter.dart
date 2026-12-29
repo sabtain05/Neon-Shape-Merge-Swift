@@ -133,3 +133,8 @@ void _drawPolygon(Canvas canvas, double radius, int sides, Paint paint) {
     final double a = (i * 2.0 * math.pi / sides) - math.pi * 0.5;
     final double px = math.cos(a) * radius;
     final double py = math.sin(a) * radius;
+    if (i == 0) {
+      path.moveTo(px, py);
+    } else {
+      path.lineTo(px, py);
+    }
