@@ -123,3 +123,8 @@ class NetworkService {
       _requestJson(
         'GET',
         '$kFirebaseDbUrl/leaderboard_classic.json?orderBy=%22score%22&limitToLast=10',
+      ),
+      _requestJson(
+        'GET',
+        '$kFirebaseDbUrl/leaderboard_daily/$dayKey.json?orderBy=%22score%22&limitToLast=10',
+      ),
