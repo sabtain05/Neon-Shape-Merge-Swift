@@ -508,3 +508,8 @@ class PhysicsEngine {
         }
       }
 
+      if (score > activeHighScore) {
+        activeHighScore = score;
+        callbacks.onHighScore?.call(isDailyMode, score);
+      }
+      callbacks.onBoardChanged?.call();
