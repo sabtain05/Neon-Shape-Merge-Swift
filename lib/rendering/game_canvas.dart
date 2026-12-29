@@ -283,3 +283,8 @@ class MiniOrbWidget extends StatelessWidget {
 
 class _MiniOrbPainter extends CustomPainter {
   final int level;
+  final double radius;
+  final double alpha;
+  final double angle;
+
+  const _MiniOrbPainter({
