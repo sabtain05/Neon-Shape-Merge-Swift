@@ -173,3 +173,8 @@ class _GameScreenState extends State<GameScreen>
   }
 
   void _switchMode() {
+    if (_engine.phase == GamePhase.playing) _saveBoardState();
+    _engine.isDailyMode = !_engine.isDailyMode;
+    _engine.activeDaySeed = utcDateSeed();
+    _loadScores();
+    _engine.particles.clear();
