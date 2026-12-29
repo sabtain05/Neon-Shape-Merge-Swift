@@ -103,3 +103,8 @@ struct GameCanvasView: View {
                     lineWidth: 16 * a
                 )
             }
+        }
+
+        if engine.dangerGlow > 0.01 {
+            let pulse = 0.35 + 0.25 * sin(engine.elapsedTime * 10.0)
+            let dangerRect = CGRect(x: 0, y: 0, width: GameConstants.boxWidth, height: GameConstants.boxHeight * 0.24)
