@@ -143,3 +143,8 @@ void _drawPolygon(Canvas canvas, double radius, int sides, Paint paint) {
   canvas.drawPath(path, paint);
 }
 
+void _drawStar(
+  Canvas canvas,
+  double outerR,
+  double innerR,
+  int points,
