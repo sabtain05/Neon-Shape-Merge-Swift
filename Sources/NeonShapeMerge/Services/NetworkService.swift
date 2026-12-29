@@ -178,3 +178,8 @@ final class NetworkService: ObservableObject {
         guard diff >= 5.0, !(msg == lastTickerMsg && diff < 30.0) else { return }
         lastTicker = now
         lastTickerMsg = msg
+
+        _ = await requestJson(
+            method: "POST",
+            urlString: "\(GameConstants.firebaseDbUrl)/ticker.json",
+            body: [
