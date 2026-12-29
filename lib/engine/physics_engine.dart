@@ -628,3 +628,8 @@ class PhysicsEngine {
     maxTierReached = (int.tryParse(parts[6]) ?? 0).clamp(0, 9);
     for (int i = 0; i < 4; i++) {
       rng.state[i] = (int.tryParse(parts[7 + i]) ?? 0) & 0xFFFFFFFF;
+    }
+    phase = GamePhase.playing;
+    return true;
+  }
+}
