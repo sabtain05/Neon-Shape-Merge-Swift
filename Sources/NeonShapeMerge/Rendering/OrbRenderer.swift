@@ -83,3 +83,8 @@ enum OrbRenderer {
     ) {
         let col = Color.white.opacity(0.92 * alpha)
         let sw = max(1.2, r * 0.085)
+        let style = StrokeStyle(lineWidth: sw, lineCap: .round, lineJoin: .round)
+
+        switch level {
+        case 0:
+            let gR = r * 0.24
