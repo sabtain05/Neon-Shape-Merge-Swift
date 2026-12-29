@@ -23,3 +23,8 @@ final class NeonShapeMergeTests: XCTestCase {
         ]
 
         engine.stepPhysics(dt: GameConstants.fixedDt)
+        XCTAssertEqual(engine.orbs.count, 1)
+        XCTAssertEqual(engine.orbs.first?.level, 1)
+        XCTAssertEqual(engine.score, 10)
+        XCTAssertEqual(engine.combo, 1)
+    }
