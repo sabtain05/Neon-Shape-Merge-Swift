@@ -488,3 +488,8 @@ class PhysicsEngine {
             ),
           );
         } else {
+          maxTierReached = 9;
+          callbacks.onSupernova?.call();
+          hitstopTimer = 0.065;
+          screenShake += 22.0;
+          score += 10000;
