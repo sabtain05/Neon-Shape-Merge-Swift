@@ -183,3 +183,8 @@ class _LeaderboardRow extends StatelessWidget {
               fontWeight: FontWeight.w800,
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
