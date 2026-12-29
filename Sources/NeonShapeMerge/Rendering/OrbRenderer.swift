@@ -8,3 +8,8 @@ enum OrbRenderer {
         level: Int,
         scale: Double = 1.0,
         angle: Double = 0.0,
+        squash: Double = 0.0,
+        flash: Double = 0.0,
+        alpha: Double = 1.0
+    ) {
+        let sr = radius * scale
