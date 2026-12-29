@@ -328,3 +328,8 @@ class PhysicsEngine {
             }
           }
         }
+
+        if (c.y + c.radius > kBoxHeight) {
+          final double imp = c.vy.abs();
+          c.y = kBoxHeight - c.radius;
+          c.vy *= -kRestitution;
