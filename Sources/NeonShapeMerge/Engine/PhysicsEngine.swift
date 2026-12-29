@@ -233,3 +233,8 @@ final class PhysicsEngine: ObservableObject {
         let targetGlow = min(max(1.0 - closestDist / 120.0, 0.0), 1.0)
         dangerGlow += (targetGlow - dangerGlow) * (clampedDt * 8.0)
         updateVfx(dt: clampedDt)
+    }
+
+    private func updateVfx(dt: Double) {
+        let drag = exp(-2.6 * dt)
+        for i in particles.indices {
