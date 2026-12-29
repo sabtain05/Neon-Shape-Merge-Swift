@@ -63,3 +63,8 @@ struct GameCanvasView: View {
     }
 
     private func drawReactiveGrid(in context: inout GraphicsContext, boxRect: CGRect) {
+        let bgGrad = Gradient(colors: [
+            Color(red: 10 / 255, green: 16 / 255, blue: 36 / 255),
+            Color(red: 5 / 255, green: 8 / 255, blue: 20 / 255)
+        ])
+        context.fill(
