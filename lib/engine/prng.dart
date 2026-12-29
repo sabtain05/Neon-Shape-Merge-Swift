@@ -43,3 +43,8 @@ class Xoshiro128 {
     state[3] = (state[3] ^ state[1]) & _mask32;
     state[1] = (state[1] ^ state[2]) & _mask32;
     state[0] = (state[0] ^ state[3]) & _mask32;
+    state[2] = (state[2] ^ t) & _mask32;
+    state[3] = _rotl(state[3], 11);
+    return res;
+  }
+
