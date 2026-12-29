@@ -68,3 +68,8 @@ void drawNeonOrb(
     ..style = PaintingStyle.stroke
     ..strokeWidth = math.max(1.4, sr * 0.075)
     ..color = rimCol.withValues(alpha: alpha);
+  canvas.drawCircle(Offset.zero, sr - rimPaint.strokeWidth * 0.4, rimPaint);
+
+  if (flash > 0.01) {
+    final Paint flashPaint = Paint()
+      ..color = const Color(0xFFFFFFFF)
