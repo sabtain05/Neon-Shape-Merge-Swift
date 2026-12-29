@@ -43,3 +43,8 @@ class StorageService {
     _cache[key] = value;
     await _flush();
   }
+
+  Future<void> setInt(String key, int value) => setString(key, value.toString());
+
+  Future<void> setBool(String key, bool value) =>
+      setString(key, value ? '1' : '0');
