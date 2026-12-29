@@ -63,3 +63,8 @@ struct NameModalView: View {
                             .foregroundColor(Color(red: 6 / 255, green: 16 / 255, blue: 31 / 255))
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 12)
+                            .background(GameConstants.neonCyan)
+                            .cornerRadius(10)
+                    }
+                    .buttonStyle(.plain)
+                }
