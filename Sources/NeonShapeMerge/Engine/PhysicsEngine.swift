@@ -148,3 +148,8 @@ final class PhysicsEngine: ObservableObject {
         callbacks.onDrop?(currentLevel)
         dropTimer = GameConstants.dropCooldown
         advanceQueue()
+        callbacks.onBoardChanged?()
+        return true
+    }
+
+    func computeGhostY(x: Double, radius r: Double) -> Double {
