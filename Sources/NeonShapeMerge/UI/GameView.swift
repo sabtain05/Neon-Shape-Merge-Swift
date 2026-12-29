@@ -133,3 +133,8 @@ public struct GameView: View {
         .onTapGesture {
             controller.engine.reset()
         }
+    }
+
+    private var gameOverOverlay: some View {
+        ZStack {
+            Color.black.opacity(0.80)
