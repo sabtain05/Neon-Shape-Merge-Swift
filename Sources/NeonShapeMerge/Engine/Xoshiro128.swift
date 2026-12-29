@@ -13,3 +13,8 @@ struct Xoshiro128 {
         z = (z ^ (z >> 16)) &* 0x85EBCA6B
         z = (z ^ (z >> 13)) &* 0xC2B2AE35
         return z ^ (z >> 16)
+    }
+
+    mutating func seed(_ seedValue: UInt32) {
+        var x = seedValue
+        for i in 0..<4 {
