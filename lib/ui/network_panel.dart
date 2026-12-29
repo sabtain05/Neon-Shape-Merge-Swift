@@ -43,3 +43,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text(
+                      'GLOBAL NETWORK',
+                      style: TextStyle(
+                        color: kNeonCyan,
+                        fontSize: 11,
+                        fontWeight: FontWeight.w800,
