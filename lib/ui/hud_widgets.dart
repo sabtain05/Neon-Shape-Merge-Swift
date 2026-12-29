@@ -138,3 +138,8 @@ class TopHudBar extends StatelessWidget {
             borderColor: Colors.white.withValues(alpha: 0.4),
             orbLevel: nextLevel,
             angle: elapsedTime * 0.6,
+          ),
+        ],
+      ),
+    );
+  }
