@@ -118,3 +118,8 @@ final class AudioHapticService: ObservableObject {
     }
 
     func playMerge(level: Int, combo: Int) {
+        guard !isMuted else { return }
+        if level >= 5 || combo >= 3 { heavyImpact.impactOccurred() }
+        else { mediumImpact.impactOccurred() }
+        let idx = min(scale.count - 1, max(0, combo - 1))
+        let pitch = scale[idx] * (1.0 - Double(min(level, 9)) * 0.025)
