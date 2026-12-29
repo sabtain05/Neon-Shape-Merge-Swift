@@ -258,3 +258,8 @@ final class PhysicsEngine: ObservableObject {
             floatingTexts[i].life -= dt
         }
         floatingTexts.removeAll { $0.life <= 0 }
+    }
+
+    func stepPhysics(dt: Double) {
+        let sdt = dt / Double(GameConstants.substeps)
+        var merges: [MergeEvent] = []
