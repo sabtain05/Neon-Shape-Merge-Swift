@@ -248,3 +248,8 @@ class GameCanvasPainter extends CustomPainter {
     }
   }
 
+  @override
+  bool shouldRepaint(covariant GameCanvasPainter oldDelegate) => true;
+}
+
+class MiniOrbWidget extends StatelessWidget {
