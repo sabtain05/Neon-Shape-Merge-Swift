@@ -43,3 +43,8 @@ final class NetworkService: ObservableObject {
 
     func sanitizeName(_ raw: String) -> String {
         let allowed = CharacterSet(charactersIn: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 _-")
+        let filtered = String(raw.unicodeScalars.filter { allowed.contains($0) })
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        if !filtered.isEmpty {
+            return String(filtered.prefix(15))
+        }
