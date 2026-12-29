@@ -23,3 +23,8 @@ final class NetworkService: ObservableObject {
         let config = URLSessionConfiguration.default
         config.timeoutIntervalForRequest = 8
         config.timeoutIntervalForResource = 8
+        self.session = URLSession(configuration: config)
+    }
+
+    func startPolling() {
+        pollTask?.cancel()
