@@ -23,3 +23,8 @@ class GlobalNetworkPanel extends StatelessWidget {
   Widget build(BuildContext context) {
     final Color modeCol = isDailyMode ? kNeonGold : kNeonCyan;
     return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.fromLTRB(12, 8, 12, 6),
+      decoration: BoxDecoration(
+        color: kPanelBg,
+        border: Border(
