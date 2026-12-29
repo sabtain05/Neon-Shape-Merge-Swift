@@ -103,3 +103,8 @@ class MergeEvent {
   final double v1x;
   final double v1y;
   final double v2x;
+  final double v2y;
+
+  const MergeEvent({
+    required this.x,
+    required this.y,
