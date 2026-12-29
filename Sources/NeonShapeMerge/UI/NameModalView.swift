@@ -48,3 +48,8 @@ struct NameModalView: View {
                             .foregroundColor(.white.opacity(0.85))
                             .padding(.vertical, 12)
                             .padding(.horizontal, 16)
+                            .overlay(
+                                RoundedRectangle(cornerRadius: 10)
+                                    .stroke(.white.opacity(0.28), lineWidth: 1)
+                            )
+                    }
