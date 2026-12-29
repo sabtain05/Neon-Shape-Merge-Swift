@@ -168,3 +168,8 @@ struct GameCanvasView: View {
     private func drawParticles(in context: inout GraphicsContext) {
         context.drawLayer { layer in
             layer.blendMode = .plusLighter
+            for p in engine.particles {
+                let a = min(max(p.life / p.maxLife, 0), 1)
+                let pos = CGPoint(x: p.x, y: p.y)
+                let tail = CGPoint(x: p.x - p.vx * 0.025, y: p.y - p.vy * 0.025)
+
