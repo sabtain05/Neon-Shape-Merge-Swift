@@ -73,3 +73,8 @@ final class NetworkService: ObservableObject {
         }
         return false
     }
+
+    func registerProfile(_ rawName: String) async {
+        playerId = getOrCreatePlayerId()
+        username = sanitizeName(rawName)
+        storage.set(username, forKey: "neon_username")
