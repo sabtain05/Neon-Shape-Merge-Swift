@@ -13,3 +13,8 @@ struct GameCanvasView: View {
 
             let shakeX = engine.screenShake > 0.01 ? Double.random(in: -1...1) * engine.screenShake : 0
             let shakeY = engine.screenShake > 0.01 ? Double.random(in: -1...1) * engine.screenShake : 0
+
+            context.drawLayer { scene in
+                scene.translateBy(x: offsetX + shakeX * scale, y: offsetY + shakeY * scale)
+                scene.scaleBy(x: scale, y: scale)
+
