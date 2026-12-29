@@ -253,3 +253,8 @@ class NetworkService {
   Future<dynamic> _requestJson(
     String method,
     String url, [
+    Map<String, dynamic>? body,
+  ]) async {
+    final HttpClient client = HttpClient()
+      ..connectionTimeout = const Duration(seconds: 6);
+    try {
