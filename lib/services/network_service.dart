@@ -273,3 +273,8 @@ class NetworkService {
       if (text.isEmpty || text == 'null') return null;
       return jsonDecode(text);
     } catch (_) {
+      return null;
+    } finally {
+      client.close(force: true);
+    }
+  }
