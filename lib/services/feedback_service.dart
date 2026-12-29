@@ -13,3 +13,8 @@ class FeedbackService {
 
   bool get isMuted => _muted;
 
+  Future<bool> toggleMute() async {
+    _muted = !_muted;
+    await _storage.setBool('neon_muted', _muted);
+    return _muted;
+  }
