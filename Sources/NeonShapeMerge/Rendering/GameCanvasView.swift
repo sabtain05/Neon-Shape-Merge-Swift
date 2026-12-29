@@ -53,3 +53,8 @@ struct GameCanvasView: View {
 
                     drawShockwaves(in: &clipped)
                     drawParticles(in: &clipped)
+                    drawFloatingTexts(in: &clipped)
+                }
+
+                let borderCol = engine.isDailyMode ? GameConstants.neonGold : GameConstants.neonCyan
+                scene.stroke(boxPath, with: .color(borderCol.opacity(0.65)), lineWidth: 3.0)
