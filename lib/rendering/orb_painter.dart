@@ -8,3 +8,8 @@ void drawNeonOrb(
   Canvas canvas, {
   required Offset center,
   required double radius,
+  required int level,
+  double scale = 1.0,
+  double angle = 0.0,
+  double squash = 0.0,
+  double flash = 0.0,
