@@ -468,3 +468,8 @@ final class PhysicsEngine: ObservableObject {
                     radius: Double.random(in: 3...7)
                 )
             )
+        }
+    }
+
+    private func spawnShockwave(x: Double, y: Double, maxR: Double, color: Color, life: Double) {
+        shockwaves.append(Shockwave(x: x, y: y, radius: 12.0, maxRadius: maxR, color: color, life: life, maxLife: life))
