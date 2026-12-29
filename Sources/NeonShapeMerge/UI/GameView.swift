@@ -208,3 +208,8 @@ final class GameController: ObservableObject {
     }
 
     func bootstrap() async -> Bool {
+        loadScores()
+        loadBoardState()
+        let hasName = await network.initProfile()
+        network.startPolling()
+        return hasName
