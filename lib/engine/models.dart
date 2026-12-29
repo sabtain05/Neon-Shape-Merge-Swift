@@ -58,3 +58,8 @@ class Particle {
   });
 }
 
+class Shockwave {
+  double x;
+  double y;
+  double radius;
+  double maxRadius;
