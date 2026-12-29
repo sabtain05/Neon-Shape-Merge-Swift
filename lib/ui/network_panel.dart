@@ -158,3 +158,8 @@ class _LeaderboardRow extends StatelessWidget {
         ? kNeonCyan
         : (rank == 1 ? kNeonGold : Colors.white.withValues(alpha: 0.9));
     return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 1),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(
