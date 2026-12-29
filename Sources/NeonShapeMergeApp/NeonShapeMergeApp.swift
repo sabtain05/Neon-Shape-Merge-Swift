@@ -8,3 +8,5 @@ struct NeonShapeMergeApp: App {
             GameView()
                 .preferredColorScheme(.dark)
         }
+    }
+}
