@@ -108,3 +108,8 @@ class NetworkService {
   Future<void> _syncLeaderboardName(String path) async {
     final dynamic existing = await _requestJson('GET', '$kFirebaseDbUrl$path');
     if (existing is Map<String, dynamic> && existing['score'] is num) {
+      await _requestJson('PUT', '$kFirebaseDbUrl$path', {
+        'name': username,
+        'score': (existing['score'] as num).toInt(),
+        'time': DateTime.now().millisecondsSinceEpoch,
+      });
