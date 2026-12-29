@@ -33,3 +33,8 @@ final class AudioHapticService: ObservableObject {
             try AVAudioSession.sharedInstance().setCategory(.ambient, options: [.mixWithOthers])
             try AVAudioSession.sharedInstance().setActive(true)
             try engine.start()
+            audioStarted = true
+        } catch {
+            // Audio unavailable; continue silently.
+        }
+    }
