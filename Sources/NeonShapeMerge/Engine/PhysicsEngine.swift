@@ -348,3 +348,8 @@ final class PhysicsEngine: ObservableObject {
                         let overlap = rSum - dist
                         let totalM = orbs[i].mass + orbs[j].mass
                         let ratioI = orbs[j].mass / totalM
+                        let ratioJ = orbs[i].mass / totalM
+
+                        orbs[i].x -= nx * overlap * ratioI
+                        orbs[i].y -= ny * overlap * ratioI
+                        orbs[j].x += nx * overlap * ratioJ
