@@ -523,3 +523,8 @@ final class PhysicsEngine: ObservableObject {
         let h = Int(parts[4]) ?? -1
         holdLevel = (h < -1 || h > 4) ? -1 : h
         let q = Int(parts[5]) ?? -1
+        queuedAfterNext = (q < -1 || q > 4) ? -1 : q
+        maxTierReached = min(max(Int(parts[6]) ?? 0, 0), 9)
+        for i in 0..<4 {
+            rng.state[i] = UInt32(parts[7 + i]) ?? 0
+        }
