@@ -313,3 +313,8 @@ class PhysicsEngine {
               maxImpact = imp;
               maxImpactLvl = c.level;
             }
+          }
+        } else if (c.x + c.radius > kBoxWidth) {
+          final double imp = c.vx.abs();
+          c.x = kBoxWidth - c.radius;
+          c.vx *= -kRestitution;
