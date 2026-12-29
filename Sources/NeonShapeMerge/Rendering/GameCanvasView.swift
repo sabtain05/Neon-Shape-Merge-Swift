@@ -8,3 +8,8 @@ struct GameCanvasView: View {
             let scaleX = size.width / GameConstants.boxWidth
             let scaleY = size.height / GameConstants.boxHeight
             let scale = min(scaleX, scaleY)
+            let offsetX = (size.width - GameConstants.boxWidth * scale) * 0.5
+            let offsetY = (size.height - GameConstants.boxHeight * scale) * 0.5
+
+            let shakeX = engine.screenShake > 0.01 ? Double.random(in: -1...1) * engine.screenShake : 0
+            let shakeY = engine.screenShake > 0.01 ? Double.random(in: -1...1) * engine.screenShake : 0
