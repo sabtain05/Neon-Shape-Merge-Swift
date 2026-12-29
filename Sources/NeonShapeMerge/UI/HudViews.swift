@@ -93,3 +93,8 @@ struct PillButton: View {
     var body: some View {
         Button(action: action) {
             Text(label)
+                .font(.system(size: 9.5, weight: .heavy))
+                .foregroundColor(color)
+                .padding(.horizontal, 7)
+                .padding(.vertical, 5)
+                .background(color.opacity(0.14))
