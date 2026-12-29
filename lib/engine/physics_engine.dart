@@ -613,3 +613,8 @@ class PhysicsEngine {
         );
       }
     }
+    if (loaded.isEmpty) return false;
+
+    orbs
+      ..clear()
+      ..addAll(loaded);
