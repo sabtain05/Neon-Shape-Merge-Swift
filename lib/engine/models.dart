@@ -108,3 +108,8 @@ class MergeEvent {
   const MergeEvent({
     required this.x,
     required this.y,
+    required this.nextLevel,
+    required this.v1x,
+    required this.v1y,
+    required this.v2x,
+    required this.v2y,
