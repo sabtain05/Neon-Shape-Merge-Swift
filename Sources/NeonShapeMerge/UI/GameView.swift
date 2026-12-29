@@ -223,3 +223,8 @@ final class GameController: ObservableObject {
         objectWillChange.send()
     }
 
+    func restart() {
+        storage.remove(forKey: boardKey(daily: engine.isDailyMode))
+        engine.reset()
+        objectWillChange.send()
+    }
