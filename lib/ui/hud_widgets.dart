@@ -8,3 +8,8 @@ class TopHudBar extends StatelessWidget {
   final int score;
   final int highScore;
   final RivalInfo rival;
+  final bool isDailyMode;
+  final bool isMuted;
+  final int holdLevel;
+  final int nextLevel;
+  final double elapsedTime;
