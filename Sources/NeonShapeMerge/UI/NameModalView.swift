@@ -68,3 +68,8 @@ struct NameModalView: View {
                     }
                     .buttonStyle(.plain)
                 }
+            }
+            .padding(22)
+            .background(Color(red: 15 / 255, green: 22 / 255, blue: 44 / 255).opacity(0.97))
+            .overlay(
+                RoundedRectangle(cornerRadius: 16)
