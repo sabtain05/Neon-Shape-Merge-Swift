@@ -263,3 +263,8 @@ class NetworkService {
           .openUrl(method, uri)
           .timeout(const Duration(seconds: 8));
       req.headers.contentType = ContentType.json;
+      if (body != null) {
+        req.write(jsonEncode(body));
+      }
+      final HttpClientResponse res =
+          await req.close().timeout(const Duration(seconds: 8));
