@@ -158,3 +158,8 @@ struct GameCanvasView: View {
         context.drawLayer { layer in
             layer.blendMode = .plusLighter
             for sw in engine.shockwaves {
+                let a = min(max(sw.life / sw.maxLife, 0), 1)
+                let rect = CGRect(x: sw.x - sw.radius, y: sw.y - sw.radius, width: sw.radius * 2, height: sw.radius * 2)
+                layer.stroke(Path(ellipseIn: rect), with: .color(sw.color.opacity(a * 0.78)), lineWidth: max(1.5, 5.0 * a))
+            }
+        }
