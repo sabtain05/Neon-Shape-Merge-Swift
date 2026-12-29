@@ -143,3 +143,8 @@ struct GameCanvasView: View {
 
         var dash = Path()
         var y = GameConstants.spawnOffsetY + r
+        while y < ghostY - r {
+            dash.move(to: CGPoint(x: engine.hoverX, y: y))
+            dash.addLine(to: CGPoint(x: engine.hoverX, y: min(y + 9.0, ghostY - r)))
+            y += 18.0
+        }
