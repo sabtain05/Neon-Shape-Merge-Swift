@@ -38,3 +38,8 @@ void main() {
       ),
     ]);
 
+    engine.stepPhysics(kFixedDt);
+    expect(engine.orbs.length, equals(1));
+    expect(engine.orbs.first.level, equals(1));
+    expect(engine.score, equals(10));
+    expect(engine.combo, equals(1));
