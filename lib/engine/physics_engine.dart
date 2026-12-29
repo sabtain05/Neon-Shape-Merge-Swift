@@ -288,3 +288,8 @@ class PhysicsEngine {
 
   void stepPhysics(double dt) {
     final double sdt = dt / kSubsteps;
+    final List<MergeEvent> merges = [];
+    double maxImpact = 0.0;
+    int maxImpactLvl = 0;
+
+    for (int step = 0; step < kSubsteps; step++) {
