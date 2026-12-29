@@ -68,3 +68,8 @@ struct LeaderboardEntry: Identifiable, Equatable {
     let name: String
     let score: Int
 }
+
+struct RivalInfo: Equatable {
+    let name: String?
+    let pointsNeeded: Int
+    let isRankOne: Bool
