@@ -23,3 +23,8 @@ const Color kDangerRed = Color(0xFFFF1E38);
 
 const List<Color> kLevelColors = [
   Color(0xFF00FFFF),
+  Color(0xFFFF00FF),
+  Color(0xFF00FF6E),
+  Color(0xFFFFF028),
+  Color(0xFFFF9100),
+  Color(0xFFFF55AF),
