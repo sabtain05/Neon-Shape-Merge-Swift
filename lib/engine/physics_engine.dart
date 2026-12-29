@@ -13,3 +13,8 @@ class EngineCallbacks {
   final void Function()? onSupernova;
   final void Function()? onGameOver;
   final void Function(bool isDaily, int score)? onHighScore;
+  final void Function(int tier)? onHighTierMerge;
+  final void Function()? onBoardChanged;
+
+  const EngineCallbacks({
+    this.onDrop,
