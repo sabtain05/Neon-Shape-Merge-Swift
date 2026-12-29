@@ -63,3 +63,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                     const Text(
                       'LIVE FEED',
                       style: TextStyle(
+                        color: kNeonCyan,
+                        fontSize: 10,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
