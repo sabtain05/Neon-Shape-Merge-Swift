@@ -23,3 +23,8 @@ struct NameModalView: View {
                     .multilineTextAlignment(.center)
 
                 TextField("Type username...", text: $text)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
+                    .multilineTextAlignment(.center)
+                    .foregroundColor(.white)
+                    .padding(.vertical, 12)
