@@ -23,3 +23,8 @@ public struct GameView: View {
                     ),
                     isDailyMode: controller.engine.isDailyMode,
                     isMuted: controller.audio.isMuted,
+                    holdLevel: controller.engine.holdLevel,
+                    nextLevel: controller.engine.nextLevel,
+                    elapsedTime: controller.engine.elapsedTime,
+                    onToggleMode: { controller.switchMode() },
+                    onToggleMute: { controller.audio.toggleMute() },
