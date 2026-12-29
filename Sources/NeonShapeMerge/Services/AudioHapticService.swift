@@ -93,3 +93,8 @@ final class AudioHapticService: ObservableObject {
 
     func playDrop(level: Int) {
         guard !isMuted else { return }
+        selectionFeedback.selectionChanged()
+        let f = 350.0 - Double(level) * 18.0
+        playTone(triangle: true, freqStart: f, freqEnd: f * 0.46, duration: 0.10, gain: 0.32)
+    }
+
