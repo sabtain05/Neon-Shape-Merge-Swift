@@ -158,3 +158,8 @@ final class NetworkService: ObservableObject {
             body: [
                 "name": username,
                 "score": score,
+                "time": Int(now.timeIntervalSince1970 * 1000)
+            ]
+        )
+        if res != nil {
+            if isDaily { bestSubmittedDaily = max(bestSubmittedDaily, score) }
