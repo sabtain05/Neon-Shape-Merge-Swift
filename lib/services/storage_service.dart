@@ -48,3 +48,8 @@ class StorageService {
 
   Future<void> setBool(String key, bool value) =>
       setString(key, value ? '1' : '0');
+
+  Future<void> remove(String key) async {
+    _cache.remove(key);
+    await _flush();
+  }
