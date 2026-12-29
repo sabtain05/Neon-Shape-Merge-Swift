@@ -248,3 +248,8 @@ class NetworkService {
     }
     items.sort((a, b) => b.key.compareTo(a.key));
     return items.take(5).map((e) => e.value).toList(growable: false);
+  }
+
+  Future<dynamic> _requestJson(
+    String method,
+    String url, [
