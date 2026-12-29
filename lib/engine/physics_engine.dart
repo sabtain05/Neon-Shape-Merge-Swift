@@ -368,3 +368,8 @@ class PhysicsEngine {
 
             if (a.level == b.level) {
               a.dead = true;
+              b.dead = true;
+              merges.add(
+                MergeEvent(
+                  x: (a.x + b.x) * 0.5,
+                  y: (a.y + b.y) * 0.5,
