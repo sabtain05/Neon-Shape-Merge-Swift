@@ -208,3 +208,8 @@ class _PillButton extends StatelessWidget {
 }
 
 class _SlotBox extends StatelessWidget {
+  final String label;
+  final Color borderColor;
+  final int orbLevel;
+  final double angle;
+  final VoidCallback? onTap;
