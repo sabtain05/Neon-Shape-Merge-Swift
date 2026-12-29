@@ -23,3 +23,8 @@ void drawNeonOrb(
   final double sqY = 1.0 - squash * 0.75;
 
   canvas.save();
+  canvas.translate(center.dx, center.dy);
+  canvas.scale(sqX, sqY);
+
+  final Paint haloPaint = Paint()
+    ..color = baseCol.withValues(alpha: (0.38 * alpha).clamp(0.0, 1.0))
