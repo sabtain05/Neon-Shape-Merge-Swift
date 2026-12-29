@@ -78,3 +78,8 @@ final class AudioHapticService: ObservableObject {
             player.scheduleBuffer(buffer) {
                 DispatchQueue.main.async {
                     player.stop()
+                    self?.engine.detach(player)
+                }
+            }
+            player.play()
+        }
