@@ -33,3 +33,8 @@ class FeedbackService {
   void playCollision(double speed, int level) {
     if (_muted || speed < 110.0) return;
     final DateTime now = DateTime.now();
+    if (now.difference(_lastCollision).inMilliseconds < 65) return;
+    _lastCollision = now;
+    if (speed > 420.0) {
+      HapticFeedback.mediumImpact();
+    } else {
