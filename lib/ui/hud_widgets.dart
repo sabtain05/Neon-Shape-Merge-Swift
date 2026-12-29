@@ -293,3 +293,7 @@ class EvolutionRingBar extends StatelessWidget {
             angle: unlocked ? elapsedTime * 0.5 : 0.0,
           );
         }),
+      ),
+    );
+  }
+}
