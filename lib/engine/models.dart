@@ -23,3 +23,8 @@ class Orb {
     required this.y,
     this.vx = 0.0,
     this.vy = 0.0,
+    required this.level,
+    required this.radius,
+    required this.mass,
+    this.dead = false,
+    this.armed = false,
