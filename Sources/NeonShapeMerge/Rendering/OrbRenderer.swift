@@ -68,3 +68,8 @@ enum OrbRenderer {
 
             if flash > 0.01 {
                 layer.fill(
+                    Path(ellipseIn: bodyRect),
+                    with: .color(Color.white.opacity(min(max(flash, 0), 1) * alpha))
+                )
+            }
+        }
