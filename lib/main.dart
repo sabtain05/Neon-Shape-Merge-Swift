@@ -143,3 +143,8 @@ class _GameScreenState extends State<GameScreen>
     final String dailyKey = 'neon_high_daily_${_engine.activeDaySeed}';
     unawaited(_storage.setInt(dailyKey, _engine.highScoreDaily));
   }
+
+  void _saveBoardState() {
+    if (_engine.phase != GamePhase.playing) return;
+    unawaited(
+      _storage.setString(
