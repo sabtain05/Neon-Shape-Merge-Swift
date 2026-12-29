@@ -473,3 +473,8 @@ final class PhysicsEngine: ObservableObject {
 
     private func spawnShockwave(x: Double, y: Double, maxR: Double, color: Color, life: Double) {
         shockwaves.append(Shockwave(x: x, y: y, radius: 12.0, maxRadius: maxR, color: color, life: life, maxLife: life))
+    }
+
+    func serializeBoard() -> String {
+        var out = "\(activeDaySeed)|\(score)|\(currentLevel)|\(nextLevel)|\(holdLevel)|"
+        out += "\(queuedAfterNext)|\(maxTierReached)|"
