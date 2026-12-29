@@ -33,3 +33,8 @@ struct Particle {
     var maxLife: Double
     var radius: Double
 }
+
+struct Shockwave {
+    var x: Double
+    var y: Double
+    var radius: Double
