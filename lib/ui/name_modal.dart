@@ -68,3 +68,8 @@ Future<String?> showNeonNameModal(
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(10),
                     borderSide: const BorderSide(color: kNeonCyan, width: 1.6),
+                  ),
+                ),
+                onSubmitted: (value) => Navigator.of(ctx).pop(value),
+              ),
+              const SizedBox(height: 14),
