@@ -138,3 +138,8 @@ class PhysicsEngine {
     maxTierReached = 0;
     phase = GamePhase.playing;
     seedForMode(now);
+    currentLevel = rng.nextInt(0, 4);
+    nextLevel = rng.nextInt(0, 4);
+    hoverX = kBoxWidth * 0.5;
+    callbacks.onBoardChanged?.call();
+  }
