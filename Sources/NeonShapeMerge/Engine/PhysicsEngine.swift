@@ -263,3 +263,8 @@ final class PhysicsEngine: ObservableObject {
     func stepPhysics(dt: Double) {
         let sdt = dt / Double(GameConstants.substeps)
         var merges: [MergeEvent] = []
+        var maxImpact = 0.0
+        var maxImpactLvl = 0
+
+        for _ in 0..<GameConstants.substeps {
+            for i in orbs.indices where !orbs[i].dead {
