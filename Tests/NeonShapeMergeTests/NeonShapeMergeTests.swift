@@ -48,3 +48,8 @@ final class NeonShapeMergeTests: XCTestCase {
         XCTAssertEqual(engine.score, 11000)
     }
 
+    @MainActor
+    func testHoldSwapQueuePreservation() {
+        let engine = PhysicsEngine()
+        engine.reset()
+        engine.currentLevel = 2
