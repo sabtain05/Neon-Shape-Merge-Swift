@@ -53,3 +53,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                     const SizedBox(height: 3),
                     Text(
                       'Players: $totalPlayers',
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w700,
+                      ),
