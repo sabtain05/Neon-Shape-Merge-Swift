@@ -113,3 +113,8 @@ final class AudioHapticService: ObservableObject {
         else { lightImpact.impactOccurred() }
         let norm = min(1.0, max(0.0, (speed - 75.0) / 580.0))
         let base = max(180.0, 760.0 - Double(level) * 54.0) * Double.random(in: 0.94...1.06)
+        let amp = Float(0.10 + norm * 0.30)
+        playTone(triangle: false, freqStart: base, freqEnd: base * 0.88, duration: 0.06, gain: amp)
+    }
+
+    func playMerge(level: Int, combo: Int) {
