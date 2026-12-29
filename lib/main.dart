@@ -223,3 +223,8 @@ class _GameScreenState extends State<GameScreen>
               rival: rival,
               isDailyMode: _engine.isDailyMode,
               isMuted: _feedback.isMuted,
+              holdLevel: _engine.holdLevel,
+              nextLevel: _engine.nextLevel,
+              elapsedTime: _engine.elapsedTime,
+              onToggleMode: _switchMode,
+              onToggleMute: () {
