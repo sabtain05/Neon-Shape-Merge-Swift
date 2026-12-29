@@ -143,3 +143,8 @@ class GlobalNetworkPanel extends StatelessWidget {
 
 class _LeaderboardRow extends StatelessWidget {
   final int rank;
+  final LeaderboardEntry entry;
+  final bool isSelf;
+
+  const _LeaderboardRow({
+    required this.rank,
