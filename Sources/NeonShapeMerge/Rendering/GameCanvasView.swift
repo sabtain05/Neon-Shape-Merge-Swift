@@ -48,3 +48,8 @@ struct GameCanvasView: View {
                             level: engine.currentLevel,
                             angle: engine.elapsedTime * 0.8,
                             flash: 0.08
+                        )
+                    }
+
+                    drawShockwaves(in: &clipped)
+                    drawParticles(in: &clipped)
