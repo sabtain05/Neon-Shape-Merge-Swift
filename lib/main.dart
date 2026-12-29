@@ -13,3 +13,8 @@ import 'rendering/game_canvas.dart';
 import 'services/feedback_service.dart';
 import 'services/network_service.dart';
 import 'services/storage_service.dart';
+import 'ui/hud_widgets.dart';
+import 'ui/name_modal.dart';
+import 'ui/network_panel.dart';
+
+Future<void> main() async {
