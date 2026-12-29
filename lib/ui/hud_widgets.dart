@@ -98,3 +98,8 @@ class TopHudBar extends StatelessWidget {
                     color: modeCol,
                     onTap: onToggleMode,
                   ),
+                  const SizedBox(width: 5),
+                  _PillButton(
+                    label: isMuted ? 'SFX OFF' : 'SFX ON',
+                    color: isMuted ? kDangerRed : kNeonCyan,
+                    onTap: onToggleMute,
