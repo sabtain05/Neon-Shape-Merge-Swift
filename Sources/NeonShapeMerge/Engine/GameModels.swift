@@ -13,3 +13,8 @@ struct Orb {
     var vy: Double = 0
     var level: Int
     var radius: Double
+    var mass: Double
+    var dead: Bool = false
+    var armed: Bool = false
+    var scaleAnim: Double = 0
+    var angle: Double = 0
