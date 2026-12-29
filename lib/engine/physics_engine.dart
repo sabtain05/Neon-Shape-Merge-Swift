@@ -33,3 +33,8 @@ class PhysicsEngine {
   GamePhase phase = GamePhase.title;
   bool isDailyMode = false;
   int activeDaySeed = utcDateSeed();
+  final Xoshiro128 rng = Xoshiro128();
+  final math.Random _vfxRng = math.Random();
+  final EngineCallbacks callbacks;
+
+  final List<Orb> orbs = [];
