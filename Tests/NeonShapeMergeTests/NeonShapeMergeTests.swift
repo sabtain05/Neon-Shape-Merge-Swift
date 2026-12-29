@@ -13,3 +13,8 @@ final class NeonShapeMergeTests: XCTestCase {
     }
 
     @MainActor
+    func testPhysicsEngineMergeAndCombo() {
+        let engine = PhysicsEngine()
+        engine.reset()
+        let r = GameConstants.levelRadii[0]
+        engine.orbs = [
