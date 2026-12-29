@@ -298,3 +298,8 @@ class _MiniOrbPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     drawNeonOrb(
       canvas,
+      center: Offset(size.width * 0.5, size.height * 0.5),
+      radius: radius,
+      level: level,
+      angle: angle,
+      alpha: alpha,
