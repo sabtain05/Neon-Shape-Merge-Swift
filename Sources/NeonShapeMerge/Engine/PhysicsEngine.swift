@@ -373,3 +373,8 @@ final class PhysicsEngine: ObservableObject {
                             let vt = relVx * (-ny) + relVy * nx
                             orbs[i].angVel += (vt / max(orbs[i].radius, 12.0)) * 0.08
                             orbs[j].angVel -= (vt / max(orbs[j].radius, 12.0)) * 0.08
+
+                            let imp = abs(vn)
+                            if imp > 85.0 {
+                                let sq = min(0.22, imp / 1450.0)
+                                orbs[i].squash = max(orbs[i].squash, sq)
