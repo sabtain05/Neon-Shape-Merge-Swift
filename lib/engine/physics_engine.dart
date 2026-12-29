@@ -128,3 +128,8 @@ class PhysicsEngine {
     score = 0;
     combo = 0;
     comboTimer = 0.0;
+    dangerGlow = 0.0;
+    dropTimer = 0.15;
+    hitstopTimer = 0.0;
+    screenShake = 0.0;
+    _accumulator = 0.0;
