@@ -178,3 +178,8 @@ struct GameCanvasView: View {
                 line.addLine(to: tail)
                 layer.stroke(line, with: .color(p.color.opacity(a * 0.6)), style: StrokeStyle(lineWidth: max(1.0, p.radius * a * 0.9), lineCap: .round))
 
+                let r1 = p.radius * a
+                layer.fill(Path(ellipseIn: CGRect(x: pos.x - r1, y: pos.y - r1, width: r1 * 2, height: r1 * 2)), with: .color(.white.opacity(a * 0.72)))
+
+                let r2 = r1 * 1.4
+                layer.fill(Path(ellipseIn: CGRect(x: pos.x - r2, y: pos.y - r2, width: r2 * 2, height: r2 * 2)), with: .color(p.color.opacity(a * 0.55)))
