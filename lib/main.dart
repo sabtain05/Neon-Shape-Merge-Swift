@@ -328,3 +328,8 @@ class _GameScreenState extends State<GameScreen>
         alignment: Alignment.center,
         child: Column(
           mainAxisSize: MainAxisSize.min,
+          children: [
+            const Text(
+              'NEON SHAPE-MERGE',
+              textAlign: TextAlign.center,
+              style: TextStyle(
