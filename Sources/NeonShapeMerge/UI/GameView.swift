@@ -118,3 +118,8 @@ public struct GameView: View {
                 Text("NEON SHAPE-MERGE")
                     .font(.system(size: 28, weight: .black, design: .rounded))
                     .foregroundColor(GameConstants.neonCyan)
+                    .shadow(color: GameConstants.neonCyan, radius: 14)
+                Text("DRAG TO AIM  •  RELEASE TO DROP")
+                    .font(.system(size: 12, weight: .semibold))
+                    .foregroundColor(.white.opacity(0.72))
+                    .tracking(1.0)
