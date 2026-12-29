@@ -113,3 +113,8 @@ struct GameCanvasView: View {
                 GameConstants.dangerRed.opacity(0)
             ])
             context.fill(
+                Path(dangerRect),
+                with: .linearGradient(grad, startPoint: .zero, endPoint: CGPoint(x: 0, y: dangerRect.height))
+            )
+        }
+    }
