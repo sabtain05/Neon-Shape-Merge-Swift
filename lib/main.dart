@@ -278,3 +278,8 @@ class _GameScreenState extends State<GameScreen>
                           onTapUp: (details) {
                             if (_engine.phase == GamePhase.playing) {
                               _engine.setAimX(
+                                _toBoxX(details.localPosition, playSize),
+                              );
+                              _engine.dropCurrentOrb();
+                            }
+                          },
