@@ -203,3 +203,8 @@ class NetworkService {
 
   RivalInfo computeNextRival(bool isDaily, int currentScore) {
     final List<LeaderboardEntry> board = isDaily ? dailyBoard : classicBoard;
+    for (int i = board.length - 1; i >= 0; i--) {
+      final entry = board[i];
+      if (entry.id != playerId && entry.score > currentScore) {
+        return RivalInfo(
+          name: entry.name,
