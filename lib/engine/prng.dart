@@ -53,3 +53,8 @@ class Xoshiro128 {
     return lo + (nextUint32() % span);
   }
 }
+
+int utcDateSeed([DateTime? now]) {
+  final DateTime utc = (now ?? DateTime.now()).toUtc();
+  return utc.year * 10000 + utc.month * 100 + utc.day;
+}
