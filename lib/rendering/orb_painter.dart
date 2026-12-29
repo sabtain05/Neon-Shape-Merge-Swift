@@ -158,3 +158,8 @@ void _drawStar(
     final double px = math.cos(a) * r;
     final double py = math.sin(a) * r;
     if (i == 0) {
+      path.moveTo(px, py);
+    } else {
+      path.lineTo(px, py);
+    }
+  }
