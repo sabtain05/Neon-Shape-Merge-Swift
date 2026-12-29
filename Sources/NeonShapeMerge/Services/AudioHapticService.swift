@@ -108,3 +108,8 @@ final class AudioHapticService: ObservableObject {
         guard !isMuted, speed >= 85.0 else { return }
         let now = Date()
         guard now.timeIntervalSince(lastCollision) >= 0.055 else { return }
+        lastCollision = now
+        if speed > 420.0 { mediumImpact.impactOccurred() }
+        else { lightImpact.impactOccurred() }
+        let norm = min(1.0, max(0.0, (speed - 75.0) / 580.0))
+        let base = max(180.0, 760.0 - Double(level) * 54.0) * Double.random(in: 0.94...1.06)
