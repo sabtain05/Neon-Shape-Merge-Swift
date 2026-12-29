@@ -453,3 +453,8 @@ final class PhysicsEngine: ObservableObject {
             }
             callbacks.onBoardChanged?()
         }
+    }
+
+    private func spawnParticles(x: Double, y: Double, color: Color, count: Int, speedScale: Double) {
+        for _ in 0..<count {
+            let ang = Double.random(in: 0..<(Double.pi * 2))
