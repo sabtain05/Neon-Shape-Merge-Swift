@@ -233,3 +233,8 @@ class _SlotBox extends StatelessWidget {
           color: kPanelBg.withValues(alpha: 0.92),
           borderRadius: BorderRadius.circular(10),
           border: Border.all(color: borderColor.withValues(alpha: 0.7)),
+        ),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
