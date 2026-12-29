@@ -48,3 +48,8 @@ enum OrbRenderer {
             let specRect = CGRect(x: specCenter.x - specR, y: specCenter.y - specR, width: specR * 2, height: specR * 2)
             let specGrad = Gradient(colors: [.white.opacity(0.58 * alpha), .white.opacity(0)])
             layer.fill(
+                Path(ellipseIn: specRect),
+                with: .radialGradient(specGrad, center: specCenter, startRadius: 0, endRadius: specR)
+            )
+
+            layer.drawLayer { glyphLayer in
