@@ -43,3 +43,8 @@ class Particle {
   double vy;
   Color color;
   double life;
+  double maxLife;
+  double radius;
+
+  Particle({
+    required this.x,
