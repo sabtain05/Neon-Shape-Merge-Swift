@@ -108,3 +108,8 @@ public struct GameView: View {
                 nameModalIsEdit = false
                 showNameModal = true
             }
+        }
+    }
+
+    private var titleOverlay: some View {
+        ZStack {
