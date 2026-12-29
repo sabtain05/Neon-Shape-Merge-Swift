@@ -103,3 +103,8 @@ final class AudioHapticService: ObservableObject {
         selectionFeedback.selectionChanged()
         playTone(triangle: false, freqStart: 420, freqEnd: 680, duration: 0.08, gain: 0.28)
     }
+
+    func playCollision(speed: Double, level: Int) {
+        guard !isMuted, speed >= 85.0 else { return }
+        let now = Date()
+        guard now.timeIntervalSince(lastCollision) >= 0.055 else { return }
