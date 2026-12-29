@@ -83,3 +83,8 @@ void drawNeonOrb(
 void _drawTierGlyph(
   Canvas canvas,
   double r,
+  int level,
+  Color baseCol,
+  double alpha,
+) {
+  final Color glyphCol = Color.lerp(baseCol, const Color(0xFFFFFFFF), 0.72)!
