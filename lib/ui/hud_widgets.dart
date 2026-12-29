@@ -158,3 +158,8 @@ class TopHudBar extends StatelessWidget {
       );
     }
     if (rival.isRankOne) {
+      return const Text(
+        'RANK #1 IN ARENA!',
+        style: TextStyle(
+          color: kNeonCyan,
+          fontSize: 11,
