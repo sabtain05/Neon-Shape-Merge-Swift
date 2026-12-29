@@ -73,3 +73,8 @@ class GameCanvasPainter extends CustomPainter {
 
     canvas.restore();
 
+    final Color borderCol = engine.isDailyMode ? kNeonGold : kNeonCyan;
+    final Paint borderPaint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 3.0
+      ..color = borderCol.withValues(alpha: 0.65);
