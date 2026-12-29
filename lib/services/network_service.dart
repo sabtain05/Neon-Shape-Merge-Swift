@@ -218,3 +218,8 @@ class NetworkService {
     return const RivalInfo();
   }
 
+  static List<LeaderboardEntry> parseBoardData(Map<String, dynamic> data) {
+    final List<LeaderboardEntry> entries = [];
+    for (final entry in data.entries) {
+      final dynamic v = entry.value;
+      if (v is! Map<String, dynamic>) continue;
