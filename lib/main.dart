@@ -298,3 +298,8 @@ class _GameScreenState extends State<GameScreen>
                 ),
               ),
             ),
+            EvolutionRingBar(
+              maxTierReached: _engine.maxTierReached,
+              elapsedTime: _engine.elapsedTime,
+            ),
+            GlobalNetworkPanel(
