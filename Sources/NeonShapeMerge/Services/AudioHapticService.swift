@@ -23,3 +23,8 @@ final class AudioHapticService: ObservableObject {
     }
 
     func toggleMute() {
+        isMuted.toggle()
+        storage.set(isMuted, forKey: "neon_muted")
+    }
+
+    private func ensureAudioStarted() {
