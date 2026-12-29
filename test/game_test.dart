@@ -43,3 +43,8 @@ void main() {
     expect(engine.orbs.first.level, equals(1));
     expect(engine.score, equals(10));
     expect(engine.combo, equals(1));
+  });
+
+  test('PhysicsEngine triggers Supernova when two Tier 9 orbs merge', () {
+    bool supernovaHit = false;
+    final engine = PhysicsEngine(
