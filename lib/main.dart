@@ -183,3 +183,8 @@ class _GameScreenState extends State<GameScreen>
     final String? saved = _storage.getString(_boardKey(_engine.isDailyMode));
     if (saved == null || !_engine.deserializeBoard(saved)) {
       _engine.reset();
+    }
+    setState(() {});
+  }
+
+  Future<void> _openNameModal({required bool isEdit}) async {
