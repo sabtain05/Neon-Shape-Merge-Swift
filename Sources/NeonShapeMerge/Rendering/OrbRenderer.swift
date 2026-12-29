@@ -58,3 +58,8 @@ enum OrbRenderer {
             }
 
             let rimWidth = max(1.4, sr * 0.075)
+            let rimInset = rimWidth * 0.4
+            let rimRect = bodyRect.insetBy(dx: rimInset, dy: rimInset)
+            layer.stroke(
+                Path(ellipseIn: rimRect),
+                with: .color(Color.white.opacity(0.75 * alpha)),
