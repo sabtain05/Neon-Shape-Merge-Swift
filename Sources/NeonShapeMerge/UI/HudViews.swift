@@ -28,3 +28,8 @@ struct TopHudBar: View {
                         .foregroundColor(.white)
                         .lineLimit(1)
                         .minimumScaleFactor(0.7)
+                }
+                Text("HIGH: \(highScore)")
+                    .font(.system(size: 11, weight: .semibold))
+                    .foregroundColor(.white.opacity(0.65))
+                rivalLabel
