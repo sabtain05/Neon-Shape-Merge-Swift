@@ -138,3 +138,8 @@ final class NetworkService: ObservableObject {
             ticker = Self.parseTickerData(map)
         }
     }
+
+    func submitScore(isDaily: Bool, score: Int) async {
+        guard !playerId.isEmpty, !username.isEmpty, score > 0, score <= 500_000 else { return }
+        let best = isDaily ? bestSubmittedDaily : bestSubmittedClassic
+        guard score > best else { return }
