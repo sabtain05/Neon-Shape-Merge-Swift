@@ -138,3 +138,8 @@ class _GameScreenState extends State<GameScreen>
     _engine.highScoreDaily = _storage.getInt(dailyKey, 0);
   }
 
+  void _saveScores() {
+    unawaited(_storage.setInt('neon_high_classic', _engine.highScoreClassic));
+    final String dailyKey = 'neon_high_daily_${_engine.activeDaySeed}';
+    unawaited(_storage.setInt(dailyKey, _engine.highScoreDaily));
+  }
