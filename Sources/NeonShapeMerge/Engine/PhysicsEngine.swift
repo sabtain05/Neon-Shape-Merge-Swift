@@ -318,3 +318,8 @@ final class PhysicsEngine: ObservableObject {
                     let dy = orbs[j].y - orbs[i].y
                     let dist2 = dx * dx + dy * dy
                     let rSum = orbs[i].radius + orbs[j].radius
+
+                    if dist2 < rSum * rSum {
+                        var dist = sqrt(dist2)
+                        if dist == 0 { dist = 0.1 }
+
