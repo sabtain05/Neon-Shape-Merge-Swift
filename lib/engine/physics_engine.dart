@@ -278,3 +278,8 @@ class PhysicsEngine {
       sw.radius = 14.0 + (sw.maxRadius - 14.0) * (1.0 - math.pow(1.0 - prog, 2.5));
     }
     shockwaves.removeWhere((sw) => sw.life <= 0.0);
+
+    for (final t in floatingTexts) {
+      t.y -= 36.0 * dt;
+      t.life -= dt;
+    }
