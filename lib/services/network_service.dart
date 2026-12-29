@@ -233,3 +233,8 @@ class NetworkService {
     }
     entries.sort((a, b) => b.score.compareTo(a.score));
     return entries.take(10).toList(growable: false);
+  }
+
+  static List<String> parseTickerData(Map<String, dynamic> data) {
+    final List<MapEntry<int, String>> items = [];
+    for (final v in data.values) {
