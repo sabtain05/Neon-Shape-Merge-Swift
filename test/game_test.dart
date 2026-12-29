@@ -48,3 +48,8 @@ void main() {
   test('PhysicsEngine triggers Supernova when two Tier 9 orbs merge', () {
     bool supernovaHit = false;
     final engine = PhysicsEngine(
+      callbacks: EngineCallbacks(onSupernova: () => supernovaHit = true),
+    );
+    engine.reset();
+    final double r = kLevelRadii[9];
+    engine.orbs.addAll([
