@@ -173,3 +173,8 @@ class TopHudBar extends StatelessWidget {
 
 class _PillButton extends StatelessWidget {
   final String label;
+  final Color color;
+  final VoidCallback onTap;
+
+  const _PillButton({
+    required this.label,
