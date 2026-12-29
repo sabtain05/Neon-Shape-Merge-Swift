@@ -63,3 +63,8 @@ class GameCanvasPainter extends CustomPainter {
         radius: kLevelRadii[engine.currentLevel],
         level: engine.currentLevel,
         angle: engine.elapsedTime * 0.8,
+        flash: 0.08,
+      );
+    }
+
+    _drawShockwaves(canvas);
