@@ -208,3 +208,8 @@ struct MiniOrbView: View {
 
     var body: some View {
         let dim = radius * 2.6
+        Canvas { context, size in
+            OrbRenderer.drawNeonOrb(
+                in: &context,
+                center: CGPoint(x: size.width * 0.5, y: size.height * 0.5),
+                radius: radius,
