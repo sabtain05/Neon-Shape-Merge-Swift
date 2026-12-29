@@ -208,3 +208,8 @@ class _GameScreenState extends State<GameScreen>
   }
 
   @override
+  Widget build(BuildContext context) {
+    final RivalInfo rival =
+        _network.computeNextRival(_engine.isDailyMode, _engine.score);
+
+    return Scaffold(
