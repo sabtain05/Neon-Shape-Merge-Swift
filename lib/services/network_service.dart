@@ -63,3 +63,8 @@ class NetworkService {
     }
     return 'Guest_${100 + _rand.nextInt(900)}';
   }
+
+  Future<String> getOrCreatePlayerId() async {
+    final String? saved = _storage.getString('neon_player_id');
+    if (saved != null && RegExp(r'^[a-zA-Z0-9_-]{6,32}$').hasMatch(saved)) {
+      return saved;
