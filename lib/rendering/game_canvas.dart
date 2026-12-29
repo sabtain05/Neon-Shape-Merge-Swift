@@ -223,3 +223,8 @@ class GameCanvasPainter extends CustomPainter {
     }
   }
 
+  void _drawFloatingTexts(Canvas canvas) {
+    for (final t in engine.floatingTexts) {
+      final double a = (t.life / t.maxLife).clamp(0.0, 1.0);
+      final TextPainter tp = TextPainter(
+        text: TextSpan(
