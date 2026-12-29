@@ -18,3 +18,8 @@ enum GameConstants {
     static let panelBg = Color(red: 15 / 255, green: 20 / 255, blue: 40 / 255)
     static let neonCyan = Color(red: 0, green: 1, blue: 1)
     static let neonGold = Color(red: 1, green: 215 / 255, blue: 0)
+    static let dangerRed = Color(red: 1, green: 30 / 255, blue: 56 / 255)
+
+    static let levelColors: [Color] = [
+        Color(red: 0, green: 1, blue: 1),
+        Color(red: 1, green: 0, blue: 1),
