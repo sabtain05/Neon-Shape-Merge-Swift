@@ -63,3 +63,8 @@ struct NetworkPanelView: View {
                                 Text("\(entry.score)")
                                     .font(.system(size: 11, weight: .heavy, design: .rounded))
                                     .foregroundColor(rowCol)
+                            }
+                        }
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
