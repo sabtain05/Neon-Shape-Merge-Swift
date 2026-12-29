@@ -598,3 +598,8 @@ class PhysicsEngine {
         final double r = kLevelRadii[lvl];
         loaded.add(
           Orb(
+            x: rx,
+            y: ry,
+            vx: vx,
+            vy: vy,
+            level: lvl,
