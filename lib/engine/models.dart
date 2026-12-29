@@ -88,3 +88,8 @@ class FloatingText {
 
   FloatingText({
     required this.x,
+    required this.y,
+    required this.text,
+    required this.color,
+    required this.life,
+    required this.maxLife,
