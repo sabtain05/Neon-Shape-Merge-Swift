@@ -528,3 +528,8 @@ class PhysicsEngine {
           vx: math.cos(ang) * spd,
           vy: math.sin(ang) * spd,
           color: color,
+          life: life,
+          maxLife: life,
+          radius: 3.0 + _vfxRng.nextDouble() * 4.0,
+        ),
+      );
