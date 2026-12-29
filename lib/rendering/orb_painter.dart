@@ -63,3 +63,8 @@ void drawNeonOrb(
   _drawTierGlyph(canvas, sr, level, baseCol, alpha);
   canvas.restore();
 
+  final Color rimCol = Color.lerp(baseCol, const Color(0xFFFFFFFF), 0.65)!;
+  final Paint rimPaint = Paint()
+    ..style = PaintingStyle.stroke
+    ..strokeWidth = math.max(1.4, sr * 0.075)
+    ..color = rimCol.withValues(alpha: alpha);
