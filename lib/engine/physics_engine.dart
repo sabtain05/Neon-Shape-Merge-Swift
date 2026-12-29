@@ -503,3 +503,8 @@ class PhysicsEngine {
               maxLife: 1.2,
             ),
           );
+          _spawnParticles(m.x, m.y, const Color(0xFFFFFFFF), 64, 1.6);
+          _spawnShockwave(m.x, m.y, 380.0, kNeonCyan, 0.75);
+        }
+      }
+
