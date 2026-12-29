@@ -8,3 +8,8 @@ final class StorageService {
     }
 
     func string(forKey key: String) -> String? {
+        defaults.string(forKey: key)
+    }
+
+    func int(forKey key: String, fallback: Int = 0) -> Int {
+        defaults.object(forKey: key) == nil ? fallback : defaults.integer(forKey: key)
