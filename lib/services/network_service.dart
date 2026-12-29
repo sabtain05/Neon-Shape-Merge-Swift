@@ -73,3 +73,8 @@ class NetworkService {
     final String salt = _rand.nextInt(1 << 30).toRadixString(36);
     final String generated = 'p_${ts}_$salt';
     await _storage.setString('neon_player_id', generated);
+    return generated;
+  }
+
+  Future<bool> initProfile() async {
+    playerId = await getOrCreatePlayerId();
