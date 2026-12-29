@@ -43,3 +43,8 @@ final class AudioHapticService: ObservableObject {
         triangle: Bool,
         freqStart: Double,
         freqEnd: Double,
+        duration: Double,
+        gain: Float,
+        delay: Double = 0
+    ) {
+        guard !isMuted else { return }
