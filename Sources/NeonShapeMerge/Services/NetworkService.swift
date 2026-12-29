@@ -128,3 +128,8 @@ final class NetworkService: ObservableObject {
         if let map = shallow as? [String: Any] {
             totalPlayers = map.count
         }
+        if let map = classic as? [String: Any], map["error"] == nil {
+            classicBoard = Self.parseBoardData(map)
+        }
+        if let map = daily as? [String: Any], map["error"] == nil {
+            dailyBoard = Self.parseBoardData(map)
