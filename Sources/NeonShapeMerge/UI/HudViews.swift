@@ -38,3 +38,8 @@ struct TopHudBar: View {
 
             VStack(spacing: 5) {
                 HStack(spacing: 5) {
+                    PillButton(label: isDailyMode ? "DAILY" : "CLASSIC", color: modeCol, action: onToggleMode)
+                    PillButton(label: isMuted ? "SFX OFF" : "SFX ON", color: isMuted ? GameConstants.dangerRed : GameConstants.neonCyan, action: onToggleMute)
+                }
+                HStack(spacing: 5) {
+                    PillButton(label: "RESTART", color: Color(red: 1, green: 110 / 255, blue: 110 / 255), action: onRestart)
