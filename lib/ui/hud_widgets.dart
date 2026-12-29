@@ -83,3 +83,8 @@ class TopHudBar extends StatelessWidget {
                     fontWeight: FontWeight.w600,
                   ),
                 ),
+                const SizedBox(height: 2),
+                _buildRivalText(),
+              ],
+            ),
+          ),
