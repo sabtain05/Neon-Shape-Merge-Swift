@@ -388,3 +388,8 @@ class _GameScreenState extends State<GameScreen>
               ),
             ),
             const SizedBox(height: 14),
+            Text(
+              _engine.isDailyMode ? 'DAILY FINAL SCORE' : 'FINAL SCORE',
+              style: TextStyle(
+                color: Colors.white.withValues(alpha: 0.7),
+                fontSize: 14,
