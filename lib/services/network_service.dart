@@ -78,3 +78,8 @@ class NetworkService {
 
   Future<bool> initProfile() async {
     playerId = await getOrCreatePlayerId();
+    final String savedName = (_storage.getString('neon_username') ?? '').trim();
+    if (savedName.isNotEmpty) {
+      await registerProfile(savedName);
+      return true;
+    }
