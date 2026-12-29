@@ -133,3 +133,8 @@ class NetworkService {
         '$kFirebaseDbUrl/ticker.json?orderBy=%22time%22&limitToLast=5',
       ),
     ]);
+
+    if (results[0] is Map<String, dynamic>) {
+      totalPlayers = (results[0] as Map<String, dynamic>).length;
+    }
+    if (results[1] is Map<String, dynamic> &&
