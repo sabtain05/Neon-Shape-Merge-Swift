@@ -253,3 +253,8 @@ class _SlotBox extends StatelessWidget {
                 angle: angle,
               )
             else
+              Text(
+                'TAP',
+                style: TextStyle(
+                  color: Colors.white.withValues(alpha: 0.35),
+                  fontSize: 10,
