@@ -283,3 +283,8 @@ class EvolutionRingBar extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
       child: Row(
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        children: List.generate(10, (i) {
+          final bool unlocked = i <= maxTierReached;
+          return MiniOrbWidget(
+            level: i,
