@@ -88,3 +88,8 @@ enum OrbRenderer {
         switch level {
         case 0:
             let gR = r * 0.24
+            context.stroke(Path(ellipseIn: CGRect(x: -gR, y: -gR, width: gR * 2, height: gR * 2)), with: .color(col), style: style)
+        case 1:
+            let dR = r * 0.12
+            context.fill(Path(ellipseIn: CGRect(x: -r * 0.25 - dR, y: -dR, width: dR * 2, height: dR * 2)), with: .color(col))
+            context.fill(Path(ellipseIn: CGRect(x: r * 0.25 - dR, y: -dR, width: dR * 2, height: dR * 2)), with: .color(col))
