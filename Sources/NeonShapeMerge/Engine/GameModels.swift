@@ -73,3 +73,6 @@ struct RivalInfo: Equatable {
     let name: String?
     let pointsNeeded: Int
     let isRankOne: Bool
+
+    static let none = RivalInfo(name: nil, pointsNeeded: 0, isRankOne: false)
+}
