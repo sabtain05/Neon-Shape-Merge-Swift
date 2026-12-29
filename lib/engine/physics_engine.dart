@@ -203,3 +203,8 @@ class PhysicsEngine {
     if (phase != GamePhase.playing) return;
 
     if (screenShake > 0.0) {
+      screenShake = math.max(0.0, screenShake - clampedDt * 55.0);
+    }
+    if (comboTimer > 0.0) {
+      comboTimer -= clampedDt;
+      if (comboTimer <= 0.0) combo = 0;
