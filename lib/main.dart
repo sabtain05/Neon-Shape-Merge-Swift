@@ -203,3 +203,8 @@ class _GameScreenState extends State<GameScreen>
       renderSize.width / kBoxWidth,
       renderSize.height / kBoxHeight,
     );
+    final double offsetX = (renderSize.width - kBoxWidth * scale) * 0.5;
+    return (localPos.dx - offsetX) / math.max(scale, 0.001);
+  }
+
+  @override
