@@ -168,3 +168,8 @@ class _LeaderboardRow extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
               style: TextStyle(
                 color: col,
+                fontSize: 11,
+                fontWeight: (isSelf || rank == 1)
+                    ? FontWeight.w800
+                    : FontWeight.w500,
+              ),
