@@ -183,3 +183,8 @@ class NetworkService {
   }
 
   Future<void> pushMergeTicker(int tier) async {
+    if (username.isEmpty) return;
+    final DateTime now = DateTime.now();
+    final String msg = tier >= 10
+        ? '$username hit SUPERNOVA!'
+        : '$username forged Tier $tier!';
