@@ -248,3 +248,8 @@ final class NetworkService: ObservableObject {
         do {
             let (data, response) = try await session.data(for: req)
             guard let http = response as? HTTPURLResponse,
+                  (200..<300).contains(http.statusCode),
+                  !data.isEmpty else { return nil }
+            return try? JSONSerialization.jsonObject(with: data)
+        } catch {
+            return nil
