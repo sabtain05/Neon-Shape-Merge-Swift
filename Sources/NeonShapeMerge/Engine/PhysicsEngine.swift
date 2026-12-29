@@ -53,3 +53,8 @@ final class PhysicsEngine: ObservableObject {
     }
 
     var activeHighScore: Int {
+        get { isDailyMode ? highScoreDaily : highScoreClassic }
+        set {
+            if isDailyMode { highScoreDaily = newValue }
+            else { highScoreClassic = newValue }
+        }
