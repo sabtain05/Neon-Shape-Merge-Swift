@@ -123,3 +123,8 @@ class GameCanvasPainter extends CustomPainter {
     }
 
     if (engine.dangerGlow > 0.01) {
+      final double pulse =
+          0.35 + 0.25 * math.sin(engine.elapsedTime * 10.0);
+      final Paint dangerPaint = Paint()
+        ..shader = LinearGradient(
+          begin: Alignment.topCenter,
