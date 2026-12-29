@@ -18,3 +18,8 @@ final class NetworkService: ObservableObject {
     private var lastTickerMsg: String = ""
     private var pollTask: Task<Void, Never>?
 
+    init(storage: StorageService) {
+        self.storage = storage
+        let config = URLSessionConfiguration.default
+        config.timeoutIntervalForRequest = 8
+        config.timeoutIntervalForResource = 8
