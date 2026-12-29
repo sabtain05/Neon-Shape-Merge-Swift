@@ -243,3 +243,8 @@ class _GameScreenState extends State<GameScreen>
                 setState(() {});
               },
             ),
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 10),
+                child: LayoutBuilder(
+                  builder: (context, constraints) {
