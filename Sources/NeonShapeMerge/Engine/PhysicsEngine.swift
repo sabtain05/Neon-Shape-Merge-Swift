@@ -353,3 +353,8 @@ final class PhysicsEngine: ObservableObject {
                         orbs[i].x -= nx * overlap * ratioI
                         orbs[i].y -= ny * overlap * ratioI
                         orbs[j].x += nx * overlap * ratioJ
+                        orbs[j].y += ny * overlap * ratioJ
+
+                        let relVx = orbs[j].vx - orbs[i].vx
+                        let relVy = orbs[j].vy - orbs[i].vy
+                        let vn = relVx * nx + relVy * ny
