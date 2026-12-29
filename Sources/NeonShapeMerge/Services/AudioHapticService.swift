@@ -38,3 +38,8 @@ final class AudioHapticService: ObservableObject {
             // Audio unavailable; continue silently.
         }
     }
+
+    private func playTone(
+        triangle: Bool,
+        freqStart: Double,
+        freqEnd: Double,
