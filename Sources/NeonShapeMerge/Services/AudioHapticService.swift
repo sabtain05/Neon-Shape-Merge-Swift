@@ -58,3 +58,8 @@ final class AudioHapticService: ObservableObject {
         buffer.frameLength = frameCount
 
         var phase = 0.0
+        for i in 0..<Int(frameCount) {
+            let t = Double(i) / Double(frameCount)
+            let freq = max(24.0, freqStart * pow(max(24.0, freqEnd) / max(24.0, freqStart), t))
+            phase += 2.0 * Double.pi * freq / sampleRate
+            let wave: Double = triangle
