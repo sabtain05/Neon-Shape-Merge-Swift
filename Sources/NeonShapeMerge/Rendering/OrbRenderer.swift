@@ -113,3 +113,8 @@ enum OrbRenderer {
         default:
             context.stroke(starPath(outerR: r * 0.54, innerR: r * 0.28, points: 8), with: .color(col), style: style)
             let cR = r * 0.18
+            context.fill(Path(ellipseIn: CGRect(x: -cR, y: -cR, width: cR * 2, height: cR * 2)), with: .color(col))
+        }
+    }
+
+    private static func polygonPath(radius: Double, sides: Int) -> Path {
