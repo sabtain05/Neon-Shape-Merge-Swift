@@ -8,3 +8,8 @@ final class AudioHapticService: ObservableObject {
     private let storage: StorageService
     private let engine = AVAudioEngine()
     private let sampleRate: Double = 44100.0
+    private let scale: [Double] = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66, 1318.51, 1567.98]
+    private var lastCollision = Date.distantPast
+    private var audioStarted = false
+
+    private let lightImpact = UIImpactFeedbackGenerator(style: .light)
