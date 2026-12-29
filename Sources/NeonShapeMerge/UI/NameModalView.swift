@@ -33,3 +33,8 @@ struct NameModalView: View {
                     .overlay(
                         RoundedRectangle(cornerRadius: 10)
                             .stroke(GameConstants.neonCyan.opacity(0.55), lineWidth: 1.2)
+                    )
+                    .cornerRadius(10)
+                    .onChange(of: text) { newValue in
+                        if newValue.count > 15 {
+                            text = String(newValue.prefix(15))
