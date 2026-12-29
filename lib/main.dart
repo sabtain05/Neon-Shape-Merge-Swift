@@ -48,3 +48,8 @@ class NeonShapeMergeApp extends StatelessWidget {
         ),
       ),
       home: const GameScreen(),
+    );
+  }
+}
+
+class GameScreen extends StatefulWidget {
