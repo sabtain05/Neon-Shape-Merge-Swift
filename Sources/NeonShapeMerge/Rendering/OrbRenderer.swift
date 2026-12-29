@@ -13,3 +13,8 @@ enum OrbRenderer {
         alpha: Double = 1.0
     ) {
         let sr = radius * scale
+        guard sr >= 1.0, alpha > 0.01 else { return }
+
+        let baseCol = GameConstants.levelColors[min(max(level, 0), 9)]
+        let sqX = 1.0 + squash
+        let sqY = 1.0 - squash * 0.75
