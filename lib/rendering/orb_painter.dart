@@ -18,3 +18,8 @@ void drawNeonOrb(
   final double sr = radius * scale;
   if (sr < 1.0 || alpha <= 0.01) return;
 
+  final Color baseCol = kLevelColors[level.clamp(0, 9)];
+  final double sqX = 1.0 + squash;
+  final double sqY = 1.0 - squash * 0.75;
+
+  canvas.save();
