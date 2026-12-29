@@ -218,3 +218,8 @@ final class GameController: ObservableObject {
     func stepFrame(at date: Date) {
         defer { lastFrameDate = date }
         guard let prev = lastFrameDate else { return }
+        let dt = date.timeIntervalSince(prev)
+        engine.update(dt: dt)
+        objectWillChange.send()
+    }
+
