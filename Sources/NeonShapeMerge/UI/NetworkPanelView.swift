@@ -28,3 +28,8 @@ struct NetworkPanelView: View {
                             .font(.system(size: 10))
                             .foregroundColor(.white.opacity(0.45))
                     } else {
+                        ForEach(Array(ticker.prefix(3).enumerated()), id: \.offset) { _, line in
+                            Text(line)
+                                .font(.system(size: 10))
+                                .foregroundColor(.white.opacity(0.82))
+                                .lineLimit(1)
