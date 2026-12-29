@@ -138,3 +138,8 @@ final class AudioHapticService: ObservableObject {
         playTone(triangle: true, freqStart: 659.25, freqEnd: 659.25, duration: 0.65, gain: 0.34, delay: 0.03)
         playTone(triangle: false, freqStart: 1046.50, freqEnd: 1046.50, duration: 0.70, gain: 0.38, delay: 0.06)
         playTone(triangle: false, freqStart: 110.0, freqEnd: 32.0, duration: 0.60, gain: 0.55)
+    }
+
+    func playGameOver() {
+        guard !isMuted else { return }
+        heavyImpact.impactOccurred()
