@@ -153,3 +153,8 @@ public struct GameView: View {
                     .foregroundColor(.white)
                     .padding(.top, 8)
             }
+        }
+        .onTapGesture {
+            controller.restart()
+        }
+    }
