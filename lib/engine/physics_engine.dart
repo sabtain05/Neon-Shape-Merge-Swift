@@ -513,3 +513,8 @@ class PhysicsEngine {
         callbacks.onHighScore?.call(isDailyMode, score);
       }
       callbacks.onBoardChanged?.call();
+    }
+  }
+
+  void _spawnParticles(double x, double y, Color color, int count, double speedScale) {
+    for (int i = 0; i < count; i++) {
