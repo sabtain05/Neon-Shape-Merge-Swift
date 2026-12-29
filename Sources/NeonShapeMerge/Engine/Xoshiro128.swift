@@ -33,3 +33,8 @@ struct Xoshiro128 {
         state[3] = Self.rotl(state[3], 11)
         return res
     }
+
+    mutating func nextInt(in range: ClosedRange<Int>) -> Int {
+        let span = UInt32(range.upperBound - range.lowerBound + 1)
+        return range.lowerBound + Int(nextUInt32() % span)
+    }
