@@ -58,3 +58,8 @@ void main() {
     ]);
 
     engine.stepPhysics(kFixedDt);
+    expect(supernovaHit, isTrue);
+    expect(engine.orbs, isEmpty);
+    expect(engine.score, equals(11000));
+  });
+
