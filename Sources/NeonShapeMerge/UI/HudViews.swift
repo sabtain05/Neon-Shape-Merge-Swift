@@ -63,3 +63,8 @@ struct TopHudBar: View {
                 action: nil
             )
         }
+        .padding(.horizontal, 12)
+        .padding(.vertical, 6)
+    }
+
+    @ViewBuilder
