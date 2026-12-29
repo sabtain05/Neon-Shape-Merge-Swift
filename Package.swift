@@ -18,3 +18,8 @@ let package = Package(
             path: "Sources/NeonShapeMerge"
         ),
         .executableTarget(
+            name: "NeonShapeMergeApp",
+            dependencies: ["NeonShapeMerge"],
+            path: "Sources/NeonShapeMergeApp"
+        ),
+        .testTarget(
