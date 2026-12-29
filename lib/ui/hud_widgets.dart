@@ -183,3 +183,8 @@ class _PillButton extends StatelessWidget {
   });
 
   @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
