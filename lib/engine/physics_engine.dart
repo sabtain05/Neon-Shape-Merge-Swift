@@ -578,3 +578,8 @@ class PhysicsEngine {
     if (savedCount <= 0 || savedCount > 120) return false;
 
     final List<Orb> loaded = [];
+    for (final entry in parts[12].split(';')) {
+      if (entry.isEmpty) continue;
+      final List<String> fields = entry.split(',');
+      if (fields.length != 8) continue;
+      final double? rx = double.tryParse(fields[0]);
