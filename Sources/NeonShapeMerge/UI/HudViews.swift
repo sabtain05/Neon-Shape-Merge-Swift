@@ -143,3 +143,8 @@ struct SlotBox: View {
         } else {
             content
         }
+    }
+}
+
+struct EvolutionRingBar: View {
+    let maxTierReached: Int
