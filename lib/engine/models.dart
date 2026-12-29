@@ -53,3 +53,8 @@ class Particle {
     required this.vy,
     required this.color,
     required this.life,
+    required this.maxLife,
+    required this.radius,
+  });
+}
+
