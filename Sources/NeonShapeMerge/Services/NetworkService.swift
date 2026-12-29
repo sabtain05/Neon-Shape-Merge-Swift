@@ -48,3 +48,8 @@ final class NetworkService: ObservableObject {
         if !filtered.isEmpty {
             return String(filtered.prefix(15))
         }
+        return "Guest_\(Int.random(in: 100...999))"
+    }
+
+    func getOrCreatePlayerId() -> String {
+        if let saved = storage.string(forKey: "neon_player_id"),
