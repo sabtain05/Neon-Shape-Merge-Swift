@@ -128,3 +128,8 @@ class TopHudBar extends StatelessWidget {
           _SlotBox(
             label: holdLevel >= 0 ? 'USE' : 'HOLD',
             borderColor: holdLevel >= 0 ? kNeonGold : kNeonCyan,
+            orbLevel: holdLevel,
+            angle: elapsedTime * 0.5,
+            onTap: onHoldSwap,
+          ),
+          const SizedBox(width: 6),
