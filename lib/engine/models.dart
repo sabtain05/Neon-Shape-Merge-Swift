@@ -98,3 +98,8 @@ class FloatingText {
 
 class MergeEvent {
   final double x;
+  final double y;
+  final int nextLevel;
+  final double v1x;
+  final double v1y;
+  final double v2x;
