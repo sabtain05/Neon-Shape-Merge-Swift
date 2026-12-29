@@ -78,3 +78,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                         ),
                       )
                     else
+                      for (final line in ticker.take(3))
+                        Text(
+                          line,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
