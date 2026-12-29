@@ -248,3 +248,8 @@ class PhysicsEngine {
           }
         }
       }
+    }
+
+    if (hitRedLine) {
+      triggerGameOver();
+      return;
