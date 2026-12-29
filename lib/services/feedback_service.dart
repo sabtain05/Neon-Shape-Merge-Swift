@@ -53,3 +53,8 @@ class FeedbackService {
   }
 
   void playSupernova() {
+    if (_muted) return;
+    HapticFeedback.vibrate();
+    SystemSound.play(SystemSoundType.alert);
+  }
+
