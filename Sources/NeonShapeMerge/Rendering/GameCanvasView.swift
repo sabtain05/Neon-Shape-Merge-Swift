@@ -43,3 +43,8 @@ struct GameCanvasView: View {
                     if engine.phase == .playing && engine.dropTimer <= 0 {
                         OrbRenderer.drawNeonOrb(
                             in: &clipped,
+                            center: CGPoint(x: engine.hoverX, y: GameConstants.spawnOffsetY),
+                            radius: GameConstants.levelRadii[engine.currentLevel],
+                            level: engine.currentLevel,
+                            angle: engine.elapsedTime * 0.8,
+                            flash: 0.08
