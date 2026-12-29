@@ -413,3 +413,8 @@ class PhysicsEngine {
               final double tx = -ny;
               final double ty = nx;
               final double vt = relVx * tx + relVy * ty;
+              a.angVel += (vt / math.max(a.radius, 12.0)) * 0.08;
+              b.angVel -= (vt / math.max(b.radius, 12.0)) * 0.08;
+
+              final double imp = vn.abs();
+              if (imp > 85.0) {
