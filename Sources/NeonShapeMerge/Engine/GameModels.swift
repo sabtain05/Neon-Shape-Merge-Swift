@@ -28,3 +28,8 @@ struct Particle {
     var y: Double
     var vx: Double
     var vy: Double
+    var color: Color
+    var life: Double
+    var maxLife: Double
+    var radius: Double
+}
