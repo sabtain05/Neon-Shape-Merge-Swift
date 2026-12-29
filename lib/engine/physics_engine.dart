@@ -443,3 +443,8 @@ class PhysicsEngine {
         combo++;
         comboTimer = 1.15;
         final int pts = m.nextLevel * m.nextLevel * 10 * combo;
+        score += pts;
+
+        final Color mCol = kLevelColors[math.min(m.nextLevel - 1, 9)];
+        _spawnParticles(m.x, m.y, mCol, 18 + m.nextLevel * 3, 1.0 + m.nextLevel * 0.06);
+        _spawnShockwave(
