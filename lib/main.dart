@@ -118,3 +118,8 @@ class _GameScreenState extends State<GameScreen>
     super.dispose();
   }
 
+  void _onTick(Duration elapsed) {
+    if (_lastTick == Duration.zero) {
+      _lastTick = elapsed;
+      return;
+    }
