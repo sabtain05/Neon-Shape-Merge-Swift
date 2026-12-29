@@ -33,3 +33,8 @@ final class NetworkService: ObservableObject {
                 await self?.fetchNetworkData()
                 try? await Task.sleep(nanoseconds: 15_000_000_000)
             }
+        }
+    }
+
+    func stopPolling() {
+        pollTask?.cancel()
