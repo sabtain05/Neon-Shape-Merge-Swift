@@ -23,3 +23,8 @@ class TopHudBar extends StatelessWidget {
     super.key,
     required this.score,
     required this.highScore,
+    required this.rival,
+    required this.isDailyMode,
+    required this.isMuted,
+    required this.holdLevel,
+    required this.nextLevel,
