@@ -58,3 +58,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
                       ),
+                    ),
+                    const SizedBox(height: 5),
+                    const Text(
+                      'LIVE FEED',
+                      style: TextStyle(
