@@ -118,3 +118,8 @@ class NetworkService {
 
   Future<void> fetchNetworkData() async {
     final String dayKey = utcDateSeed().toString();
+    final List<dynamic> results = await Future.wait([
+      _requestJson('GET', '$kFirebaseDbUrl/players.json?shallow=true'),
+      _requestJson(
+        'GET',
+        '$kFirebaseDbUrl/leaderboard_classic.json?orderBy=%22score%22&limitToLast=10',
