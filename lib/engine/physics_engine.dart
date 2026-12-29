@@ -298,3 +298,8 @@ class PhysicsEngine {
         c.vy += kGravity * sdt;
         c.x += c.vx * sdt;
         c.y += c.vy * sdt;
+        c.angle += c.angVel * sdt;
+        c.angVel *= 0.997;
+
+        if (c.x - c.radius < 0.0) {
+          final double imp = c.vx.abs();
