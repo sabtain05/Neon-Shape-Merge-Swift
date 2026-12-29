@@ -8,3 +8,8 @@ import '../engine/physics_engine.dart';
 import 'orb_painter.dart';
 
 class GameCanvasPainter extends CustomPainter {
+  final PhysicsEngine engine;
+  final math.Random _shakeRng = math.Random();
+
+  GameCanvasPainter({required this.engine});
+
