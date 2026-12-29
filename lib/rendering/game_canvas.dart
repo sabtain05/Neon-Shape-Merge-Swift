@@ -153,3 +153,8 @@ class GameCanvasPainter extends CustomPainter {
     for (double x = 0.0; x < kBoxWidth; x += 22.0) {
       final double endX = math.min(x + 12.0, kBoxWidth);
       canvas.drawLine(
+        Offset(x, kDangerOffsetY),
+        Offset(endX, kDangerOffsetY),
+        linePaint,
+      );
+    }
