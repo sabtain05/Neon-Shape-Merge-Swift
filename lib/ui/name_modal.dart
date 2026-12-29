@@ -28,3 +28,8 @@ Future<String?> showNeonNameModal(
             children: [
               const Text(
                 'NEON NETWORK',
+                style: TextStyle(
+                  color: kNeonCyan,
+                  fontSize: 20,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 0.8,
