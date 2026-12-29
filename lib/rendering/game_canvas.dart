@@ -258,3 +258,8 @@ class MiniOrbWidget extends StatelessWidget {
   final double alpha;
   final double angle;
 
+  const MiniOrbWidget({
+    super.key,
+    required this.level,
+    required this.radius,
+    this.alpha = 1.0,
