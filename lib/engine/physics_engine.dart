@@ -253,3 +253,8 @@ class PhysicsEngine {
     if (hitRedLine) {
       triggerGameOver();
       return;
+    }
+
+    final double targetGlow = (1.0 - closestDist / 120.0).clamp(0.0, 1.0);
+    dangerGlow = dangerGlow + (targetGlow - dangerGlow) * (clampedDt * 8.0);
+
