@@ -58,3 +58,8 @@ final class PhysicsEngine: ObservableObject {
             if isDailyMode { highScoreDaily = newValue }
             else { highScoreClassic = newValue }
         }
+    }
+
+    func seedForMode(date: Date = Date()) {
+        activeDaySeed = utcDateSeed(date: date)
+        if isDailyMode {
