@@ -373,3 +373,8 @@ class _GameScreenState extends State<GameScreen>
         setState(() {});
       },
       child: Container(
+        color: Colors.black.withValues(alpha: 0.8),
+        alignment: Alignment.center,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
