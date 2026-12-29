@@ -93,3 +93,8 @@ public struct GameView: View {
                         Task { await controller.network.registerProfile(entered) }
                     },
                     onSecondary: {
+                        showNameModal = false
+                        if !nameModalIsEdit {
+                            Task { await controller.network.registerProfile("") }
+                        }
+                    }
