@@ -188,3 +188,8 @@ final class NetworkService: ObservableObject {
             ]
         )
         await fetchNetworkData()
+    }
+
+    func computeNextRival(isDaily: Bool, currentScore: Int) -> RivalInfo {
+        let board = isDaily ? dailyBoard : classicBoard
+        for entry in board.reversed() {
