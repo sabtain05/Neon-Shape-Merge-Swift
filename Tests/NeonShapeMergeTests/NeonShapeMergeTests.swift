@@ -38,3 +38,8 @@ final class NeonShapeMergeTests: XCTestCase {
         engine.reset()
         let r = GameConstants.levelRadii[9]
         engine.orbs = [
+            Orb(x: 280, y: 500, level: 9, radius: r, mass: r * r, armed: true),
+            Orb(x: 320, y: 500, level: 9, radius: r, mass: r * r, armed: true)
+        ]
+
+        engine.stepPhysics(dt: GameConstants.fixedDt)
