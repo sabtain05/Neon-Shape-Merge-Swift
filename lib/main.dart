@@ -238,3 +238,8 @@ class _GameScreenState extends State<GameScreen>
                 setState(() {});
               },
               onOpenName: () => unawaited(_openNameModal(isEdit: true)),
+              onHoldSwap: () {
+                _engine.doHoldSwap();
+                setState(() {});
+              },
+            ),
