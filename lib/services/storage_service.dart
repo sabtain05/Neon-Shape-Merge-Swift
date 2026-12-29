@@ -53,3 +53,8 @@ class StorageService {
     _cache.remove(key);
     await _flush();
   }
+
+  Future<void> _flush() async {
+    final File? target = _file;
+    if (target == null) return;
+    try {
