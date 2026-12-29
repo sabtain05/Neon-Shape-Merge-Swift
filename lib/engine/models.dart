@@ -38,3 +38,8 @@ class Orb {
 
 class Particle {
   double x;
+  double y;
+  double vx;
+  double vy;
+  Color color;
+  double life;
