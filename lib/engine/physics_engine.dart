@@ -83,3 +83,8 @@ class PhysicsEngine {
       rng.seed(activeDaySeed ^ 0x51A7F3C1);
     } else {
       final int ms = (now ?? DateTime.now()).millisecondsSinceEpoch;
+      rng.seed((ms & 0xFFFFFFFF) ^ 0x9E3779B9);
+    }
+  }
+
+  void setAimX(double boxLocalX) {
