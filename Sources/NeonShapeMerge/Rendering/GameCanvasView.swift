@@ -93,3 +93,8 @@ struct GameCanvasView: View {
         context.stroke(gridPath, with: .color(GameConstants.neonCyan.opacity(0.08)), lineWidth: 1.2)
 
         for sw in engine.shockwaves.suffix(4) {
+            let a = min(max(sw.life / sw.maxLife, 0), 1)
+            let rect = CGRect(x: sw.x - sw.radius, y: sw.y - sw.radius, width: sw.radius * 2, height: sw.radius * 2)
+            context.drawLayer { wave in
+                wave.addFilter(.blur(radius: 10))
+                wave.stroke(
