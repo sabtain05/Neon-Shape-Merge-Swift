@@ -108,3 +108,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                     const SizedBox(height: 3),
                     if (board.isEmpty)
                       Text(
+                        'No scores yet',
+                        style: TextStyle(
+                          color: Colors.white.withValues(alpha: 0.5),
+                          fontSize: 11,
+                        ),
