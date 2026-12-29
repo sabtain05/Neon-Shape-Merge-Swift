@@ -23,3 +23,8 @@ class Xoshiro128 {
 
   static int _splitMix32(List<int> box) {
     box[0] = (box[0] + 0x9E3779B9) & _mask32;
+    int z = box[0];
+    z = _mul32(z ^ (z >>> 16), 0x85EBCA6B);
+    z = _mul32(z ^ (z >>> 13), 0xC2B2AE35);
+    return (z ^ (z >>> 16)) & _mask32;
+  }
