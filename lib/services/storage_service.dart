@@ -28,3 +28,8 @@ class StorageService {
 
   String? getString(String key) => _cache[key];
 
+  int getInt(String key, [int fallback = 0]) {
+    final String? raw = _cache[key];
+    return raw == null ? fallback : (int.tryParse(raw) ?? fallback);
+  }
+
