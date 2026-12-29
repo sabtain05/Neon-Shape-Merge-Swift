@@ -53,3 +53,8 @@ class GameCanvasPainter extends CustomPainter {
         angle: orb.angle,
         squash: orb.squash,
         flash: orb.flash,
+      );
+    }
+
+    if (engine.phase == GamePhase.playing && engine.dropTimer <= 0.0) {
+      drawNeonOrb(
