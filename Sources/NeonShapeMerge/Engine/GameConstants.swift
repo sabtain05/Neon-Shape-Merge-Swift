@@ -8,3 +8,8 @@ enum GameConstants {
     static let gravity: Double = 2000.0
     static let fixedDt: Double = 1.0 / 120.0
     static let substeps: Int = 8
+    static let restitution: Double = 0.2
+    static let friction: Double = 0.99
+    static let dropCooldown: Double = 0.45
+
+    static let firebaseDbUrl = "https://neonshapemerge-default-rtdb.firebaseio.com"
