@@ -568,3 +568,8 @@ class PhysicsEngine {
     return sb.toString();
   }
 
+  bool deserializeBoard(String raw) {
+    final List<String> parts = raw.split('|');
+    if (parts.length < 13) return false;
+    final int savedDay = int.tryParse(parts[0]) ?? 0;
+    if (isDailyMode && savedDay != activeDaySeed) return false;
