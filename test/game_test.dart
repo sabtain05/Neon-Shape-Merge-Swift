@@ -73,3 +73,8 @@ void main() {
     expect(engine.holdLevel, equals(2));
     expect(engine.currentLevel, equals(4));
 
+    final int third = engine.nextLevel;
+    engine.doHoldSwap();
+    expect(engine.holdLevel, equals(-1));
+    expect(engine.currentLevel, equals(2));
+    expect(engine.nextLevel, equals(4));
