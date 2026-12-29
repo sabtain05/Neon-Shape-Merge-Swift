@@ -13,3 +13,8 @@ class GameCanvasPainter extends CustomPainter {
 
   GameCanvasPainter({required this.engine});
 
+  @override
+  void paint(Canvas canvas, Size size) {
+    final double scaleX = size.width / kBoxWidth;
+    final double scaleY = size.height / kBoxHeight;
+    final double scale = math.min(scaleX, scaleY);
