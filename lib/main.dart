@@ -383,3 +383,8 @@ class _GameScreenState extends State<GameScreen>
               style: TextStyle(
                 color: kDangerRed,
                 fontSize: 36,
+                fontWeight: FontWeight.w900,
+                letterSpacing: 1.5,
+              ),
+            ),
+            const SizedBox(height: 14),
