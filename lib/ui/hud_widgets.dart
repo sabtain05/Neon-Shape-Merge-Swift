@@ -198,3 +198,8 @@ class _PillButton extends StatelessWidget {
           style: TextStyle(
             color: color,
             fontSize: 10,
+            fontWeight: FontWeight.w800,
+            letterSpacing: 0.3,
+          ),
+        ),
+      ),
