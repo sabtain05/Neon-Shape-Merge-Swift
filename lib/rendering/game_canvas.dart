@@ -233,3 +233,8 @@ class GameCanvasPainter extends CustomPainter {
             color: t.color.withValues(alpha: a),
             fontSize: 22,
             fontWeight: FontWeight.w800,
+            shadows: [
+              Shadow(
+                color: t.color.withValues(alpha: a * 0.65),
+                blurRadius: 10,
+              ),
