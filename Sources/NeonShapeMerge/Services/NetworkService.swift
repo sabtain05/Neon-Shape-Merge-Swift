@@ -103,3 +103,8 @@ final class NetworkService: ObservableObject {
                 ]
             )
         }
+    }
+
+    func fetchNetworkData() async {
+        let dayKey = String(utcDateSeed())
+        async let shallowRes = requestJson(
