@@ -403,3 +403,8 @@ final class PhysicsEngine: ObservableObject {
                 let pts = m.nextLevel * m.nextLevel * 10 * combo
                 score += pts
 
+                let mCol = GameConstants.levelColors[min(m.nextLevel - 1, 9)]
+                spawnParticles(x: m.x, y: m.y, color: mCol, count: 18 + m.nextLevel * 3, speedScale: 1.0 + Double(m.nextLevel) * 0.06)
+                spawnShockwave(x: m.x, y: m.y, maxR: GameConstants.levelRadii[min(m.nextLevel, 9)] * 2.5 + 40.0, color: mCol, life: 0.42 + Double(m.nextLevel) * 0.03)
+                let label = "+\(pts)\(combo > 1 ? " (x\(combo))" : "")"
+                floatingTexts.append(FloatingText(x: m.x, y: m.y, text: label, color: mCol, life: 1.0, maxLife: 1.0))
