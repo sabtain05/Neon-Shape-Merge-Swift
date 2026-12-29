@@ -48,3 +48,8 @@ final class PhysicsEngine: ObservableObject {
     init(callbacks: EngineCallbacks = EngineCallbacks()) {
         self.callbacks = callbacks
         seedForMode()
+        currentLevel = rng.nextInt(in: 0...4)
+        nextLevel = rng.nextInt(in: 0...4)
+    }
+
+    var activeHighScore: Int {
