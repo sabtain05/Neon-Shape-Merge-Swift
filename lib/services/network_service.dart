@@ -88,3 +88,8 @@ class NetworkService {
 
   Future<void> registerProfile(String rawName) async {
     playerId = await getOrCreatePlayerId();
+    username = sanitizeName(rawName);
+    await _storage.setString('neon_username', username);
+    onUpdate?.call();
+
+    final int nowMs = DateTime.now().millisecondsSinceEpoch;
