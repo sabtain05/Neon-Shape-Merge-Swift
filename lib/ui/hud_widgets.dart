@@ -273,3 +273,8 @@ class EvolutionRingBar extends StatelessWidget {
   final double elapsedTime;
 
   const EvolutionRingBar({
+    super.key,
+    required this.maxTierReached,
+    required this.elapsedTime,
+  });
+
