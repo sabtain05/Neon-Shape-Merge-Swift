@@ -263,3 +263,8 @@ class MiniOrbWidget extends StatelessWidget {
     required this.level,
     required this.radius,
     this.alpha = 1.0,
+    this.angle = 0.0,
+  });
+
+  @override
+  Widget build(BuildContext context) {
