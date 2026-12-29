@@ -53,3 +53,8 @@ void main() {
     engine.reset();
     final double r = kLevelRadii[9];
     engine.orbs.addAll([
+      Orb(x: 280, y: 500, level: 9, radius: r, mass: r * r, armed: true),
+      Orb(x: 320, y: 500, level: 9, radius: r, mass: r * r, armed: true),
+    ]);
+
+    engine.stepPhysics(kFixedDt);
