@@ -13,3 +13,8 @@ class RivalInfo {
   final int pointsNeeded;
   final bool isRankOne;
 
+  const RivalInfo({
+    this.name,
+    this.pointsNeeded = 0,
+    this.isRankOne = false,
+  });
