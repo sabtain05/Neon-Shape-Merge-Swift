@@ -398,3 +398,8 @@ class _GameScreenState extends State<GameScreen>
             ),
             const SizedBox(height: 6),
             Text(
+              '${_engine.score}',
+              style: const TextStyle(
+                color: kNeonCyan,
+                fontSize: 34,
+                fontWeight: FontWeight.w900,
