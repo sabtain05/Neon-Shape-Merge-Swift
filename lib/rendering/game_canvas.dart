@@ -23,3 +23,8 @@ class GameCanvasPainter extends CustomPainter {
 
     double shakeX = 0.0;
     double shakeY = 0.0;
+    if (engine.screenShake > 0.01) {
+      shakeX = (_shakeRng.nextDouble() * 2.0 - 1.0) * engine.screenShake;
+      shakeY = (_shakeRng.nextDouble() * 2.0 - 1.0) * engine.screenShake;
+    }
+
