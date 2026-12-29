@@ -408,3 +408,8 @@ class _GameScreenState extends State<GameScreen>
             const SizedBox(height: 20),
             const Text(
               'TAP TO RESTART',
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: 16,
+                fontWeight: FontWeight.w700,
+              ),
