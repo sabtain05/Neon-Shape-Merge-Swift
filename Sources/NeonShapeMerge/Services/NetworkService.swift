@@ -198,3 +198,8 @@ final class NetworkService: ObservableObject {
             }
         }
         if currentScore > 0 && !board.isEmpty {
+            return RivalInfo(name: nil, pointsNeeded: 0, isRankOne: true)
+        }
+        return .none
+    }
+
