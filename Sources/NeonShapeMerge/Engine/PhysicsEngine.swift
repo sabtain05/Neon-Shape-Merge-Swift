@@ -253,3 +253,8 @@ final class PhysicsEngine: ObservableObject {
         }
         shockwaves.removeAll { $0.life <= 0 }
 
+        for i in floatingTexts.indices {
+            floatingTexts[i].y -= 36.0 * dt
+            floatingTexts[i].life -= dt
+        }
+        floatingTexts.removeAll { $0.life <= 0 }
