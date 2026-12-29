@@ -148,3 +148,8 @@ final class NetworkService: ObservableObject {
         guard now.timeIntervalSince(lastSubmit) >= 3.0 else { return }
         lastSubmit = now
 
+        let path = isDaily
+            ? "/leaderboard_daily/\(utcDateSeed())/\(playerId).json"
+            : "/leaderboard_classic/\(playerId).json"
+
+        let res = await requestJson(
