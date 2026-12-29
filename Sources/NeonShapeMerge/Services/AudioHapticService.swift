@@ -88,3 +88,8 @@ final class AudioHapticService: ObservableObject {
             DispatchQueue.main.asyncAfter(deadline: .now() + delay, execute: startWork)
         } else {
             startWork()
+        }
+    }
+
+    func playDrop(level: Int) {
+        guard !isMuted else { return }
