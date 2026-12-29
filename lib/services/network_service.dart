@@ -258,3 +258,8 @@ class NetworkService {
     final HttpClient client = HttpClient()
       ..connectionTimeout = const Duration(seconds: 6);
     try {
+      final Uri uri = Uri.parse(url);
+      final HttpClientRequest req = await client
+          .openUrl(method, uri)
+          .timeout(const Duration(seconds: 8));
+      req.headers.contentType = ContentType.json;
