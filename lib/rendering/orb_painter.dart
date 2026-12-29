@@ -148,3 +148,8 @@ void _drawStar(
   double outerR,
   double innerR,
   int points,
+  Paint paint,
+) {
+  final Path path = Path();
+  final int total = points * 2;
+  for (int i = 0; i < total; i++) {
