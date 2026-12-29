@@ -68,3 +68,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                         fontWeight: FontWeight.w800,
                       ),
                     ),
+                    const SizedBox(height: 2),
+                    if (ticker.isEmpty)
+                      Text(
+                        'Waiting for Tier 8+ merges...',
+                        style: TextStyle(
