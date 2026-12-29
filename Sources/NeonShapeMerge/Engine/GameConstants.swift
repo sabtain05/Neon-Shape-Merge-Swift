@@ -28,3 +28,8 @@ enum GameConstants {
         Color(red: 1, green: 145 / 255, blue: 0),
         Color(red: 1, green: 85 / 255, blue: 175 / 255),
         Color(red: 155 / 255, green: 70 / 255, blue: 1),
+        Color(red: 0, green: 250 / 255, blue: 170 / 255),
+        Color(red: 1, green: 215 / 255, blue: 0),
+        Color.white
+    ]
+
