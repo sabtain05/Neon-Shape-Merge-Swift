@@ -108,3 +108,8 @@ void main() {
     expect(restored.orbs.length, equals(1));
     expect(restored.orbs.first.level, equals(2));
   });
+
+  test('NetworkService parses and sorts leaderboard entries', () {
+    final entries = NetworkService.parseBoardData({
+      'a': {'name': 'PlayerA', 'score': 1200},
+      'b': {'name': 'Sabtain05', 'score': 18420},
