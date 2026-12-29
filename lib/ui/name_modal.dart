@@ -33,3 +33,8 @@ Future<String?> showNeonNameModal(
                   fontSize: 20,
                   fontWeight: FontWeight.w800,
                   letterSpacing: 0.8,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                'Enter your username for Global & Daily Leaderboards',
