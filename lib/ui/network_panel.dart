@@ -148,3 +148,8 @@ class _LeaderboardRow extends StatelessWidget {
 
   const _LeaderboardRow({
     required this.rank,
+    required this.entry,
+    required this.isSelf,
+  });
+
+  @override
