@@ -108,3 +108,8 @@ class TopHudBar extends StatelessWidget {
               ),
               const SizedBox(height: 5),
               Row(
+                children: [
+                  _PillButton(
+                    label: 'RESTART',
+                    color: const Color(0xFFFF6E6E),
+                    onTap: onRestart,
