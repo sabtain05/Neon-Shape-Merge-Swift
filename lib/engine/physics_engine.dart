@@ -493,3 +493,8 @@ class PhysicsEngine {
           hitstopTimer = 0.065;
           screenShake += 22.0;
           score += 10000;
+          floatingTexts.add(
+            FloatingText(
+              x: m.x,
+              y: m.y,
+              text: 'SUPERNOVA! +10000',
