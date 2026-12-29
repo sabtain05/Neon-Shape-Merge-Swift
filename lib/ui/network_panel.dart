@@ -113,3 +113,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                           color: Colors.white.withValues(alpha: 0.5),
                           fontSize: 11,
                         ),
+                      )
+                    else
+                      for (int i = 0; i < board.length && i < 5; i++)
+                        _LeaderboardRow(
+                          rank: i + 1,
