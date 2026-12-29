@@ -363,3 +363,8 @@ class PhysicsEngine {
             double dist = math.sqrt(dist2);
             if (dist == 0.0) dist = 0.1;
 
+            a.armed = true;
+            b.armed = true;
+
+            if (a.level == b.level) {
+              a.dead = true;
