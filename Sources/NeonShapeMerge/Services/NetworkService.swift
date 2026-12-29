@@ -28,3 +28,8 @@ final class NetworkService: ObservableObject {
 
     func startPolling() {
         pollTask?.cancel()
+        pollTask = Task { [weak self] in
+            while !Task.isCancelled {
+                await self?.fetchNetworkData()
+                try? await Task.sleep(nanoseconds: 15_000_000_000)
+            }
