@@ -28,3 +28,8 @@ class Xoshiro128 {
     z = _mul32(z ^ (z >>> 13), 0xC2B2AE35);
     return (z ^ (z >>> 16)) & _mask32;
   }
+
+  void seed(int seedValue) {
+    final box = [seedValue & _mask32];
+    for (int i = 0; i < 4; i++) {
+      state[i] = _splitMix32(box);
