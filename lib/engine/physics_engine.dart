@@ -158,3 +158,8 @@ class PhysicsEngine {
         angVel: (_vfxRng.nextInt(31) - 15) * 0.05,
         squash: 0.18,
         flash: 0.25,
+      ),
+    );
+    if (currentLevel > maxTierReached) maxTierReached = currentLevel;
+    callbacks.onDrop?.call(currentLevel);
+    dropTimer = kDropCooldown;
