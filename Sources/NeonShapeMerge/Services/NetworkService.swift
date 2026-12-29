@@ -63,3 +63,8 @@ final class NetworkService: ObservableObject {
         return generated
     }
 
+    func initProfile() async -> Bool {
+        playerId = getOrCreatePlayerId()
+        let savedName = (storage.string(forKey: "neon_username") ?? "")
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+        if !savedName.isEmpty {
