@@ -618,3 +618,8 @@ class PhysicsEngine {
     orbs
       ..clear()
       ..addAll(loaded);
+    score = math.max(0, int.tryParse(parts[1]) ?? 0);
+    currentLevel = (int.tryParse(parts[2]) ?? 0).clamp(0, 4);
+    nextLevel = (int.tryParse(parts[3]) ?? 0).clamp(0, 4);
+    final int h = int.tryParse(parts[4]) ?? -1;
+    holdLevel = (h < -1 || h > 4) ? -1 : h;
