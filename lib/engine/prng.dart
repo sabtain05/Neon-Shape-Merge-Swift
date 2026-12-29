@@ -38,3 +38,8 @@ class Xoshiro128 {
 
   int nextUint32() {
     final int res = (_rotl((state[0] + state[3]) & _mask32, 7) + state[0]) & _mask32;
+    final int t = (state[1] << 9) & _mask32;
+    state[2] = (state[2] ^ state[0]) & _mask32;
+    state[3] = (state[3] ^ state[1]) & _mask32;
+    state[1] = (state[1] ^ state[2]) & _mask32;
+    state[0] = (state[0] ^ state[3]) & _mask32;
