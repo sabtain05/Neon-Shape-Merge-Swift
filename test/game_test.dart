@@ -33,3 +33,8 @@ void main() {
         level: 0,
         radius: kLevelRadii[0],
         mass: kLevelRadii[0] * kLevelRadii[0],
+        armed: true,
+        scaleAnim: 1.0,
+      ),
+    ]);
+
