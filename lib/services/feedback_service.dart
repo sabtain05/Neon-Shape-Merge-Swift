@@ -38,3 +38,8 @@ class FeedbackService {
     if (speed > 420.0) {
       HapticFeedback.mediumImpact();
     } else {
+      HapticFeedback.lightImpact();
+    }
+  }
+
+  void playMerge(int level, int combo) {
