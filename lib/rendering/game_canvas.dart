@@ -93,3 +93,8 @@ class GameCanvasPainter extends CustomPainter {
     canvas.drawRect(full, bgPaint);
 
     const int cols = 12;
+    const int rows = 15;
+    const double cellW = kBoxWidth / cols;
+    const double cellH = kBoxHeight / rows;
+
+    final Paint gridPaint = Paint()
