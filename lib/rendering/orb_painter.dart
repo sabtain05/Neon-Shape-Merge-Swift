@@ -153,3 +153,8 @@ void _drawStar(
   final Path path = Path();
   final int total = points * 2;
   for (int i = 0; i < total; i++) {
+    final double r = i.isEven ? outerR : innerR;
+    final double a = (i * math.pi / points) - math.pi * 0.5;
+    final double px = math.cos(a) * r;
+    final double py = math.sin(a) * r;
+    if (i == 0) {
