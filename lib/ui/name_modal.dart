@@ -48,3 +48,8 @@ Future<String?> showNeonNameModal(
               TextField(
                 controller: controller,
                 maxLength: 15,
+                autofocus: true,
+                textAlign: TextAlign.center,
+                style: const TextStyle(color: Colors.white, fontSize: 16),
+                decoration: InputDecoration(
+                  counterText: '',
