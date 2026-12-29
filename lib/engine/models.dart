@@ -83,3 +83,8 @@ class FloatingText {
   double y;
   String text;
   Color color;
+  double life;
+  double maxLife;
+
+  FloatingText({
+    required this.x,
