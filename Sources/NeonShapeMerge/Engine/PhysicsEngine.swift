@@ -338,3 +338,8 @@ final class PhysicsEngine: ObservableObject {
                                     v1y: orbs[i].vy,
                                     v2x: orbs[j].vx,
                                     v2y: orbs[j].vy
+                                )
+                            )
+                            continue
+                        }
+
