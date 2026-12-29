@@ -198,3 +198,8 @@ struct GameCanvasView: View {
             context.draw(resolved, at: CGPoint(x: t.x, y: t.y), anchor: .center)
         }
     }
+}
+
+struct MiniOrbView: View {
+    let level: Int
+    let radius: Double
