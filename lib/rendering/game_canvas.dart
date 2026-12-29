@@ -188,3 +188,8 @@ class GameCanvasPainter extends CustomPainter {
   }
 
   void _drawShockwaves(Canvas canvas) {
+    for (final sw in engine.shockwaves) {
+      final double a = (sw.life / sw.maxLife).clamp(0.0, 1.0);
+      final Paint paint = Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = math.max(1.5, 5.0 * a)
