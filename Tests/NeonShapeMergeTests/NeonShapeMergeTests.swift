@@ -93,3 +93,8 @@ final class NeonShapeMergeTests: XCTestCase {
             "b": ["name": "Sabtain05", "score": 18420],
             "c": ["name": "Invalid", "score": 9_999_999]
         ])
+        XCTAssertEqual(entries.count, 2)
+        XCTAssertEqual(entries.first?.name, "Sabtain05")
+        XCTAssertEqual(entries.first?.score, 18420)
+    }
+}
