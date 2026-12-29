@@ -143,3 +143,8 @@ final class NetworkService: ObservableObject {
         guard !playerId.isEmpty, !username.isEmpty, score > 0, score <= 500_000 else { return }
         let best = isDaily ? bestSubmittedDaily : bestSubmittedClassic
         guard score > best else { return }
+
+        let now = Date()
+        guard now.timeIntervalSince(lastSubmit) >= 3.0 else { return }
+        lastSubmit = now
+
