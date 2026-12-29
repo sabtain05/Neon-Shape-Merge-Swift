@@ -18,3 +18,8 @@ struct NetworkPanelView: View {
                     Text("Players: \(totalPlayers)")
                         .font(.system(size: 12, weight: .bold))
                         .foregroundColor(.white)
+                    Text("LIVE FEED")
+                        .font(.system(size: 10, weight: .heavy))
+                        .foregroundColor(GameConstants.neonCyan)
+                        .padding(.top, 3)
+
