@@ -113,3 +113,8 @@ final class PhysicsEngine: ObservableObject {
         comboTimer = 0
         dangerGlow = 0
         dropTimer = 0.15
+        hitstopTimer = 0
+        screenShake = 0
+        accumulator = 0
+        holdLevel = -1
+        queuedAfterNext = -1
