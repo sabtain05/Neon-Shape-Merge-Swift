@@ -58,3 +58,8 @@ class PhysicsEngine {
   double comboTimer = 0.0;
   double dangerGlow = 0.0;
   double screenShake = 0.0;
+  double elapsedTime = 0.0;
+  double _accumulator = 0.0;
+
+  PhysicsEngine({this.callbacks = const EngineCallbacks()}) {
+    seedForMode();
