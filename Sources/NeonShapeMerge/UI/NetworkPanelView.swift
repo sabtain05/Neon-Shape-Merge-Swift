@@ -13,3 +13,8 @@ struct NetworkPanelView: View {
             HStack(alignment: .top, spacing: 10) {
                 VStack(alignment: .leading, spacing: 3) {
                     Text("GLOBAL NETWORK")
+                        .font(.system(size: 11, weight: .heavy))
+                        .foregroundColor(GameConstants.neonCyan)
+                    Text("Players: \(totalPlayers)")
+                        .font(.system(size: 12, weight: .bold))
+                        .foregroundColor(.white)
