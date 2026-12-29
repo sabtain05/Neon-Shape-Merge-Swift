@@ -193,3 +193,8 @@ class NetworkService {
     _lastTicker = now;
     _lastTickerMsg = msg;
 
+    final String clipped = msg.length > 44 ? msg.substring(0, 44) : msg;
+    await _requestJson('POST', '$kFirebaseDbUrl/ticker.json', {
+      'text': clipped,
+      'time': now.millisecondsSinceEpoch,
+    });
