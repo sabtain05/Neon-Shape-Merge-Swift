@@ -323,3 +323,8 @@ class PhysicsEngine {
           if (imp > 85.0) {
             c.squash = math.min(0.22, imp / 1400.0);
             if (imp > maxImpact) {
+              maxImpact = imp;
+              maxImpactLvl = c.level;
+            }
+          }
+        }
