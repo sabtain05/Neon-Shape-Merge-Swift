@@ -218,3 +218,8 @@ class _SlotBox extends StatelessWidget {
     required this.label,
     required this.borderColor,
     required this.orbLevel,
+    required this.angle,
+    this.onTap,
+  });
+
+  @override
