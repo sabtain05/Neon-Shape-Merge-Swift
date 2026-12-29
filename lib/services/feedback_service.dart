@@ -48,3 +48,8 @@ class FeedbackService {
       HapticFeedback.heavyImpact();
     } else {
       HapticFeedback.mediumImpact();
+    }
+    SystemSound.play(SystemSoundType.click);
+  }
+
+  void playSupernova() {
