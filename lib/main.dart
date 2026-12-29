@@ -213,3 +213,8 @@ class _GameScreenState extends State<GameScreen>
         _network.computeNextRival(_engine.isDailyMode, _engine.score);
 
     return Scaffold(
+      backgroundColor: kBgColor,
+      body: SafeArea(
+        child: Column(
+          children: [
+            TopHudBar(
