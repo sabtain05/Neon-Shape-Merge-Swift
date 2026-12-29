@@ -103,3 +103,8 @@ public struct GameView: View {
         }
         .task {
             let hasName = await controller.bootstrap()
+            if !hasName {
+                nameInput = ""
+                nameModalIsEdit = false
+                showNameModal = true
+            }
