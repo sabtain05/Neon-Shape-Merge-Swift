@@ -53,3 +53,8 @@ final class AudioHapticService: ObservableObject {
 
         let frameCount = AVAudioFrameCount(max(1, Int(sampleRate * duration)))
         guard let format = AVAudioFormat(standardFormatWithSampleRate: sampleRate, channels: 1),
+              let buffer = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: frameCount),
+              let data = buffer.floatChannelData?[0] else { return }
+        buffer.frameLength = frameCount
+
+        var phase = 0.0
