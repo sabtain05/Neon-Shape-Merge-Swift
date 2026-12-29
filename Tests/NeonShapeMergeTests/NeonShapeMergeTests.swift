@@ -28,3 +28,8 @@ final class NeonShapeMergeTests: XCTestCase {
         XCTAssertEqual(engine.score, 10)
         XCTAssertEqual(engine.combo, 1)
     }
+
+    @MainActor
+    func testSupernovaOnTier9Merge() {
+        var supernovaTriggered = false
+        let engine = PhysicsEngine(
