@@ -228,3 +228,8 @@ class _GameScreenState extends State<GameScreen>
               elapsedTime: _engine.elapsedTime,
               onToggleMode: _switchMode,
               onToggleMute: () {
+                unawaited(_feedback.toggleMute().then((_) {
+                  if (mounted) setState(() {});
+                }));
+              },
+              onRestart: () {
