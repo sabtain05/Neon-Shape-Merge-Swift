@@ -63,3 +63,8 @@ void main() {
     expect(engine.score, equals(11000));
   });
 
+  test('Hold swap stores and retrieves orbs with queue preservation', () {
+    final engine = PhysicsEngine();
+    engine.reset();
+    engine.currentLevel = 2;
+    engine.nextLevel = 4;
