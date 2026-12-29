@@ -428,3 +428,8 @@ class PhysicsEngine {
               }
             }
           }
+        }
+      }
+    }
+
+    if (maxImpact > 85.0) {
