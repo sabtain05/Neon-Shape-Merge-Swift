@@ -203,3 +203,8 @@ final class GameController: ObservableObject {
             },
             onBoardChanged: { [weak self] in
                 self?.saveBoardState()
+            }
+        )
+    }
+
+    func bootstrap() async -> Bool {
