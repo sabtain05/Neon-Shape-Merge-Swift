@@ -23,3 +23,8 @@ final class StorageService {
         defaults.set(value, forKey: key)
     }
 
+    func set(_ value: Int, forKey key: String) {
+        defaults.set(value, forKey: key)
+    }
+
+    func set(_ value: Bool, forKey key: String) {
