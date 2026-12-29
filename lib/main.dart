@@ -83,3 +83,8 @@ class _GameScreenState extends State<GameScreen>
       callbacks: EngineCallbacks(
         onDrop: _feedback.playDrop,
         onSwap: _feedback.playSwap,
+        onCollision: _feedback.playCollision,
+        onMerge: _feedback.playMerge,
+        onSupernova: _feedback.playSupernova,
+        onGameOver: _handleGameOver,
+        onHighScore: _handleHighScore,
