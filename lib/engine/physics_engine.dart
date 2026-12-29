@@ -103,3 +103,8 @@ class PhysicsEngine {
     setAimX(hoverX);
   }
 
+  void doHoldSwap() {
+    if (phase != GamePhase.playing) return;
+    callbacks.onSwap?.call();
+    if (holdLevel < 0) {
+      holdLevel = currentLevel;
