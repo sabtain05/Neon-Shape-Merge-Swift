@@ -458,3 +458,8 @@ final class PhysicsEngine: ObservableObject {
     private func spawnParticles(x: Double, y: Double, color: Color, count: Int, speedScale: Double) {
         for _ in 0..<count {
             let ang = Double.random(in: 0..<(Double.pi * 2))
+            let spd = Double.random(in: 70...260) * speedScale
+            let life = Double.random(in: 0.45...0.95)
+            particles.append(
+                Particle(
+                    x: x, y: y,
