@@ -178,3 +178,8 @@ final class GameController: ObservableObject {
         let store = storage
         let audioService = AudioHapticService(storage: store)
         let netService = NetworkService(storage: store)
+        self.audio = audioService
+        self.network = netService
+        self.engine = PhysicsEngine()
+
+        self.engine.callbacks = EngineCallbacks(
