@@ -128,3 +128,8 @@ class NetworkService {
         'GET',
         '$kFirebaseDbUrl/leaderboard_daily/$dayKey.json?orderBy=%22score%22&limitToLast=10',
       ),
+      _requestJson(
+        'GET',
+        '$kFirebaseDbUrl/ticker.json?orderBy=%22time%22&limitToLast=5',
+      ),
+    ]);
