@@ -178,3 +178,8 @@ class NetworkService {
       } else {
         _bestSubmittedClassic = math.max(_bestSubmittedClassic, score);
       }
+      await fetchNetworkData();
+    }
+  }
+
+  Future<void> pushMergeTicker(int tier) async {
