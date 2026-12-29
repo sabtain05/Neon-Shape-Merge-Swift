@@ -68,3 +68,8 @@ public struct GameView: View {
                 }
                 .padding(.horizontal, 10)
 
+                EvolutionRingBar(
+                    maxTierReached: controller.engine.maxTierReached,
+                    elapsedTime: controller.engine.elapsedTime
+                )
+
