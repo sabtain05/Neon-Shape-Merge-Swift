@@ -78,3 +78,8 @@ void drawNeonOrb(
   }
 
   canvas.restore();
+}
+
+void _drawTierGlyph(
+  Canvas canvas,
+  double r,
