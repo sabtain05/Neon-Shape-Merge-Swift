@@ -28,3 +28,8 @@ class GameCanvasPainter extends CustomPainter {
       shakeY = (_shakeRng.nextDouble() * 2.0 - 1.0) * engine.screenShake;
     }
 
+    canvas.save();
+    canvas.translate(offsetX + shakeX * scale, offsetY + shakeY * scale);
+    canvas.scale(scale, scale);
+
+    final RRect boxRRect = RRect.fromRectAndRadius(
