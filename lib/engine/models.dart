@@ -123,3 +123,7 @@ class LeaderboardEntry {
 
   const LeaderboardEntry({
     required this.id,
+    required this.name,
+    required this.score,
+  });
+}
