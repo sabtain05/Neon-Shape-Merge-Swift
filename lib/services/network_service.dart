@@ -98,3 +98,8 @@ class NetworkService {
       '$kFirebaseDbUrl/players/$playerId.json',
       {'name': username, 'time': nowMs},
     );
+    await Future.wait([
+      _syncLeaderboardName('/leaderboard_classic/$playerId.json'),
+      _syncLeaderboardName('/leaderboard_daily/${utcDateSeed()}/$playerId.json'),
+    ]);
+    await fetchNetworkData();
