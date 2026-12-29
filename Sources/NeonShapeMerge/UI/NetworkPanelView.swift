@@ -38,3 +38,8 @@ struct NetworkPanelView: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
 
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(isDailyMode ? "DAILY TOP 5" : "CLASSIC TOP 5")
+                        .font(.system(size: 11, weight: .heavy))
+                        .foregroundColor(modeCol)
+                        .padding(.bottom, 1)
