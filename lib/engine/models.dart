@@ -33,3 +33,8 @@ class Orb {
     this.angVel = 0.0,
     this.squash = 0.0,
     this.flash = 0.0,
+  });
+}
+
+class Particle {
+  double x;
