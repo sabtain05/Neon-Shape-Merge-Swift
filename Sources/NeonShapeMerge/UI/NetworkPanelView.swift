@@ -53,3 +53,8 @@ struct NetworkPanelView: View {
                             let isSelf = entry.id == playerId
                             let rowCol: Color = isSelf
                                 ? GameConstants.neonCyan
+                                : (index == 0 ? GameConstants.neonGold : .white.opacity(0.9))
+                            HStack(spacing: 4) {
+                                Text("\(index + 1). \(entry.name)")
+                                    .font(.system(size: 11, weight: (isSelf || index == 0) ? .heavy : .medium))
+                                    .foregroundColor(rowCol)
