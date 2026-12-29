@@ -63,3 +63,8 @@ final class PhysicsEngine: ObservableObject {
     func seedForMode(date: Date = Date()) {
         activeDaySeed = utcDateSeed(date: date)
         if isDailyMode {
+            rng.seed(UInt32(truncatingIfNeeded: activeDaySeed) ^ 0x51A7F3C1)
+        } else {
+            let ms = UInt32(truncatingIfNeeded: Int(date.timeIntervalSince1970 * 1000))
+            rng.seed(ms ^ 0x9E3779B9)
+        }
