@@ -258,3 +258,8 @@ class PhysicsEngine {
     final double targetGlow = (1.0 - closestDist / 120.0).clamp(0.0, 1.0);
     dangerGlow = dangerGlow + (targetGlow - dangerGlow) * (clampedDt * 8.0);
 
+    _updateVfx(clampedDt);
+  }
+
+  void _updateVfx(double dt) {
+    final double drag = math.exp(-2.6 * dt);
