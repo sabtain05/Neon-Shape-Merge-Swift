@@ -53,3 +53,8 @@ public struct GameView: View {
                                     controller.engine.setAimX(toBoxX(value.location.x, in: geo.size))
                                 }
                                 .onEnded { value in
+                                    guard controller.engine.phase == .playing, !showNameModal else { return }
+                                    controller.engine.setAimX(toBoxX(value.location.x, in: geo.size))
+                                    controller.engine.dropCurrentOrb()
+                                }
+                        )
