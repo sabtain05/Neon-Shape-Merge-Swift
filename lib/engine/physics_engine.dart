@@ -208,3 +208,8 @@ class PhysicsEngine {
     if (comboTimer > 0.0) {
       comboTimer -= clampedDt;
       if (comboTimer <= 0.0) combo = 0;
+    }
+    if (dropTimer > 0.0) {
+      dropTimer = math.max(0.0, dropTimer - clampedDt);
+    }
+
