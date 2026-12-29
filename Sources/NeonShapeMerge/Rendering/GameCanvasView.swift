@@ -193,3 +193,8 @@ struct GameCanvasView: View {
             let resolved = context.resolve(
                 Text(t.text)
                     .font(.system(size: 22, weight: .heavy, design: .rounded))
+                    .foregroundColor(t.color.opacity(a))
+            )
+            context.draw(resolved, at: CGPoint(x: t.x, y: t.y), anchor: .center)
+        }
+    }
