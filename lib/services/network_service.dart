@@ -43,3 +43,8 @@ class NetworkService {
 
   void startPolling() {
     _pollTimer?.cancel();
+    unawaited(fetchNetworkData());
+    _pollTimer = Timer.periodic(
+      const Duration(seconds: 15),
+      (_) => unawaited(fetchNetworkData()),
+    );
