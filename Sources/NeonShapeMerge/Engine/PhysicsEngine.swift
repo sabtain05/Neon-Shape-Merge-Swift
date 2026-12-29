@@ -328,3 +328,8 @@ final class PhysicsEngine: ObservableObject {
 
                         if orbs[i].level == orbs[j].level {
                             orbs[i].dead = true
+                            orbs[j].dead = true
+                            merges.append(
+                                MergeEvent(
+                                    x: (orbs[i].x + orbs[j].x) * 0.5,
+                                    y: (orbs[i].y + orbs[j].y) * 0.5,
