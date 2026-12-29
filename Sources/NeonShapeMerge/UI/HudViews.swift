@@ -98,3 +98,8 @@ struct PillButton: View {
                 .padding(.horizontal, 7)
                 .padding(.vertical, 5)
                 .background(color.opacity(0.14))
+                .overlay(
+                    RoundedRectangle(cornerRadius: 7)
+                        .stroke(color.opacity(0.65), lineWidth: 1)
+                )
+                .cornerRadius(7)
