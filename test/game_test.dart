@@ -103,3 +103,8 @@ void main() {
 
     final restored = PhysicsEngine();
     expect(restored.deserializeBoard(raw), isTrue);
+    expect(restored.score, equals(1240));
+    expect(restored.holdLevel, equals(3));
+    expect(restored.orbs.length, equals(1));
+    expect(restored.orbs.first.level, equals(2));
+  });
