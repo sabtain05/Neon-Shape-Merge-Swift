@@ -73,3 +73,8 @@ class PhysicsEngine {
     if (isDailyMode) {
       highScoreDaily = value;
     } else {
+      highScoreClassic = value;
+    }
+  }
+
+  void seedForMode([DateTime? now]) {
