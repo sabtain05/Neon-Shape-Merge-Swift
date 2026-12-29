@@ -113,3 +113,8 @@ public struct GameView: View {
 
     private var titleOverlay: some View {
         ZStack {
+            Color.black.opacity(0.78)
+            VStack(spacing: 16) {
+                Text("NEON SHAPE-MERGE")
+                    .font(.system(size: 28, weight: .black, design: .rounded))
+                    .foregroundColor(GameConstants.neonCyan)
