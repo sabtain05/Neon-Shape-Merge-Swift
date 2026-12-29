@@ -128,3 +128,8 @@ enum OrbRenderer {
         return path
     }
 
+    private static func starPath(outerR: Double, innerR: Double, points: Int) -> Path {
+        var path = Path()
+        let total = points * 2
+        for i in 0..<total {
+            let r = (i % 2 == 0) ? outerR : innerR
