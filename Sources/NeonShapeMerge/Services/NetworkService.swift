@@ -98,3 +98,8 @@ final class NetworkService: ObservableObject {
                 urlString: "\(GameConstants.firebaseDbUrl)\(path)",
                 body: [
                     "name": username,
+                    "score": sc.intValue,
+                    "time": Int(Date().timeIntervalSince1970 * 1000)
+                ]
+            )
+        }
