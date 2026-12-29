@@ -13,3 +13,8 @@ final class AudioHapticService: ObservableObject {
     private var audioStarted = false
 
     private let lightImpact = UIImpactFeedbackGenerator(style: .light)
+    private let mediumImpact = UIImpactFeedbackGenerator(style: .medium)
+    private let heavyImpact = UIImpactFeedbackGenerator(style: .heavy)
+    private let selectionFeedback = UISelectionFeedbackGenerator()
+
+    init(storage: StorageService) {
