@@ -113,3 +113,8 @@ struct SlotBox: View {
     let borderColor: Color
     let orbLevel: Int
     let angle: Double
+    let action: (() -> Void)?
+
+    var body: some View {
+        let content = VStack(spacing: 3) {
+            Text(label)
