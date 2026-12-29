@@ -38,3 +38,8 @@ class NeonShapeMergeApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Neon Shape-Merge',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData.dark().copyWith(
+        scaffoldBackgroundColor: kBgColor,
+        colorScheme: const ColorScheme.dark(
+          primary: kNeonCyan,
