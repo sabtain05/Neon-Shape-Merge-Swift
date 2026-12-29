@@ -183,3 +183,8 @@ final class GameController: ObservableObject {
         self.engine = PhysicsEngine()
 
         self.engine.callbacks = EngineCallbacks(
+            onDrop: { [weak audioService] lvl in audioService?.playDrop(level: lvl) },
+            onSwap: { [weak audioService] in audioService?.playSwap() },
+            onCollision: { [weak audioService] spd, lvl in audioService?.playCollision(speed: spd, level: lvl) },
+            onMerge: { [weak audioService] lvl, combo in audioService?.playMerge(level: lvl, combo: combo) },
+            onSupernova: { [weak audioService] in audioService?.playSupernova() },
