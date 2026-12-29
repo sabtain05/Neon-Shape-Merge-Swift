@@ -128,3 +128,8 @@ public struct GameView: View {
                     .foregroundColor(.white)
                     .padding(.top, 6)
             }
+            .multilineTextAlignment(.center)
+        }
+        .onTapGesture {
+            controller.engine.reset()
+        }
