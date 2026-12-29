@@ -43,3 +43,8 @@ Future<String?> showNeonNameModal(
                   color: Colors.white.withValues(alpha: 0.68),
                   fontSize: 13,
                 ),
+              ),
+              const SizedBox(height: 16),
+              TextField(
+                controller: controller,
+                maxLength: 15,
