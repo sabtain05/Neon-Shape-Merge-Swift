@@ -38,3 +38,8 @@ struct GameCanvasView: View {
                             squash: orb.squash,
                             flash: orb.flash
                         )
+                    }
+
+                    if engine.phase == .playing && engine.dropTimer <= 0 {
+                        OrbRenderer.drawNeonOrb(
+                            in: &clipped,
