@@ -308,3 +308,8 @@ class _GameScreenState extends State<GameScreen>
               playerId: _network.playerId,
               board: _engine.isDailyMode
                   ? _network.dailyBoard
+                  : _network.classicBoard,
+              ticker: _network.ticker,
+            ),
+          ],
+        ),
