@@ -58,3 +58,8 @@ class FeedbackService {
     SystemSound.play(SystemSoundType.alert);
   }
 
+  void playGameOver() {
+    if (_muted) return;
+    HapticFeedback.heavyImpact();
+  }
+}
