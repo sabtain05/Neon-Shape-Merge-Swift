@@ -233,3 +233,8 @@ final class GameController: ObservableObject {
         if engine.phase == .playing { saveBoardState() }
         engine.isDailyMode.toggle()
         engine.activeDaySeed = utcDateSeed()
+        loadScores()
+        engine.particles.removeAll()
+        engine.shockwaves.removeAll()
+        engine.floatingTexts.removeAll()
+        if let saved = storage.string(forKey: boardKey(daily: engine.isDailyMode)),
