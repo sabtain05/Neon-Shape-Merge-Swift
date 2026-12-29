@@ -478,3 +478,8 @@ final class PhysicsEngine: ObservableObject {
     func serializeBoard() -> String {
         var out = "\(activeDaySeed)|\(score)|\(currentLevel)|\(nextLevel)|\(holdLevel)|"
         out += "\(queuedAfterNext)|\(maxTierReached)|"
+        out += "\(rng.state[0])|\(rng.state[1])|\(rng.state[2])|\(rng.state[3])|\(orbs.count)|"
+        for c in orbs where !c.dead {
+            out += String(format: "%.2f,%.2f,%.2f,%.2f,%d,%.3f,%.3f,%d;", c.x, c.y, c.vx, c.vy, c.level, c.angle, c.angVel, c.armed ? 1 : 0)
+        }
+        return out
