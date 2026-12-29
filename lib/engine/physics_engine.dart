@@ -308,3 +308,8 @@ class PhysicsEngine {
           c.vy *= kFriction;
           c.angVel -= c.vy / math.max(c.radius * 2.5, 12.0) * 0.2;
           if (imp > 85.0) {
+            c.squash = math.min(0.22, imp / 1400.0);
+            if (imp > maxImpact) {
+              maxImpact = imp;
+              maxImpactLvl = c.level;
+            }
