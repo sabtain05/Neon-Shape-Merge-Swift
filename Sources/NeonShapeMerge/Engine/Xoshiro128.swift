@@ -43,3 +43,8 @@ struct Xoshiro128 {
 func utcDateSeed(date: Date = Date()) -> Int {
     var cal = Calendar(identifier: .gregorian)
     cal.timeZone = TimeZone(secondsFromGMT: 0)!
+    let comps = cal.dateComponents([.year, .month, .day], from: date)
+    let y = comps.year ?? 2026
+    let m = comps.month ?? 1
+    let d = comps.day ?? 1
+    return y * 10000 + m * 100 + d
