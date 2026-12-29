@@ -118,3 +118,5 @@ void main() {
     expect(entries.length, equals(2));
     expect(entries.first.name, equals('Sabtain05'));
     expect(entries.first.score, equals(18420));
+  });
+}
