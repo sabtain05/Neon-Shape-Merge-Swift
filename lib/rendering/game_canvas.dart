@@ -78,3 +78,8 @@ class GameCanvasPainter extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeWidth = 3.0
       ..color = borderCol.withValues(alpha: 0.65);
+    canvas.drawRRect(boxRRect, borderPaint);
+
+    canvas.restore();
+  }
+
