@@ -113,3 +113,8 @@ class GameCanvasPainter extends CustomPainter {
     final int waveCount = math.min(4, engine.shockwaves.length);
     for (int i = 0; i < waveCount; i++) {
       final Shockwave sw = engine.shockwaves[engine.shockwaves.length - 1 - i];
+      final double a = (sw.life / sw.maxLife).clamp(0.0, 1.0);
+      final Paint waveGlow = Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 16.0 * a
+        ..color = kNeonCyan.withValues(alpha: 0.16 * a)
