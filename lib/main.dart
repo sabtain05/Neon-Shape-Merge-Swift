@@ -233,3 +233,8 @@ class _GameScreenState extends State<GameScreen>
                 }));
               },
               onRestart: () {
+                unawaited(_storage.remove(_boardKey(_engine.isDailyMode)));
+                _engine.reset();
+                setState(() {});
+              },
+              onOpenName: () => unawaited(_openNameModal(isEdit: true)),
