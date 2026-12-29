@@ -163,3 +163,7 @@ struct EvolutionRingBar: View {
                 if i < 9 { Spacer(minLength: 0) }
             }
         }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 4)
+    }
+}
