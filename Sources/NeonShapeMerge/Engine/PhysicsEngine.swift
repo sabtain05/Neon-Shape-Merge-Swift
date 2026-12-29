@@ -423,3 +423,8 @@ final class PhysicsEngine: ObservableObject {
                         Orb(
                             x: m.x,
                             y: m.y,
+                            vx: (m.v1x + m.v2x) * 0.5,
+                            vy: (m.v1y + m.v2y) * 0.5 - 220.0,
+                            level: m.nextLevel,
+                            radius: r,
+                            mass: r * r,
