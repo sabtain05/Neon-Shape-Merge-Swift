@@ -148,3 +148,8 @@ class _GameScreenState extends State<GameScreen>
     if (_engine.phase != GamePhase.playing) return;
     unawaited(
       _storage.setString(
+        _boardKey(_engine.isDailyMode),
+        _engine.serializeBoard(),
+      ),
+    );
+  }
