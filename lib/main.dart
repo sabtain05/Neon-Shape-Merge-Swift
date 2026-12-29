@@ -33,3 +33,8 @@ Future<void> main() async {
 
 class NeonShapeMergeApp extends StatelessWidget {
   const NeonShapeMergeApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Neon Shape-Merge',
