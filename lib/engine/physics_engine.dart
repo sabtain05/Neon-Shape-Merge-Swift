@@ -588,3 +588,8 @@ class PhysicsEngine {
       final double? vy = double.tryParse(fields[3]);
       final int? lvl = int.tryParse(fields[4]);
       final double? ang = double.tryParse(fields[5]);
+      final double? angV = double.tryParse(fields[6]);
+      final int? armedInt = int.tryParse(fields[7]);
+      if (rx == null || ry == null || vx == null || vy == null ||
+          lvl == null || ang == null || angV == null || armedInt == null) {
+        continue;
