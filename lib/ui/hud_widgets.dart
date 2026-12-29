@@ -153,3 +153,8 @@ class TopHudBar extends StatelessWidget {
         style: const TextStyle(
           color: kNeonGold,
           fontSize: 11,
+          fontWeight: FontWeight.w700,
+        ),
+      );
+    }
+    if (rival.isRankOne) {
