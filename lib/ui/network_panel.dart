@@ -133,3 +133,8 @@ class GlobalNetworkPanel extends StatelessWidget {
               color: Colors.white.withValues(alpha: 0.42),
               fontSize: 10,
               fontWeight: FontWeight.w500,
+            ),
+          ),
+        ],
+      ),
+    );
