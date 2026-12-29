@@ -63,3 +63,8 @@ struct MergeEvent {
     let v2y: Double
 }
 
+struct LeaderboardEntry: Identifiable, Equatable {
+    let id: String
+    let name: String
+    let score: Int
+}
