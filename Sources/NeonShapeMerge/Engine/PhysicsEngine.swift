@@ -143,3 +143,8 @@ final class PhysicsEngine: ObservableObject {
                 squash: 0.18,
                 flash: 0.25
             )
+        )
+        if currentLevel > maxTierReached { maxTierReached = currentLevel }
+        callbacks.onDrop?(currentLevel)
+        dropTimer = GameConstants.dropCooldown
+        advanceQueue()
