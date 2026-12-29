@@ -313,3 +313,8 @@ class _GameScreenState extends State<GameScreen>
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildTitleOverlay() {
