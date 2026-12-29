@@ -33,3 +33,8 @@ class NetworkService {
   List<String> ticker = const [];
 
   int _bestSubmittedClassic = 0;
+  int _bestSubmittedDaily = 0;
+  DateTime _lastSubmit = DateTime.fromMillisecondsSinceEpoch(0);
+  DateTime _lastTicker = DateTime.fromMillisecondsSinceEpoch(0);
+  String _lastTickerMsg = '';
+  Timer? _pollTimer;
