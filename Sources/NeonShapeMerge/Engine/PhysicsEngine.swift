@@ -108,3 +108,8 @@ final class PhysicsEngine: ObservableObject {
         particles.removeAll()
         shockwaves.removeAll()
         floatingTexts.removeAll()
+        score = 0
+        combo = 0
+        comboTimer = 0
+        dangerGlow = 0
+        dropTimer = 0.15
