@@ -48,3 +48,8 @@ struct FloatingText {
     var x: Double
     var y: Double
     var text: String
+    var color: Color
+    var life: Double
+    var maxLife: Double
+}
+
