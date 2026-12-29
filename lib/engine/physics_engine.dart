@@ -183,3 +183,8 @@ class PhysicsEngine {
     return bestY.clamp(kSpawnOffsetY, kBoxHeight - r);
   }
 
+  void triggerGameOver() {
+    if (phase == GamePhase.gameOver) return;
+    phase = GamePhase.gameOver;
+    dangerGlow = 1.0;
+    screenShake = 14.0;
