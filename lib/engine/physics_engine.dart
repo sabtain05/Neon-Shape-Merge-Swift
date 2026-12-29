@@ -123,3 +123,8 @@ class PhysicsEngine {
   void reset({DateTime? now}) {
     orbs.clear();
     particles.clear();
+    shockwaves.clear();
+    floatingTexts.clear();
+    score = 0;
+    combo = 0;
+    comboTimer = 0.0;
