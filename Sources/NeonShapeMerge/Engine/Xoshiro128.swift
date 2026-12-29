@@ -23,3 +23,8 @@ struct Xoshiro128 {
     }
 
     mutating func nextUInt32() -> UInt32 {
+        let res = Self.rotl(state[0] &+ state[3], 7) &+ state[0]
+        let t = state[1] << 9
+        state[2] ^= state[0]
+        state[3] ^= state[1]
+        state[1] ^= state[2]
