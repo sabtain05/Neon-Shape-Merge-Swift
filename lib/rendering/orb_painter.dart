@@ -113,3 +113,8 @@ void _drawTierGlyph(
       _drawPolygon(canvas, r * 0.42, 5, stroke);
     case 5:
       _drawPolygon(canvas, r * 0.44, 6, stroke);
+    case 6:
+      _drawStar(canvas, r * 0.48, r * 0.24, 4, stroke);
+    case 7:
+      _drawStar(canvas, r * 0.48, r * 0.25, 6, stroke);
+      canvas.drawCircle(Offset.zero, r * 0.58, stroke..strokeWidth = sw * 0.7);
