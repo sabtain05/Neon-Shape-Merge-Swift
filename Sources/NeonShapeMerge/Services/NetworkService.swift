@@ -8,3 +8,8 @@ final class NetworkService: ObservableObject {
     @Published var classicBoard: [LeaderboardEntry] = []
     @Published var dailyBoard: [LeaderboardEntry] = []
     @Published var ticker: [String] = []
+
+    private let storage: StorageService
+    private let session: URLSession
+    private var bestSubmittedClassic: Int = 0
+    private var bestSubmittedDaily: Int = 0
