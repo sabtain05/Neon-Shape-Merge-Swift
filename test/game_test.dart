@@ -113,3 +113,8 @@ void main() {
     final entries = NetworkService.parseBoardData({
       'a': {'name': 'PlayerA', 'score': 1200},
       'b': {'name': 'Sabtain05', 'score': 18420},
+      'c': {'name': 'Invalid', 'score': 9999999},
+    });
+    expect(entries.length, equals(2));
+    expect(entries.first.name, equals('Sabtain05'));
+    expect(entries.first.score, equals(18420));
