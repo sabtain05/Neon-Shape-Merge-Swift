@@ -78,3 +78,8 @@ final class NetworkService: ObservableObject {
         playerId = getOrCreatePlayerId()
         username = sanitizeName(rawName)
         storage.set(username, forKey: "neon_username")
+
+        let nowMs = Int(Date().timeIntervalSince1970 * 1000)
+        _ = await requestJson(
+            method: "PUT",
+            urlString: "\(GameConstants.firebaseDbUrl)/players/\(playerId).json",
