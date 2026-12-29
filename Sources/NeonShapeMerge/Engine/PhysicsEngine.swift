@@ -43,3 +43,8 @@ final class PhysicsEngine: ObservableObject {
     var comboTimer: Double = 0
     var dangerGlow: Double = 0
     var screenShake: Double = 0
+    private var accumulator: Double = 0
+
+    init(callbacks: EngineCallbacks = EngineCallbacks()) {
+        self.callbacks = callbacks
+        seedForMode()
