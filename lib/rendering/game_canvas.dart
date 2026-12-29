@@ -138,3 +138,8 @@ class GameCanvasPainter extends CustomPainter {
         ).createShader(const Rect.fromLTWH(0, 0, kBoxWidth, kBoxHeight * 0.24));
       canvas.drawRect(
         const Rect.fromLTWH(0, 0, kBoxWidth, kBoxHeight * 0.24),
+        dangerPaint,
+      );
+    }
+  }
+
