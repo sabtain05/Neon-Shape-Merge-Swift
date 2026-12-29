@@ -13,3 +13,8 @@ final class NetworkService: ObservableObject {
     private let session: URLSession
     private var bestSubmittedClassic: Int = 0
     private var bestSubmittedDaily: Int = 0
+    private var lastSubmit = Date.distantPast
+    private var lastTicker = Date.distantPast
+    private var lastTickerMsg: String = ""
+    private var pollTask: Task<Void, Never>?
+
