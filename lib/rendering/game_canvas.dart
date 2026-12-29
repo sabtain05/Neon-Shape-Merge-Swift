@@ -278,3 +278,8 @@ class MiniOrbWidget extends StatelessWidget {
         angle: angle,
       ),
     );
+  }
+}
+
+class _MiniOrbPainter extends CustomPainter {
+  final int level;
