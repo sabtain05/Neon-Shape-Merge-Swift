@@ -423,3 +423,8 @@ class PhysicsEngine {
                 b.squash = math.max(b.squash, sq);
                 if (imp > maxImpact) {
                   maxImpact = imp;
+                  maxImpactLvl = math.max(a.level, b.level);
+                }
+              }
+            }
+          }
