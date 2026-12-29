@@ -383,3 +383,8 @@ class PhysicsEngine {
               continue;
             }
 
+            final double nx = dx / dist;
+            final double ny = dy / dist;
+            final double overlap = rSum - dist;
+            final double totalM = a.mass + b.mass;
+            final double ratioI = b.mass / totalM;
