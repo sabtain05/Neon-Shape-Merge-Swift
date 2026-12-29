@@ -23,3 +23,8 @@ let package = Package(
             path: "Sources/NeonShapeMergeApp"
         ),
         .testTarget(
+            name: "NeonShapeMergeTests",
+            dependencies: ["NeonShapeMerge"],
+            path: "Tests/NeonShapeMergeTests"
+        )
+    ]
