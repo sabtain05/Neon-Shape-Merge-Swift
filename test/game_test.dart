@@ -68,3 +68,8 @@ void main() {
     engine.reset();
     engine.currentLevel = 2;
     engine.nextLevel = 4;
+
+    engine.doHoldSwap();
+    expect(engine.holdLevel, equals(2));
+    expect(engine.currentLevel, equals(4));
+
