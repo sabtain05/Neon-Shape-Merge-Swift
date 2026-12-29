@@ -163,3 +163,8 @@ class _GameScreenState extends State<GameScreen>
   }
 
   void _handleGameOver() {
+    _feedback.playGameOver();
+    unawaited(_storage.remove(_boardKey(_engine.isDailyMode)));
+  }
+
+  void _handleHighScore(bool isDaily, int score) {
