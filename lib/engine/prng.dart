@@ -33,3 +33,8 @@ class Xoshiro128 {
     final box = [seedValue & _mask32];
     for (int i = 0; i < 4; i++) {
       state[i] = _splitMix32(box);
+    }
+  }
+
+  int nextUint32() {
+    final int res = (_rotl((state[0] + state[3]) & _mask32, 7) + state[0]) & _mask32;
