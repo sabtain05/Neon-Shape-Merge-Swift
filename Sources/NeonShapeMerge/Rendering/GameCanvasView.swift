@@ -18,3 +18,8 @@ struct GameCanvasView: View {
                 scene.translateBy(x: offsetX + shakeX * scale, y: offsetY + shakeY * scale)
                 scene.scaleBy(x: scale, y: scale)
 
+                let boxRect = CGRect(x: 0, y: 0, width: GameConstants.boxWidth, height: GameConstants.boxHeight)
+                let boxPath = Path(roundedRect: boxRect, cornerRadius: 14)
+
+                scene.drawLayer { clipped in
+                    clipped.clip(to: boxPath)
