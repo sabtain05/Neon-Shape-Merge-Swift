@@ -138,3 +138,8 @@ void _drawPolygon(Canvas canvas, double radius, int sides, Paint paint) {
     } else {
       path.lineTo(px, py);
     }
+  }
+  path.close();
+  canvas.drawPath(path, paint);
+}
+
