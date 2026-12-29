@@ -273,3 +273,8 @@ class _GameScreenState extends State<GameScreen>
                           onPanEnd: (_) {
                             if (_engine.phase == GamePhase.playing) {
                               _engine.dropCurrentOrb();
+                            }
+                          },
+                          onTapUp: (details) {
+                            if (_engine.phase == GamePhase.playing) {
+                              _engine.setAimX(
