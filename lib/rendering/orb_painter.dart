@@ -93,3 +93,8 @@ void _drawTierGlyph(
   final Paint stroke = Paint()
     ..style = PaintingStyle.stroke
     ..strokeWidth = sw
+    ..strokeJoin = StrokeJoin.round
+    ..color = glyphCol;
+  final Paint fill = Paint()
+    ..style = PaintingStyle.fill
+    ..color = glyphCol;
