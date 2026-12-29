@@ -38,3 +38,8 @@ class TopHudBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final Color modeCol = isDailyMode ? kNeonGold : kNeonCyan;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(12, 8, 12, 6),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
