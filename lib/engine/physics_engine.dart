@@ -573,3 +573,8 @@ class PhysicsEngine {
     if (parts.length < 13) return false;
     final int savedDay = int.tryParse(parts[0]) ?? 0;
     if (isDailyMode && savedDay != activeDaySeed) return false;
+
+    final int savedCount = int.tryParse(parts[11]) ?? 0;
+    if (savedCount <= 0 || savedCount > 120) return false;
+
+    final List<Orb> loaded = [];
