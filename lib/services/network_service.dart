@@ -113,3 +113,8 @@ class NetworkService {
         'score': (existing['score'] as num).toInt(),
         'time': DateTime.now().millisecondsSinceEpoch,
       });
+    }
+  }
+
+  Future<void> fetchNetworkData() async {
+    final String dayKey = utcDateSeed().toString();
