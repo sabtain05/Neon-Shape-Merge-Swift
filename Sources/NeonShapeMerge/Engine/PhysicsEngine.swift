@@ -273,3 +273,8 @@ final class PhysicsEngine: ObservableObject {
                 orbs[i].y += orbs[i].vy * sdt
                 orbs[i].angle += orbs[i].angVel * sdt
                 orbs[i].angVel *= 0.997
+
+                if orbs[i].x - orbs[i].radius < 0 {
+                    let imp = abs(orbs[i].vx)
+                    orbs[i].x = orbs[i].radius
+                    orbs[i].vx *= -GameConstants.restitution
