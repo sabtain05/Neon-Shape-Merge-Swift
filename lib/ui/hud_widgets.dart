@@ -203,3 +203,8 @@ class _PillButton extends StatelessWidget {
           ),
         ),
       ),
+    );
+  }
+}
+
+class _SlotBox extends StatelessWidget {
