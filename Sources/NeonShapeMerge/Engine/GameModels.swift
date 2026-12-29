@@ -53,3 +53,8 @@ struct FloatingText {
     var maxLife: Double
 }
 
+struct MergeEvent {
+    let x: Double
+    let y: Double
+    let nextLevel: Int
+    let v1x: Double
