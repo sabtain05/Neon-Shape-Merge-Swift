@@ -623,3 +623,8 @@ class PhysicsEngine {
     nextLevel = (int.tryParse(parts[3]) ?? 0).clamp(0, 4);
     final int h = int.tryParse(parts[4]) ?? -1;
     holdLevel = (h < -1 || h > 4) ? -1 : h;
+    final int q = int.tryParse(parts[5]) ?? -1;
+    queuedAfterNext = (q < -1 || q > 4) ? -1 : q;
+    maxTierReached = (int.tryParse(parts[6]) ?? 0).clamp(0, 9);
+    for (int i = 0; i < 4; i++) {
+      rng.state[i] = (int.tryParse(parts[7 + i]) ?? 0) & 0xFFFFFFFF;
