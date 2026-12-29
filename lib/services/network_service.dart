@@ -138,3 +138,8 @@ class NetworkService {
       totalPlayers = (results[0] as Map<String, dynamic>).length;
     }
     if (results[1] is Map<String, dynamic> &&
+        !(results[1] as Map<String, dynamic>).containsKey('error')) {
+      classicBoard = parseBoardData(results[1] as Map<String, dynamic>);
+    }
+    if (results[2] is Map<String, dynamic> &&
+        !(results[2] as Map<String, dynamic>).containsKey('error')) {
