@@ -608,3 +608,8 @@ class PhysicsEngine {
             armed: armedInt != 0,
             scaleAnim: 1.0,
             angle: ang,
+            angVel: angV,
+          ),
+        );
+      }
+    }
