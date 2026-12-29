@@ -178,3 +178,8 @@ class GameCanvasPainter extends CustomPainter {
         Offset(engine.hoverX, segEnd),
         dashPaint,
       );
+    }
+
+    final Paint ringPaint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2.2
