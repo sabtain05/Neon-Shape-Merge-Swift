@@ -438,3 +438,8 @@ class PhysicsEngine {
 
     orbs.removeWhere((c) => c.dead);
 
+    if (merges.isNotEmpty) {
+      for (final m in merges) {
+        combo++;
+        comboTimer = 1.15;
+        final int pts = m.nextLevel * m.nextLevel * 10 * combo;
