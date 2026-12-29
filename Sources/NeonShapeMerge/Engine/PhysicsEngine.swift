@@ -243,3 +243,8 @@ final class PhysicsEngine: ObservableObject {
             particles[i].x += particles[i].vx * dt
             particles[i].y += particles[i].vy * dt
             particles[i].life -= dt
+        }
+        particles.removeAll { $0.life <= 0 }
+
+        for i in shockwaves.indices {
+            shockwaves[i].life -= dt
