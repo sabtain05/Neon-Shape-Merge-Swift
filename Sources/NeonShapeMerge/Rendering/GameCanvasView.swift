@@ -213,3 +213,8 @@ struct MiniOrbView: View {
                 in: &context,
                 center: CGPoint(x: size.width * 0.5, y: size.height * 0.5),
                 radius: radius,
+                level: level,
+                angle: angle,
+                alpha: alpha
+            )
+        }
