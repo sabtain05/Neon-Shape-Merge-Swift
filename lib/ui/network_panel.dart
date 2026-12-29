@@ -8,3 +8,8 @@ class GlobalNetworkPanel extends StatelessWidget {
   final int totalPlayers;
   final String playerId;
   final List<LeaderboardEntry> board;
+  final List<String> ticker;
+
+  const GlobalNetworkPanel({
+    super.key,
+    required this.isDailyMode,
