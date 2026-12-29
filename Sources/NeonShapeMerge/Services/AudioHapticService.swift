@@ -128,3 +128,8 @@ final class AudioHapticService: ObservableObject {
         if level >= 4 {
             let subStart = 132.0 - Double(min(level, 9)) * 5.0
             playTone(triangle: false, freqStart: subStart, freqEnd: 42.0, duration: 0.24, gain: 0.45)
+        }
+    }
+
+    func playSupernova() {
+        guard !isMuted else { return }
