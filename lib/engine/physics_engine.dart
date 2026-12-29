@@ -173,3 +173,8 @@ class PhysicsEngine {
     for (final orb in orbs) {
       if (orb.dead) continue;
       final double dx = x - orb.x;
+      final double rSum = r + orb.radius;
+      if (dx.abs() < rSum) {
+        final double dy = math.sqrt(math.max(0.0, rSum * rSum - dx * dx));
+        final double candY = orb.y - dy;
+        if (candY < bestY) bestY = candY;
