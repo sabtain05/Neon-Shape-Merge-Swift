@@ -103,3 +103,8 @@ class GameCanvasPainter extends CustomPainter {
 
     for (int i = 1; i < cols; i++) {
       final double x = i * cellW;
+      canvas.drawLine(Offset(x, 0), Offset(x, kBoxHeight), gridPaint);
+    }
+    for (int j = 1; j < rows; j++) {
+      final double y = j * cellH;
+      canvas.drawLine(Offset(0, y), Offset(kBoxWidth, y), gridPaint);
