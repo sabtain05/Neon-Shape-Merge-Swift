@@ -48,3 +48,8 @@ struct NetworkPanelView: View {
                         Text("No scores yet")
                             .font(.system(size: 11))
                             .foregroundColor(.white.opacity(0.5))
+                    } else {
+                        ForEach(Array(board.prefix(5).enumerated()), id: \.element.id) { index, entry in
+                            let isSelf = entry.id == playerId
+                            let rowCol: Color = isSelf
+                                ? GameConstants.neonCyan
