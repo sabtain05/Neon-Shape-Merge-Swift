@@ -83,3 +83,8 @@ final class AudioHapticService: ObservableObject {
             }
             player.play()
         }
+
+        if delay > 0 {
+            DispatchQueue.main.asyncAfter(deadline: .now() + delay, execute: startWork)
+        } else {
+            startWork()
