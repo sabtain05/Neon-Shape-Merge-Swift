@@ -3,3 +3,8 @@ import Foundation
 @MainActor
 final class NetworkService: ObservableObject {
     @Published var playerId: String = ""
+    @Published var username: String = ""
+    @Published var totalPlayers: Int = 0
+    @Published var classicBoard: [LeaderboardEntry] = []
+    @Published var dailyBoard: [LeaderboardEntry] = []
+    @Published var ticker: [String] = []
