@@ -143,3 +143,8 @@ class NetworkService {
     }
     if (results[2] is Map<String, dynamic> &&
         !(results[2] as Map<String, dynamic>).containsKey('error')) {
+      dailyBoard = parseBoardData(results[2] as Map<String, dynamic>);
+    }
+    if (results[3] is Map<String, dynamic> &&
+        !(results[3] as Map<String, dynamic>).containsKey('error')) {
+      ticker = parseTickerData(results[3] as Map<String, dynamic>);
