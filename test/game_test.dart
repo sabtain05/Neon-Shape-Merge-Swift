@@ -18,3 +18,8 @@ void main() {
     final engine = PhysicsEngine();
     engine.reset();
     engine.orbs.addAll([
+      Orb(
+        x: 300,
+        y: 600,
+        level: 0,
+        radius: kLevelRadii[0],
