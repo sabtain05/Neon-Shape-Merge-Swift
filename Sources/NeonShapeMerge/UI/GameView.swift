@@ -8,3 +8,8 @@ public struct GameView: View {
 
     public init() {}
 
+    public var body: some View {
+        ZStack {
+            GameConstants.bgColor
+                .ignoresSafeArea()
+
