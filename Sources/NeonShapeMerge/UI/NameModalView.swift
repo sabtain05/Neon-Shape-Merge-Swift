@@ -78,3 +78,6 @@ struct NameModalView: View {
             .cornerRadius(16)
             .shadow(color: GameConstants.neonCyan.opacity(0.22), radius: 24)
             .padding(.horizontal, 26)
+        }
+    }
+}
