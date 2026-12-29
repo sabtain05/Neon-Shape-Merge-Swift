@@ -53,3 +53,8 @@ Future<String?> showNeonNameModal(
                 style: const TextStyle(color: Colors.white, fontSize: 16),
                 decoration: InputDecoration(
                   counterText: '',
+                  hintText: 'Type username...',
+                  hintStyle: TextStyle(
+                    color: Colors.white.withValues(alpha: 0.35),
+                  ),
+                  filled: true,
