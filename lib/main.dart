@@ -288,3 +288,8 @@ class _GameScreenState extends State<GameScreen>
                             painter: GameCanvasPainter(engine: _engine),
                           ),
                         ),
+                        if (_ready && _engine.phase == GamePhase.title)
+                          _buildTitleOverlay(),
+                        if (_engine.phase == GamePhase.gameOver)
+                          _buildGameOverOverlay(),
+                      ],
