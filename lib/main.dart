@@ -293,3 +293,8 @@ class _GameScreenState extends State<GameScreen>
                         if (_engine.phase == GamePhase.gameOver)
                           _buildGameOverOverlay(),
                       ],
+                    );
+                  },
+                ),
+              ),
+            ),
