@@ -68,3 +68,8 @@ struct NetworkPanelView: View {
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
+            }
+
+            Text("A Sabtain Ali production")
+                .font(.system(size: 10, weight: .medium))
+                .foregroundColor(.white.opacity(0.42))
