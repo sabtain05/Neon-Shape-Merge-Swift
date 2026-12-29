@@ -8,3 +8,8 @@ struct EngineCallbacks {
     var onMerge: ((Int, Int) -> Void)?
     var onSupernova: (() -> Void)?
     var onGameOver: (() -> Void)?
+    var onHighScore: ((Bool, Int) -> Void)?
+    var onHighTierMerge: ((Int) -> Void)?
+    var onBoardChanged: (() -> Void)?
+}
+
