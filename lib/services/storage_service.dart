@@ -63,3 +63,4 @@ class StorageService {
       // Ignore write errors so gameplay is never interrupted.
     }
   }
+}
