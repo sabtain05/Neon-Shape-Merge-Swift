@@ -93,3 +93,8 @@ class FloatingText {
     required this.color,
     required this.life,
     required this.maxLife,
+  });
+}
+
+class MergeEvent {
+  final double x;
