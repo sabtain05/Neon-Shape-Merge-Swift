@@ -73,3 +73,8 @@ final class NeonShapeMergeTests: XCTestCase {
         engine.reset()
         engine.score = 1240
         engine.holdLevel = 3
+        let r = GameConstants.levelRadii[2]
+        engine.orbs = [
+            Orb(x: 220, y: 540, vx: 12, vy: -40, level: 2, radius: r, mass: r * r, armed: true, scaleAnim: 1.0)
+        ]
+        let raw = engine.serializeBoard()
