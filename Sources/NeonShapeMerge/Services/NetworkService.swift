@@ -133,3 +133,8 @@ final class NetworkService: ObservableObject {
         }
         if let map = daily as? [String: Any], map["error"] == nil {
             dailyBoard = Self.parseBoardData(map)
+        }
+        if let map = tick as? [String: Any], map["error"] == nil {
+            ticker = Self.parseTickerData(map)
+        }
+    }
