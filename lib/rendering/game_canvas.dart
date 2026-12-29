@@ -238,3 +238,8 @@ class GameCanvasPainter extends CustomPainter {
                 color: t.color.withValues(alpha: a * 0.65),
                 blurRadius: 10,
               ),
+            ],
+          ),
+        ),
+      )
+        ..textDirection = TextDirection.ltr
