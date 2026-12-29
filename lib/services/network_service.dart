@@ -153,3 +153,8 @@ class NetworkService {
   }
 
   Future<void> submitScore(bool isDaily, int score) async {
+    if (playerId.isEmpty || username.isEmpty || score <= 0 || score > 500000) {
+      return;
+    }
+    final int best = isDaily ? _bestSubmittedDaily : _bestSubmittedClassic;
+    if (score <= best) return;
