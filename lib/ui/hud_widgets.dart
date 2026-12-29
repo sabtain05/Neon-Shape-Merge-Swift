@@ -258,3 +258,8 @@ class _SlotBox extends StatelessWidget {
                 style: TextStyle(
                   color: Colors.white.withValues(alpha: 0.35),
                   fontSize: 10,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+          ],
+        ),
