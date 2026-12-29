@@ -418,3 +418,8 @@ final class PhysicsEngine: ObservableObject {
                 if m.nextLevel < 10 {
                     if m.nextLevel > maxTierReached { maxTierReached = m.nextLevel }
                     callbacks.onMerge?(m.nextLevel, combo)
+                    let r = GameConstants.levelRadii[m.nextLevel]
+                    orbs.append(
+                        Orb(
+                            x: m.x,
+                            y: m.y,
