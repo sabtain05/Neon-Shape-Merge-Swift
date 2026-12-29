@@ -68,3 +68,8 @@ final class NeonShapeMergeTests: XCTestCase {
     }
 
     @MainActor
+    func testBoardSerializationRoundTrip() {
+        let engine = PhysicsEngine()
+        engine.reset()
+        engine.score = 1240
+        engine.holdLevel = 3
