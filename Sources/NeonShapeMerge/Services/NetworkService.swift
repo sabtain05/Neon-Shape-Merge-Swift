@@ -183,3 +183,8 @@ final class NetworkService: ObservableObject {
             method: "POST",
             urlString: "\(GameConstants.firebaseDbUrl)/ticker.json",
             body: [
+                "text": String(msg.prefix(44)),
+                "time": Int(now.timeIntervalSince1970 * 1000)
+            ]
+        )
+        await fetchNetworkData()
