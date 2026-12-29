@@ -443,3 +443,8 @@ final class PhysicsEngine: ObservableObject {
                     score += 10000
                     floatingTexts.append(FloatingText(x: m.x, y: m.y, text: "SUPERNOVA! +10000", color: .white, life: 1.2, maxLife: 1.2))
                     spawnParticles(x: m.x, y: m.y, color: .white, count: 64, speedScale: 1.6)
+                    spawnShockwave(x: m.x, y: m.y, maxR: 380.0, color: GameConstants.neonCyan, life: 0.75)
+                }
+            }
+
+            if score > activeHighScore {
