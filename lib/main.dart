@@ -378,3 +378,8 @@ class _GameScreenState extends State<GameScreen>
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
+            const Text(
+              'GAME OVER',
+              style: TextStyle(
+                color: kDangerRed,
+                fontSize: 36,
