@@ -18,3 +18,8 @@ enum OrbRenderer {
         let baseCol = GameConstants.levelColors[min(max(level, 0), 9)]
         let sqX = 1.0 + squash
         let sqY = 1.0 - squash * 0.75
+
+        context.drawLayer { layer in
+            layer.translateBy(x: center.x, y: center.y)
+            layer.scaleBy(x: sqX, y: sqY)
+
