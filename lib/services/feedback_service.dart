@@ -18,3 +18,8 @@ class FeedbackService {
     await _storage.setBool('neon_muted', _muted);
     return _muted;
   }
+
+  void playDrop(int level) {
+    if (_muted) return;
+    HapticFeedback.selectionClick();
+    SystemSound.play(SystemSoundType.click);
