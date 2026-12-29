@@ -178,3 +178,8 @@ final class PhysicsEngine: ObservableObject {
         } else if score > 0 {
             callbacks.onHighScore?(isDailyMode, score)
         }
+    }
+
+    func update(dt: Double) {
+        let clampedDt = min(max(dt, 0.0), 0.1)
+        elapsedTime += clampedDt
