@@ -33,3 +33,8 @@ const List<Color> kLevelColors = [
   Color(0xFFFFD700),
   Color(0xFFFFFFFF),
 ];
+
+const List<double> kLevelRadii = [
+  16.0,
+  21.0,
+  27.0,
