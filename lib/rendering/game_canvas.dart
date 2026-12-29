@@ -293,3 +293,8 @@ class _MiniOrbPainter extends CustomPainter {
     required this.alpha,
     required this.angle,
   });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    drawNeonOrb(
+      canvas,
