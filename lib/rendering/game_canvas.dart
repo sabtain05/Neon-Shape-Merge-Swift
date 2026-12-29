@@ -128,3 +128,8 @@ class GameCanvasPainter extends CustomPainter {
       final Paint dangerPaint = Paint()
         ..shader = LinearGradient(
           begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [
+            kDangerRed.withValues(
+              alpha: (engine.dangerGlow * pulse).clamp(0.0, 0.7),
+            ),
