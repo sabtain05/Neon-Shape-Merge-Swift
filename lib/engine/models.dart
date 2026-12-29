@@ -63,3 +63,8 @@ class Shockwave {
   double y;
   double radius;
   double maxRadius;
+  Color color;
+  double life;
+  double maxLife;
+
+  Shockwave({
