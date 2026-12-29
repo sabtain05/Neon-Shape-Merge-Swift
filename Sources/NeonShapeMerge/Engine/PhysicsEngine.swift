@@ -333,3 +333,8 @@ final class PhysicsEngine: ObservableObject {
                                 MergeEvent(
                                     x: (orbs[i].x + orbs[j].x) * 0.5,
                                     y: (orbs[i].y + orbs[j].y) * 0.5,
+                                    nextLevel: orbs[i].level + 1,
+                                    v1x: orbs[i].vx,
+                                    v1y: orbs[i].vy,
+                                    v2x: orbs[j].vx,
+                                    v2y: orbs[j].vy
