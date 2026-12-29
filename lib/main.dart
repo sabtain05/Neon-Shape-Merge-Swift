@@ -98,3 +98,8 @@ class _GameScreenState extends State<GameScreen>
 
   Future<void> _bootstrap() async {
     await _storage.init();
+    _loadScores();
+    _loadBoardState();
+    final bool hasName = await _network.initProfile();
+    _network.startPolling();
+    if (!mounted) return;
