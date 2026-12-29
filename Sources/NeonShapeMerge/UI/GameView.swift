@@ -143,3 +143,8 @@ public struct GameView: View {
                     .font(.system(size: 34, weight: .black, design: .rounded))
                     .foregroundColor(GameConstants.dangerRed)
                 Text(controller.engine.isDailyMode ? "DAILY FINAL SCORE" : "FINAL SCORE")
+                    .font(.system(size: 13, weight: .bold))
+                    .foregroundColor(.white.opacity(0.7))
+                Text("\(controller.engine.score)")
+                    .font(.system(size: 34, weight: .black, design: .rounded))
+                    .foregroundColor(GameConstants.neonCyan)
