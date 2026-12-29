@@ -153,3 +153,8 @@ class _GameScreenState extends State<GameScreen>
       ),
     );
   }
+
+  void _loadBoardState() {
+    final String? saved = _storage.getString(_boardKey(_engine.isDailyMode));
+    if (saved != null && _engine.deserializeBoard(saved)) {
+      return;
