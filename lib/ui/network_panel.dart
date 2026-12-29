@@ -28,3 +28,8 @@ class GlobalNetworkPanel extends StatelessWidget {
       decoration: BoxDecoration(
         color: kPanelBg,
         border: Border(
+          top: BorderSide(color: kNeonCyan.withValues(alpha: 0.45)),
+        ),
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
