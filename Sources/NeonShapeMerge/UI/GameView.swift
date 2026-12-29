@@ -18,3 +18,8 @@ public struct GameView: View {
                     score: controller.engine.score,
                     highScore: controller.engine.activeHighScore,
                     rival: controller.network.computeNextRival(
+                        isDaily: controller.engine.isDailyMode,
+                        currentScore: controller.engine.score
+                    ),
+                    isDailyMode: controller.engine.isDailyMode,
+                    isMuted: controller.audio.isMuted,
