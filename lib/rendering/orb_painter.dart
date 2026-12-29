@@ -28,3 +28,8 @@ void drawNeonOrb(
 
   final Paint haloPaint = Paint()
     ..color = baseCol.withValues(alpha: (0.38 * alpha).clamp(0.0, 1.0))
+    ..maskFilter = MaskFilter.blur(BlurStyle.normal, sr * 0.42);
+  canvas.drawCircle(Offset.zero, sr * 1.08, haloPaint);
+
+  final Rect rect = Rect.fromCircle(center: Offset.zero, radius: sr);
+  final Color coreDark = Color.lerp(
