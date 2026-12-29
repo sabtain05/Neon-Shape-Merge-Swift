@@ -83,3 +83,8 @@ final class NeonShapeMergeTests: XCTestCase {
         XCTAssertTrue(restored.deserializeBoard(raw))
         XCTAssertEqual(restored.score, 1240)
         XCTAssertEqual(restored.holdLevel, 3)
+        XCTAssertEqual(restored.orbs.count, 1)
+        XCTAssertEqual(restored.orbs.first?.level, 2)
+    }
+
+    func testLeaderboardParsingAndSorting() {
