@@ -18,3 +18,8 @@ class Orb {
   double squash;
   double flash;
 
+  Orb({
+    required this.x,
+    required this.y,
+    this.vx = 0.0,
+    this.vy = 0.0,
