@@ -193,3 +193,8 @@ class PhysicsEngine {
       activeHighScore = score;
       callbacks.onHighScore?.call(isDailyMode, score);
     } else if (score > 0) {
+      callbacks.onHighScore?.call(isDailyMode, score);
+    }
+  }
+
+  void update(double dt) {
