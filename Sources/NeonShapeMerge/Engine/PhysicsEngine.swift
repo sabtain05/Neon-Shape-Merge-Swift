@@ -518,3 +518,8 @@ final class PhysicsEngine: ObservableObject {
 
         orbs = loaded
         score = max(0, Int(parts[1]) ?? 0)
+        currentLevel = min(max(Int(parts[2]) ?? 0, 0), 4)
+        nextLevel = min(max(Int(parts[3]) ?? 0, 0), 4)
+        let h = Int(parts[4]) ?? -1
+        holdLevel = (h < -1 || h > 4) ? -1 : h
+        let q = Int(parts[5]) ?? -1
