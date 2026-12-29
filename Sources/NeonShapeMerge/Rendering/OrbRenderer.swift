@@ -43,3 +43,8 @@ enum OrbRenderer {
                 with: .radialGradient(bodyGradient, center: .zero, startRadius: 0, endRadius: sr)
             )
 
+            let specCenter = CGPoint(x: -sr * 0.30, y: -sr * 0.32)
+            let specR = sr * 0.38
+            let specRect = CGRect(x: specCenter.x - specR, y: specCenter.y - specR, width: specR * 2, height: specR * 2)
+            let specGrad = Gradient(colors: [.white.opacity(0.58 * alpha), .white.opacity(0)])
+            layer.fill(
