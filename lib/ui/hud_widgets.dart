@@ -118,3 +118,8 @@ class TopHudBar extends StatelessWidget {
                   _PillButton(
                     label: 'NAME',
                     color: Colors.white,
+                    onTap: onOpenName,
+                  ),
+                ],
+              ),
+            ],
