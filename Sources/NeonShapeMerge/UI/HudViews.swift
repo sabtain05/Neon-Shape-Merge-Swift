@@ -78,3 +78,8 @@ struct TopHudBar: View {
             Text("RANK #1 IN ARENA!")
                 .font(.system(size: 10, weight: .bold))
                 .foregroundColor(GameConstants.neonCyan)
+        } else {
+            Text(" ")
+                .font(.system(size: 10))
+        }
+    }
