@@ -498,3 +498,8 @@ final class PhysicsEngine: ObservableObject {
         var loaded: [Orb] = []
         for entry in parts[12].split(separator: ";") where !entry.isEmpty {
             let f = entry.split(separator: ",").map(String.init)
+            guard f.count == 8,
+                  let rx = Double(f[0]), let ry = Double(f[1]),
+                  let vx = Double(f[2]), let vy = Double(f[3]),
+                  let lvl = Int(f[4]), let ang = Double(f[5]),
+                  let angV = Double(f[6]), let armedInt = Int(f[7]),
