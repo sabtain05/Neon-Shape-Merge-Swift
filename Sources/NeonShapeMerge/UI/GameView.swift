@@ -258,3 +258,8 @@ final class GameController: ObservableObject {
     private func saveScores() {
         storage.set(engine.highScoreClassic, forKey: "neon_high_classic")
         storage.set(engine.highScoreDaily, forKey: "neon_high_daily_\(engine.activeDaySeed)")
+    }
+
+    private func saveBoardState() {
+        guard engine.phase == .playing else { return }
+        storage.set(engine.serializeBoard(), forKey: boardKey(daily: engine.isDailyMode))
