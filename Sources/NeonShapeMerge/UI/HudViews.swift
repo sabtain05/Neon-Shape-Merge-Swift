@@ -43,3 +43,8 @@ struct TopHudBar: View {
                 }
                 HStack(spacing: 5) {
                     PillButton(label: "RESTART", color: Color(red: 1, green: 110 / 255, blue: 110 / 255), action: onRestart)
+                    PillButton(label: "NAME", color: .white, action: onOpenName)
+                }
+            }
+
+            SlotBox(
