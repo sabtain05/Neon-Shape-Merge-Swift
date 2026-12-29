@@ -288,3 +288,8 @@ class _MiniOrbPainter extends CustomPainter {
   final double angle;
 
   const _MiniOrbPainter({
+    required this.level,
+    required this.radius,
+    required this.alpha,
+    required this.angle,
+  });
