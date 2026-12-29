@@ -68,3 +68,8 @@ final class NetworkService: ObservableObject {
         let savedName = (storage.string(forKey: "neon_username") ?? "")
             .trimmingCharacters(in: .whitespacesAndNewlines)
         if !savedName.isEmpty {
+            await registerProfile(savedName)
+            return true
+        }
+        return false
+    }
