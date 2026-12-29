@@ -238,3 +238,8 @@ final class GameController: ObservableObject {
         engine.shockwaves.removeAll()
         engine.floatingTexts.removeAll()
         if let saved = storage.string(forKey: boardKey(daily: engine.isDailyMode)),
+           engine.deserializeBoard(saved) {
+            objectWillChange.send()
+        } else {
+            engine.reset()
+            objectWillChange.send()
