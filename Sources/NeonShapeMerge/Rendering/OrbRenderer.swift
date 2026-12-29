@@ -78,3 +78,8 @@ enum OrbRenderer {
     private static func drawTierGlyph(
         in context: inout GraphicsContext,
         radius r: Double,
+        level: Int,
+        alpha: Double
+    ) {
+        let col = Color.white.opacity(0.92 * alpha)
+        let sw = max(1.2, r * 0.085)
