@@ -243,3 +243,8 @@ final class GameController: ObservableObject {
         } else {
             engine.reset()
             objectWillChange.send()
+        }
+    }
+
+    private func boardKey(daily: Bool) -> String {
+        daily ? "neon_board_daily" : "neon_board_classic"
