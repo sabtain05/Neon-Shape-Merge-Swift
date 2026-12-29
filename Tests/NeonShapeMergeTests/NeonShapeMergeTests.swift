@@ -53,3 +53,8 @@ final class NeonShapeMergeTests: XCTestCase {
         let engine = PhysicsEngine()
         engine.reset()
         engine.currentLevel = 2
+        engine.nextLevel = 4
+
+        engine.doHoldSwap()
+        XCTAssertEqual(engine.holdLevel, 2)
+        XCTAssertEqual(engine.currentLevel, 4)
