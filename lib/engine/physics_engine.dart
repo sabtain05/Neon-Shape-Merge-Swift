@@ -163,3 +163,8 @@ class PhysicsEngine {
     if (currentLevel > maxTierReached) maxTierReached = currentLevel;
     callbacks.onDrop?.call(currentLevel);
     dropTimer = kDropCooldown;
+    advanceQueue();
+    callbacks.onBoardChanged?.call();
+    return true;
+  }
+
