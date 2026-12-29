@@ -123,3 +123,8 @@ final class PhysicsEngine: ObservableObject {
         seedForMode(date: date)
         currentLevel = rng.nextInt(in: 0...4)
         nextLevel = rng.nextInt(in: 0...4)
+        hoverX = GameConstants.boxWidth * 0.5
+        callbacks.onBoardChanged?()
+    }
+
+    @discardableResult
