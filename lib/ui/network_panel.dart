@@ -98,3 +98,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
+                      isDailyMode ? 'DAILY TOP 5' : 'CLASSIC TOP 5',
+                      style: TextStyle(
+                        color: modeCol,
+                        fontSize: 11,
+                        fontWeight: FontWeight.w800,
