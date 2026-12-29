@@ -433,3 +433,8 @@ class PhysicsEngine {
     }
 
     if (maxImpact > 85.0) {
+      callbacks.onCollision?.call(maxImpact, maxImpactLvl);
+    }
+
+    orbs.removeWhere((c) => c.dead);
+
