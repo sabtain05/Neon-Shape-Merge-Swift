@@ -113,3 +113,8 @@ class MergeEvent {
     required this.v1y,
     required this.v2x,
     required this.v2y,
+  });
+}
+
+class LeaderboardEntry {
+  final String id;
