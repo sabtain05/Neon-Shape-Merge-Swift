@@ -388,3 +388,8 @@ final class PhysicsEngine: ObservableObject {
                     }
                 }
             }
+        }
+
+        if maxImpact > 85.0 {
+            callbacks.onCollision?(maxImpact, maxImpactLvl)
+        }
