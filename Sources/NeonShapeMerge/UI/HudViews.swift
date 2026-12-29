@@ -18,3 +18,8 @@ struct TopHudBar: View {
     var body: some View {
         let modeCol = isDailyMode ? GameConstants.neonGold : GameConstants.neonCyan
         HStack(alignment: .top, spacing: 6) {
+            VStack(alignment: .leading, spacing: 2) {
+                HStack(alignment: .firstTextBaseline, spacing: 4) {
+                    Text("SCORE")
+                        .font(.system(size: 11, weight: .bold))
+                        .foregroundColor(.white.opacity(0.72))
