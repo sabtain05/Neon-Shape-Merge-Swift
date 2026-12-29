@@ -53,3 +53,8 @@ void drawNeonOrb(
     ..shader = RadialGradient(
       colors: [
         const Color(0xFFFFFFFF).withValues(alpha: (0.58 * alpha).clamp(0.0, 1.0)),
+        const Color(0xFFFFFFFF).withValues(alpha: 0.0),
+      ],
+    ).createShader(Rect.fromCircle(center: specPos, radius: sr * 0.38));
+  canvas.drawCircle(specPos, sr * 0.38, specPaint);
+
