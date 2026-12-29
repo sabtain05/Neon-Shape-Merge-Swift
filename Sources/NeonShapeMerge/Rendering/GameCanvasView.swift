@@ -28,3 +28,8 @@ struct GameCanvasView: View {
                     drawGhostAim(in: &clipped)
 
                     for orb in engine.orbs {
+                        OrbRenderer.drawNeonOrb(
+                            in: &clipped,
+                            center: CGPoint(x: orb.x, y: orb.y),
+                            radius: orb.radius,
+                            level: orb.level,
