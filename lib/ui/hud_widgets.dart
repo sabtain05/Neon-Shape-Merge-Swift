@@ -263,3 +263,8 @@ class _SlotBox extends StatelessWidget {
               ),
           ],
         ),
+      ),
+    );
+  }
+}
+
