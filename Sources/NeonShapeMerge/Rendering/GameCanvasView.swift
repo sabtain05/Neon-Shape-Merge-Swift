@@ -23,3 +23,8 @@ struct GameCanvasView: View {
 
                 scene.drawLayer { clipped in
                     clipped.clip(to: boxPath)
+                    drawReactiveGrid(in: &clipped, boxRect: boxRect)
+                    drawDangerLine(in: &clipped)
+                    drawGhostAim(in: &clipped)
+
+                    for orb in engine.orbs {
