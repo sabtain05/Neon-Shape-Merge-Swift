@@ -18,3 +18,8 @@ struct Xoshiro128 {
     mutating func seed(_ seedValue: UInt32) {
         var x = seedValue
         for i in 0..<4 {
+            state[i] = Self.splitMix32(&x)
+        }
+    }
+
+    mutating func nextUInt32() -> UInt32 {
