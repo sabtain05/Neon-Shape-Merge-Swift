@@ -548,3 +548,8 @@ class PhysicsEngine {
         maxLife: life,
       ),
     );
+  }
+
+  String serializeBoard() {
+    final sb = StringBuffer()
+      ..write('$activeDaySeed|$score|$currentLevel|$nextLevel|$holdLevel|')
