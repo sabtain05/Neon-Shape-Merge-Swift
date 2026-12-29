@@ -28,3 +28,8 @@ void main() {
         scaleAnim: 1.0,
       ),
       Orb(
+        x: 310,
+        y: 600,
+        level: 0,
+        radius: kLevelRadii[0],
+        mass: kLevelRadii[0] * kLevelRadii[0],
