@@ -213,3 +213,8 @@ class GameCanvasPainter extends CustomPainter {
 
       final Paint corePaint = Paint()
         ..color = const Color(0xFFFFFFFF).withValues(alpha: (a * 0.72).clamp(0.0, 1.0))
+        ..blendMode = BlendMode.plus;
+      canvas.drawCircle(pos, p.radius * a, corePaint);
+
+      final Paint glowPaint = Paint()
+        ..color = p.color.withValues(alpha: (a * 0.55).clamp(0.0, 1.0))
