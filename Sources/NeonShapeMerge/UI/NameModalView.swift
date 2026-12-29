@@ -38,3 +38,8 @@ struct NameModalView: View {
                     .onChange(of: text) { newValue in
                         if newValue.count > 15 {
                             text = String(newValue.prefix(15))
+                        }
+                    }
+
+                HStack(spacing: 10) {
+                    Button(action: onSecondary) {
