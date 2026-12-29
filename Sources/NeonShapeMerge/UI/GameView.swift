@@ -63,3 +63,8 @@ public struct GameView: View {
                             titleOverlay
                         } else if controller.engine.phase == .gameOver {
                             gameOverOverlay
+                        }
+                    }
+                }
+                .padding(.horizontal, 10)
+
