@@ -58,3 +58,8 @@ struct NetworkPanelView: View {
                                 Text("\(index + 1). \(entry.name)")
                                     .font(.system(size: 11, weight: (isSelf || index == 0) ? .heavy : .medium))
                                     .foregroundColor(rowCol)
+                                    .lineLimit(1)
+                                Spacer(minLength: 4)
+                                Text("\(entry.score)")
+                                    .font(.system(size: 11, weight: .heavy, design: .rounded))
+                                    .foregroundColor(rowCol)
