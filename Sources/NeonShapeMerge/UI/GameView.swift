@@ -248,3 +248,8 @@ final class GameController: ObservableObject {
 
     private func boardKey(daily: Bool) -> String {
         daily ? "neon_board_daily" : "neon_board_classic"
+    }
+
+    private func loadScores() {
+        engine.highScoreClassic = storage.int(forKey: "neon_high_classic")
+        engine.highScoreDaily = storage.int(forKey: "neon_high_daily_\(utcDateSeed())")
