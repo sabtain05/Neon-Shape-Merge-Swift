@@ -18,3 +18,8 @@ class StorageService {
             if (entry.value is String) {
               _cache[entry.key] = entry.value as String;
             }
+          }
+        }
+      }
+    } catch (_) {
+      // Fallback to in-memory cache if filesystem is unavailable.
