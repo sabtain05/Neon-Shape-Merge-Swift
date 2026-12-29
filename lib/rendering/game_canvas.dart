@@ -88,3 +88,8 @@ class GameCanvasPainter extends CustomPainter {
     final Paint bgPaint = Paint()
       ..shader = const RadialGradient(
         colors: [Color(0xFF0A1024), Color(0xFF050814)],
+        radius: 0.95,
+      ).createShader(full);
+    canvas.drawRect(full, bgPaint);
+
+    const int cols = 12;
