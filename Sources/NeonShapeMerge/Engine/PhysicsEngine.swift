@@ -428,3 +428,8 @@ final class PhysicsEngine: ObservableObject {
                             level: m.nextLevel,
                             radius: r,
                             mass: r * r,
+                            armed: true,
+                            scaleAnim: 0.25,
+                            angVel: Double.random(in: -20...20) * 0.08,
+                            squash: 0.28,
+                            flash: 0.95
