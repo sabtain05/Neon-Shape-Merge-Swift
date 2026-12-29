@@ -173,3 +173,8 @@ final class GameController: ObservableObject {
     let network: NetworkService
     let engine: PhysicsEngine
     private var lastFrameDate: Date?
+
+    init() {
+        let store = storage
+        let audioService = AudioHapticService(storage: store)
+        let netService = NetworkService(storage: store)
