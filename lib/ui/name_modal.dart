@@ -8,3 +8,8 @@ Future<String?> showNeonNameModal(
   required bool isEdit,
 }) {
   final TextEditingController controller =
+      TextEditingController(text: isEdit ? currentName : '');
+
+  return showDialog<String>(
+    context: context,
+    barrierDismissible: isEdit,
