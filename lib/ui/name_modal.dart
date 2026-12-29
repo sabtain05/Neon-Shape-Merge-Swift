@@ -93,3 +93,8 @@ Future<String?> showNeonNameModal(
                   const SizedBox(width: 10),
                   Expanded(
                     child: ElevatedButton(
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: kNeonCyan,
+                        foregroundColor: const Color(0xFF06101F),
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(10),
