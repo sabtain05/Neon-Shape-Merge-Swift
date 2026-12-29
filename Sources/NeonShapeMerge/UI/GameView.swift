@@ -193,3 +193,8 @@ final class GameController: ObservableObject {
                 if let daily = self?.engine.isDailyMode {
                     self?.storage.remove(forKey: self?.boardKey(daily: daily) ?? "")
                 }
+            },
+            onHighScore: { [weak self] isDaily, score in
+                self?.saveScores()
+                Task { await self?.network.submitScore(isDaily: isDaily, score: score) }
+            },
