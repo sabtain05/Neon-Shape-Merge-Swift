@@ -188,3 +188,8 @@ struct GameCanvasView: View {
     }
 
     private func drawFloatingTexts(in context: inout GraphicsContext) {
+        for t in engine.floatingTexts {
+            let a = min(max(t.life / t.maxLife, 0), 1)
+            let resolved = context.resolve(
+                Text(t.text)
+                    .font(.system(size: 22, weight: .heavy, design: .rounded))
