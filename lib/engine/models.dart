@@ -73,3 +73,8 @@ class Shockwave {
     required this.radius,
     required this.maxRadius,
     required this.color,
+    required this.life,
+    required this.maxLife,
+  });
+}
+
