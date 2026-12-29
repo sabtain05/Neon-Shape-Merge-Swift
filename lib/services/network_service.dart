@@ -198,3 +198,8 @@ class NetworkService {
       'text': clipped,
       'time': now.millisecondsSinceEpoch,
     });
+    await fetchNetworkData();
+  }
+
+  RivalInfo computeNextRival(bool isDaily, int currentScore) {
+    final List<LeaderboardEntry> board = isDaily ? dailyBoard : classicBoard;
