@@ -133,3 +133,8 @@ class TopHudBar extends StatelessWidget {
             onTap: onHoldSwap,
           ),
           const SizedBox(width: 6),
+          _SlotBox(
+            label: 'NEXT',
+            borderColor: Colors.white.withValues(alpha: 0.4),
+            orbLevel: nextLevel,
+            angle: elapsedTime * 0.6,
