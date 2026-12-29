@@ -63,3 +63,8 @@ class PhysicsEngine {
 
   PhysicsEngine({this.callbacks = const EngineCallbacks()}) {
     seedForMode();
+    currentLevel = rng.nextInt(0, 4);
+    nextLevel = rng.nextInt(0, 4);
+  }
+
+  int get activeHighScore => isDailyMode ? highScoreDaily : highScoreClassic;
