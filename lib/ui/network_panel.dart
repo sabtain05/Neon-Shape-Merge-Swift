@@ -83,3 +83,8 @@ class GlobalNetworkPanel extends StatelessWidget {
                           line,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
+                          style: TextStyle(
+                            color: Colors.white.withValues(alpha: 0.8),
+                            fontSize: 10,
+                          ),
+                        ),
