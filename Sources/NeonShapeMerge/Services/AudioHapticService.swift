@@ -48,3 +48,8 @@ final class AudioHapticService: ObservableObject {
         delay: Double = 0
     ) {
         guard !isMuted else { return }
+        ensureAudioStarted()
+        guard audioStarted else { return }
+
+        let frameCount = AVAudioFrameCount(max(1, Int(sampleRate * duration)))
+        guard let format = AVAudioFormat(standardFormatWithSampleRate: sampleRate, channels: 1),
