@@ -583,3 +583,8 @@ class PhysicsEngine {
       final List<String> fields = entry.split(',');
       if (fields.length != 8) continue;
       final double? rx = double.tryParse(fields[0]);
+      final double? ry = double.tryParse(fields[1]);
+      final double? vx = double.tryParse(fields[2]);
+      final double? vy = double.tryParse(fields[3]);
+      final int? lvl = int.tryParse(fields[4]);
+      final double? ang = double.tryParse(fields[5]);
