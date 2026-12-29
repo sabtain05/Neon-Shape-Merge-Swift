@@ -38,3 +38,8 @@ enum OrbRenderer {
                 .init(color: baseCol.opacity(0.48 * alpha), location: 0.72),
                 .init(color: baseCol.opacity(0.95 * alpha), location: 1.0)
             ])
+            layer.fill(
+                Path(ellipseIn: bodyRect),
+                with: .radialGradient(bodyGradient, center: .zero, startRadius: 0, endRadius: sr)
+            )
+
