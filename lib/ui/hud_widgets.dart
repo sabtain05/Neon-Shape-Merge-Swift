@@ -143,3 +143,8 @@ class TopHudBar extends StatelessWidget {
       ),
     );
   }
+
+  Widget _buildRivalText() {
+    if (rival.name != null) {
+      return Text(
+        'RIVAL: +${rival.pointsNeeded} to pass ${rival.name}',
