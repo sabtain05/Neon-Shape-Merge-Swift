@@ -213,3 +213,8 @@ final class NetworkService: ObservableObject {
             if sc > 0 && sc <= 500_000 {
                 entries.append(LeaderboardEntry(id: key, name: name, score: sc))
             }
+        }
+        entries.sort { $0.score > $1.score }
+        return Array(entries.prefix(10))
+    }
+
