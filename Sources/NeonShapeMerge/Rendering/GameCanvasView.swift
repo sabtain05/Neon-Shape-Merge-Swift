@@ -68,3 +68,8 @@ struct GameCanvasView: View {
             Color(red: 5 / 255, green: 8 / 255, blue: 20 / 255)
         ])
         context.fill(
+            Path(boxRect),
+            with: .radialGradient(
+                bgGrad,
+                center: CGPoint(x: boxRect.midX, y: boxRect.midY),
+                startRadius: 0,
