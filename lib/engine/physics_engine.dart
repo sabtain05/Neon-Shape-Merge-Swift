@@ -458,3 +458,8 @@ class PhysicsEngine {
         floatingTexts.add(
           FloatingText(x: m.x, y: m.y, text: label, color: mCol, life: 1.0, maxLife: 1.0),
         );
+
+        if (m.nextLevel >= 6 || combo >= 3) {
+          hitstopTimer = math.max(hitstopTimer, 0.038);
+        }
+        if (m.nextLevel >= 7) {
