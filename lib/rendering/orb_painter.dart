@@ -73,3 +73,8 @@ void drawNeonOrb(
   if (flash > 0.01) {
     final Paint flashPaint = Paint()
       ..color = const Color(0xFFFFFFFF)
+          .withValues(alpha: (flash.clamp(0.0, 1.0) * alpha));
+    canvas.drawCircle(Offset.zero, sr, flashPaint);
+  }
+
+  canvas.restore();
