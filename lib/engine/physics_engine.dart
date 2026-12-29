@@ -213,3 +213,8 @@ class PhysicsEngine {
       dropTimer = math.max(0.0, dropTimer - clampedDt);
     }
 
+    if (hitstopTimer > 0.0) {
+      hitstopTimer -= clampedDt;
+    } else {
+      _accumulator += clampedDt;
+      while (_accumulator >= kFixedDt) {
