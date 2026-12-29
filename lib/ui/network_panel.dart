@@ -138,3 +138,8 @@ class GlobalNetworkPanel extends StatelessWidget {
         ],
       ),
     );
+  }
+}
+
+class _LeaderboardRow extends StatelessWidget {
+  final int rank;
