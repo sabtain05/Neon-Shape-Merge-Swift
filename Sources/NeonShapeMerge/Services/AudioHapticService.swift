@@ -98,3 +98,8 @@ final class AudioHapticService: ObservableObject {
         playTone(triangle: true, freqStart: f, freqEnd: f * 0.46, duration: 0.10, gain: 0.32)
     }
 
+    func playSwap() {
+        guard !isMuted else { return }
+        selectionFeedback.selectionChanged()
+        playTone(triangle: false, freqStart: 420, freqEnd: 680, duration: 0.08, gain: 0.28)
+    }
