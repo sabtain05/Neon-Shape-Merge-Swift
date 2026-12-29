@@ -368,3 +368,8 @@ final class PhysicsEngine: ObservableObject {
                             orbs[i].vx -= impX / orbs[i].mass
                             orbs[i].vy -= impY / orbs[i].mass
                             orbs[j].vx += impX / orbs[j].mass
+                            orbs[j].vy += impY / orbs[j].mass
+
+                            let vt = relVx * (-ny) + relVy * nx
+                            orbs[i].angVel += (vt / max(orbs[i].radius, 12.0)) * 0.08
+                            orbs[j].angVel -= (vt / max(orbs[j].radius, 12.0)) * 0.08
