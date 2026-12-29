@@ -208,3 +208,8 @@ final class NetworkService: ObservableObject {
         for (key, value) in data {
             guard let dict = value as? [String: Any] else { continue }
             let rawName = (dict["name"] as? String) ?? "Anon"
+            let name = String(rawName.prefix(15))
+            let sc = (dict["score"] as? NSNumber)?.intValue ?? 0
+            if sc > 0 && sc <= 500_000 {
+                entries.append(LeaderboardEntry(id: key, name: name, score: sc))
+            }
