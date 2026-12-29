@@ -233,3 +233,8 @@ final class NetworkService: ObservableObject {
         return Array(items.prefix(5).map(\.1))
     }
 
+    private func requestJson(
+        method: String,
+        urlString: String,
+        body: [String: Any]? = nil
+    ) async -> Any? {
