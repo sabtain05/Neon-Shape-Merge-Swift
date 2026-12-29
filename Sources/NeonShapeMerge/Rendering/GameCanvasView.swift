@@ -218,3 +218,6 @@ struct MiniOrbView: View {
                 alpha: alpha
             )
         }
+        .frame(width: dim, height: dim)
+    }
+}
