@@ -493,3 +493,8 @@ final class PhysicsEngine: ObservableObject {
         if isDailyMode && savedDay != activeDaySeed { return false }
 
         let savedCount = Int(parts[11]) ?? 0
+        guard savedCount > 0 && savedCount <= 120 else { return false }
+
+        var loaded: [Orb] = []
+        for entry in parts[12].split(separator: ";") where !entry.isEmpty {
+            let f = entry.split(separator: ",").map(String.init)
