@@ -378,3 +378,8 @@ class PhysicsEngine {
                   v1y: a.vy,
                   v2x: b.vx,
                   v2y: b.vy,
+                ),
+              );
+              continue;
+            }
+
