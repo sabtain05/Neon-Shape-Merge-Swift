@@ -158,3 +158,8 @@ class _GameScreenState extends State<GameScreen>
     final String? saved = _storage.getString(_boardKey(_engine.isDailyMode));
     if (saved != null && _engine.deserializeBoard(saved)) {
       return;
+    }
+    _engine.phase = GamePhase.title;
+  }
+
+  void _handleGameOver() {
