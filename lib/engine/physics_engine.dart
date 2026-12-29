@@ -78,3 +78,8 @@ class PhysicsEngine {
   }
 
   void seedForMode([DateTime? now]) {
+    activeDaySeed = utcDateSeed(now);
+    if (isDailyMode) {
+      rng.seed(activeDaySeed ^ 0x51A7F3C1);
+    } else {
+      final int ms = (now ?? DateTime.now()).millisecondsSinceEpoch;
