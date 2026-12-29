@@ -138,3 +138,6 @@ enum OrbRenderer {
             if i == 0 { path.move(to: pt) } else { path.addLine(to: pt) }
         }
         path.closeSubpath()
+        return path
+    }
+}
