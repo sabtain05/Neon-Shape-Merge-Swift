@@ -123,3 +123,8 @@ struct SlotBox: View {
             if orbLevel >= 0 {
                 MiniOrbView(level: orbLevel, radius: 12.5, angle: angle)
             } else {
+                Text("TAP")
+                    .font(.system(size: 9.5, weight: .bold))
+                    .foregroundColor(.white.opacity(0.35))
+                    .frame(height: 32)
+            }
