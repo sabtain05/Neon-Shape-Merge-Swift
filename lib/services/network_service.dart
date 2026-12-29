@@ -53,3 +53,8 @@ class NetworkService {
   void dispose() {
     _pollTimer?.cancel();
   }
+
+  String sanitizeName(String raw) {
+    final String cleaned = raw
+        .replaceAll(RegExp(r'[^a-zA-Z0-9 _-]'), '')
+        .trim();
