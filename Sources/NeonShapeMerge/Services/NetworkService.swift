@@ -253,3 +253,6 @@ final class NetworkService: ObservableObject {
             return try? JSONSerialization.jsonObject(with: data)
         } catch {
             return nil
+        }
+    }
+}
