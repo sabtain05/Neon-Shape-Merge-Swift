@@ -138,3 +138,8 @@ struct SlotBox: View {
         .cornerRadius(10)
 
         if let action {
+            Button(action: action) { content }
+                .buttonStyle(.plain)
+        } else {
+            content
+        }
