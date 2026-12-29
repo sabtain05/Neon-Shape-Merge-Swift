@@ -333,3 +333,8 @@ class _GameScreenState extends State<GameScreen>
               'NEON SHAPE-MERGE',
               textAlign: TextAlign.center,
               style: TextStyle(
+                color: kNeonCyan,
+                fontSize: 30,
+                fontWeight: FontWeight.w900,
+                letterSpacing: 1.4,
+                shadows: [Shadow(color: kNeonCyan, blurRadius: 18)],
