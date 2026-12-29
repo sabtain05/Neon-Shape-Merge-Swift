@@ -133,3 +133,8 @@ final class PhysicsEngine: ObservableObject {
         let r = GameConstants.levelRadii[currentLevel]
         let clampedX = min(max(hoverX, r + 5.0), GameConstants.boxWidth - r - 5.0)
         orbs.append(
+            Orb(
+                x: clampedX,
+                y: GameConstants.spawnOffsetY,
+                level: currentLevel,
+                radius: r,
