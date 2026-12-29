@@ -18,3 +18,8 @@ class GameCanvasPainter extends CustomPainter {
     final double scaleX = size.width / kBoxWidth;
     final double scaleY = size.height / kBoxHeight;
     final double scale = math.min(scaleX, scaleY);
+    final double offsetX = (size.width - kBoxWidth * scale) * 0.5;
+    final double offsetY = (size.height - kBoxHeight * scale) * 0.5;
+
+    double shakeX = 0.0;
+    double shakeY = 0.0;
