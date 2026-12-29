@@ -403,3 +403,8 @@ class PhysicsEngine {
               final double invM = (1.0 / a.mass) + (1.0 / b.mass);
               final double jImp = -(1.0 + kRestitution) * vn / invM;
               final double impX = nx * jImp;
+              final double impY = ny * jImp;
+
+              a.vx -= impX / a.mass;
+              a.vy -= impY / a.mass;
+              b.vx += impX / b.mass;
