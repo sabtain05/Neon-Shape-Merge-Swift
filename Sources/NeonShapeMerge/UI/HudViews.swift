@@ -68,3 +68,8 @@ struct TopHudBar: View {
     }
 
     @ViewBuilder
+    private var rivalLabel: some View {
+        if let name = rival.name {
+            Text("RIVAL: +\(rival.pointsNeeded) to pass \(name)")
+                .font(.system(size: 10, weight: .bold))
+                .foregroundColor(GameConstants.neonGold)
