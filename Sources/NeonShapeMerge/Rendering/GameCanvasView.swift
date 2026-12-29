@@ -108,3 +108,8 @@ struct GameCanvasView: View {
         if engine.dangerGlow > 0.01 {
             let pulse = 0.35 + 0.25 * sin(engine.elapsedTime * 10.0)
             let dangerRect = CGRect(x: 0, y: 0, width: GameConstants.boxWidth, height: GameConstants.boxHeight * 0.24)
+            let grad = Gradient(colors: [
+                GameConstants.dangerRed.opacity(min(engine.dangerGlow * pulse, 0.7)),
+                GameConstants.dangerRed.opacity(0)
+            ])
+            context.fill(
