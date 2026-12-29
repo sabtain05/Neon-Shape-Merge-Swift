@@ -23,3 +23,8 @@ class FeedbackService {
     if (_muted) return;
     HapticFeedback.selectionClick();
     SystemSound.play(SystemSoundType.click);
+  }
+
+  void playSwap() {
+    if (_muted) return;
+    HapticFeedback.selectionClick();
