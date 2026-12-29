@@ -78,3 +78,8 @@ class Shockwave {
   });
 }
 
+class FloatingText {
+  double x;
+  double y;
+  String text;
+  Color color;
