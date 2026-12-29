@@ -88,3 +88,8 @@ public struct GameView: View {
                 NameModalView(
                     text: $nameInput,
                     isEdit: nameModalIsEdit,
+                    onSave: { entered in
+                        showNameModal = false
+                        Task { await controller.network.registerProfile(entered) }
+                    },
+                    onSecondary: {
