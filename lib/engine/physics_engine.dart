@@ -418,3 +418,8 @@ class PhysicsEngine {
 
               final double imp = vn.abs();
               if (imp > 85.0) {
+                final double sq = math.min(0.22, imp / 1450.0);
+                a.squash = math.max(a.squash, sq);
+                b.squash = math.max(b.squash, sq);
+                if (imp > maxImpact) {
+                  maxImpact = imp;
