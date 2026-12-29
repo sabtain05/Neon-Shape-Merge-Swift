@@ -343,3 +343,8 @@ class _GameScreenState extends State<GameScreen>
             const SizedBox(height: 16),
             Text(
               'DRAG TO AIM  •  RELEASE TO DROP',
+              style: TextStyle(
+                color: Colors.white.withValues(alpha: 0.7),
+                fontSize: 12,
+                fontWeight: FontWeight.w600,
+                letterSpacing: 1.0,
