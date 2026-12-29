@@ -133,3 +133,8 @@ struct GameCanvasView: View {
             with: .color(GameConstants.dangerRed.opacity(min(max(alpha, 0), 1))),
             style: StrokeStyle(lineWidth: 2.5 + engine.dangerGlow * 1.5, lineCap: .round)
         )
+    }
+
+    private func drawGhostAim(in context: inout GraphicsContext) {
+        guard engine.phase == .playing, engine.dropTimer <= 0 else { return }
+        let r = GameConstants.levelRadii[engine.currentLevel]
