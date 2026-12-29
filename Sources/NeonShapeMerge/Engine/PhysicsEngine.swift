@@ -413,3 +413,8 @@ final class PhysicsEngine: ObservableObject {
                 if m.nextLevel >= 7 {
                     screenShake += Double(m.nextLevel - 6) * 4.5
                     callbacks.onHighTierMerge?(m.nextLevel + 1)
+                }
+
+                if m.nextLevel < 10 {
+                    if m.nextLevel > maxTierReached { maxTierReached = m.nextLevel }
+                    callbacks.onMerge?(m.nextLevel, combo)
