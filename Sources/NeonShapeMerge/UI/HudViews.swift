@@ -8,3 +8,8 @@ struct TopHudBar: View {
     let isMuted: Bool
     let holdLevel: Int
     let nextLevel: Int
+    let elapsedTime: Double
+    let onToggleMode: () -> Void
+    let onToggleMute: () -> Void
+    let onRestart: () -> Void
+    let onOpenName: () -> Void
