@@ -48,3 +48,8 @@ struct TopHudBar: View {
             }
 
             SlotBox(
+                label: holdLevel >= 0 ? "USE" : "HOLD",
+                borderColor: holdLevel >= 0 ? GameConstants.neonGold : GameConstants.neonCyan,
+                orbLevel: holdLevel,
+                angle: elapsedTime * 0.5,
+                action: onHoldSwap
