@@ -73,3 +73,8 @@ class _GameScreenState extends State<GameScreen>
   void initState() {
     super.initState();
     _feedback = FeedbackService(_storage);
+    _network = NetworkService(
+      _storage,
+      onUpdate: () {
+        if (mounted) setState(() {});
+      },
