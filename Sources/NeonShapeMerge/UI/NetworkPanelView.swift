@@ -73,3 +73,8 @@ struct NetworkPanelView: View {
             Text("A Sabtain Ali production")
                 .font(.system(size: 10, weight: .medium))
                 .foregroundColor(.white.opacity(0.42))
+                .padding(.top, 2)
+        }
+        .padding(.horizontal, 12)
+        .padding(.vertical, 7)
+        .frame(maxWidth: .infinity)
