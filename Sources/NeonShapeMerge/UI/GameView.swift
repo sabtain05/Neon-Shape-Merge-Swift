@@ -58,3 +58,8 @@ public struct GameView: View {
                                     controller.engine.dropCurrentOrb()
                                 }
                         )
+
+                        if controller.engine.phase == .title {
+                            titleOverlay
+                        } else if controller.engine.phase == .gameOver {
+                            gameOverOverlay
