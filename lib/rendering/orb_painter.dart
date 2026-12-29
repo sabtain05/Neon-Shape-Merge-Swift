@@ -103,3 +103,8 @@ void _drawTierGlyph(
     case 0:
       canvas.drawCircle(Offset.zero, r * 0.24, stroke);
     case 1:
+      canvas.drawCircle(Offset(-r * 0.25, 0), r * 0.12, fill);
+      canvas.drawCircle(Offset(r * 0.25, 0), r * 0.12, fill);
+    case 2:
+      _drawPolygon(canvas, r * 0.38, 3, stroke);
+    case 3:
