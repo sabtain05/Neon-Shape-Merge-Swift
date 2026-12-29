@@ -23,3 +23,8 @@ struct NetworkPanelView: View {
                         .foregroundColor(GameConstants.neonCyan)
                         .padding(.top, 3)
 
+                    if ticker.isEmpty {
+                        Text("Waiting for Tier 8+ merges...")
+                            .font(.system(size: 10))
+                            .foregroundColor(.white.opacity(0.45))
+                    } else {
