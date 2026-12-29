@@ -243,3 +243,8 @@ class NetworkService {
       final String text = raw.length > 44 ? raw.substring(0, 44) : raw;
       final int time = (v['time'] is num) ? (v['time'] as num).toInt() : 0;
       if (text.isNotEmpty) {
+        items.add(MapEntry(time, text));
+      }
+    }
+    items.sort((a, b) => b.key.compareTo(a.key));
+    return items.take(5).map((e) => e.value).toList(growable: false);
