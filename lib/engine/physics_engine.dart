@@ -113,3 +113,8 @@ class PhysicsEngine {
       final int retrieved = holdLevel;
       holdLevel = -1;
       queuedAfterNext = nextLevel;
+      nextLevel = currentLevel;
+      currentLevel = retrieved;
+      setAimX(hoverX);
+    }
+    callbacks.onBoardChanged?.call();
