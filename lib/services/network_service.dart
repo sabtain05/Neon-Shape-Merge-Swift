@@ -8,3 +8,8 @@ import '../engine/models.dart';
 import '../engine/prng.dart';
 import 'storage_service.dart';
 
+class RivalInfo {
+  final String? name;
+  final int pointsNeeded;
+  final bool isRankOne;
+
