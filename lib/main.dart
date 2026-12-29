@@ -303,3 +303,8 @@ class _GameScreenState extends State<GameScreen>
               elapsedTime: _engine.elapsedTime,
             ),
             GlobalNetworkPanel(
+              isDailyMode: _engine.isDailyMode,
+              totalPlayers: _network.totalPlayers,
+              playerId: _network.playerId,
+              board: _engine.isDailyMode
+                  ? _network.dailyBoard
