@@ -73,3 +73,8 @@ struct NameModalView: View {
             .background(Color(red: 15 / 255, green: 22 / 255, blue: 44 / 255).opacity(0.97))
             .overlay(
                 RoundedRectangle(cornerRadius: 16)
+                    .stroke(GameConstants.neonCyan.opacity(0.5), lineWidth: 1.2)
+            )
+            .cornerRadius(16)
+            .shadow(color: GameConstants.neonCyan.opacity(0.22), radius: 24)
+            .padding(.horizontal, 26)
