@@ -8,3 +8,8 @@ int _mul32(int a, int b) {
   return (((aLo * bLo) + (((aLo * bHi + aHi * bLo) & 0xFFFF) << 16))) & _mask32;
 }
 
+class Xoshiro128 {
+  final List<int> state = [
+    0x12345678,
+    0x9ABCDEF0,
+    0xFEDCBA98,
