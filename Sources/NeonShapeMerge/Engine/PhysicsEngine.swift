@@ -38,3 +38,8 @@ final class PhysicsEngine: ObservableObject {
     var queuedAfterNext: Int = -1
     var hoverX: Double = GameConstants.boxWidth * 0.5
     var dropTimer: Double = 0
+    var hitstopTimer: Double = 0
+    var combo: Int = 0
+    var comboTimer: Double = 0
+    var dangerGlow: Double = 0
+    var screenShake: Double = 0
