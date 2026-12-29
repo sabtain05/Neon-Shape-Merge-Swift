@@ -148,3 +148,8 @@ struct SlotBox: View {
 
 struct EvolutionRingBar: View {
     let maxTierReached: Int
+    let elapsedTime: Double
+
+    var body: some View {
+        HStack {
+            ForEach(0..<10, id: \.self) { i in
