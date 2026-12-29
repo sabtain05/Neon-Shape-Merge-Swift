@@ -33,3 +33,8 @@ class StorageService {
     return raw == null ? fallback : (int.tryParse(raw) ?? fallback);
   }
 
+  bool getBool(String key, [bool fallback = false]) {
+    final String? raw = _cache[key];
+    if (raw == null) return fallback;
+    return raw == '1' || raw == 'true';
+  }
