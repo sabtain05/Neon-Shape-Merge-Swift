@@ -148,3 +148,8 @@ class NetworkService {
     if (results[3] is Map<String, dynamic> &&
         !(results[3] as Map<String, dynamic>).containsKey('error')) {
       ticker = parseTickerData(results[3] as Map<String, dynamic>);
+    }
+    onUpdate?.call();
+  }
+
+  Future<void> submitScore(bool isDaily, int score) async {
