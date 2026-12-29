@@ -348,3 +348,8 @@ class PhysicsEngine {
       }
 
       for (int i = 0; i < orbs.length; i++) {
+        final Orb a = orbs[i];
+        if (a.dead) continue;
+        for (int j = i + 1; j < orbs.length; j++) {
+          final Orb b = orbs[j];
+          if (b.dead) continue;
