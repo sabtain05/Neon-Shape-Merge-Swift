@@ -158,3 +158,8 @@ struct EvolutionRingBar: View {
                     level: i,
                     radius: 5.5 + Double(i) * 0.72,
                     alpha: unlocked ? 1.0 : 0.25,
+                    angle: unlocked ? elapsedTime * 0.5 : 0.0
+                )
+                if i < 9 { Spacer(minLength: 0) }
+            }
+        }
