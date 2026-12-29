@@ -123,3 +123,8 @@ final class AudioHapticService: ObservableObject {
         else { mediumImpact.impactOccurred() }
         let idx = min(scale.count - 1, max(0, combo - 1))
         let pitch = scale[idx] * (1.0 - Double(min(level, 9)) * 0.025)
+        playTone(triangle: false, freqStart: pitch, freqEnd: pitch * 1.02, duration: 0.24, gain: 0.45)
+        playTone(triangle: true, freqStart: pitch * 1.5, freqEnd: pitch * 1.51, duration: 0.18, gain: 0.24, delay: 0.015)
+        if level >= 4 {
+            let subStart = 132.0 - Double(min(level, 9)) * 5.0
+            playTone(triangle: false, freqStart: subStart, freqEnd: 42.0, duration: 0.24, gain: 0.45)
