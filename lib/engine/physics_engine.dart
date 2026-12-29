@@ -463,3 +463,8 @@ class PhysicsEngine {
           hitstopTimer = math.max(hitstopTimer, 0.038);
         }
         if (m.nextLevel >= 7) {
+          screenShake += (m.nextLevel - 6) * 4.5;
+          callbacks.onHighTierMerge?.call(m.nextLevel + 1);
+        }
+
+        if (m.nextLevel < 10) {
