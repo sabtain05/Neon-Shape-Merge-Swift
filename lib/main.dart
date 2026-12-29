@@ -338,3 +338,8 @@ class _GameScreenState extends State<GameScreen>
                 fontWeight: FontWeight.w900,
                 letterSpacing: 1.4,
                 shadows: [Shadow(color: kNeonCyan, blurRadius: 18)],
+              ),
+            ),
+            const SizedBox(height: 16),
+            Text(
+              'DRAG TO AIM  •  RELEASE TO DROP',
