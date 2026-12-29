@@ -283,3 +283,8 @@ class _GameScreenState extends State<GameScreen>
                               _engine.dropCurrentOrb();
                             }
                           },
+                          child: CustomPaint(
+                            size: playSize,
+                            painter: GameCanvasPainter(engine: _engine),
+                          ),
+                        ),
