@@ -23,3 +23,8 @@ class RivalInfo {
 class NetworkService {
   final StorageService _storage;
   final math.Random _rand = math.Random();
+  final void Function()? onUpdate;
+
+  String playerId = '';
+  String username = '';
+  int totalPlayers = 0;
