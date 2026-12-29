@@ -163,3 +163,8 @@ class GameCanvasPainter extends CustomPainter {
   void _drawGhostAim(Canvas canvas) {
     if (engine.phase != GamePhase.playing || engine.dropTimer > 0.0) return;
     final double r = kLevelRadii[engine.currentLevel];
+    final double ghostY = engine.computeGhostY(engine.hoverX, r);
+    final Color curCol = kLevelColors[engine.currentLevel];
+
+    final Paint dashPaint = Paint()
+      ..color = curCol.withValues(alpha: 0.38)
