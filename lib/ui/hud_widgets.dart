@@ -33,3 +33,8 @@ class TopHudBar extends StatelessWidget {
     required this.onToggleMute,
     required this.onRestart,
     required this.onOpenName,
+    required this.onHoldSwap,
+  });
+
+  @override
+  Widget build(BuildContext context) {
