@@ -358,3 +358,8 @@ class PhysicsEngine {
           final double dy = b.y - a.y;
           final double dist2 = dx * dx + dy * dy;
           final double rSum = a.radius + b.radius;
+
+          if (dist2 < rSum * rSum) {
+            double dist = math.sqrt(dist2);
+            if (dist == 0.0) dist = 0.1;
+
