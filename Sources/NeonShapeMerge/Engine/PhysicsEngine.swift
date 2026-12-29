@@ -513,3 +513,8 @@ final class PhysicsEngine: ObservableObject {
                     angle: ang, angVel: angV
                 )
             )
+        }
+        guard !loaded.isEmpty else { return false }
+
+        orbs = loaded
+        score = max(0, Int(parts[1]) ?? 0)
