@@ -73,3 +73,8 @@ final class AudioHapticService: ObservableObject {
         let player = AVAudioPlayerNode()
         engine.attach(player)
         engine.connect(player, to: engine.mainMixerNode, format: format)
+
+        let startWork = { [weak self] in
+            player.scheduleBuffer(buffer) {
+                DispatchQueue.main.async {
+                    player.stop()
