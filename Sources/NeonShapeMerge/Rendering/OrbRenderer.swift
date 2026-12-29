@@ -53,3 +53,8 @@ enum OrbRenderer {
             )
 
             layer.drawLayer { glyphLayer in
+                glyphLayer.rotate(by: .radians(angle))
+                drawTierGlyph(in: &glyphLayer, radius: sr, level: level, alpha: alpha)
+            }
+
+            let rimWidth = max(1.4, sr * 0.075)
