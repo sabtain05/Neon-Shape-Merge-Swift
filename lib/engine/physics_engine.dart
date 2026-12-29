@@ -168,3 +168,8 @@ class PhysicsEngine {
     return true;
   }
 
+  double computeGhostY(double x, double r) {
+    double bestY = kBoxHeight - r;
+    for (final orb in orbs) {
+      if (orb.dead) continue;
+      final double dx = x - orb.x;
