@@ -13,3 +13,8 @@ struct EngineCallbacks {
     var onBoardChanged: (() -> Void)?
 }
 
+@MainActor
+final class PhysicsEngine: ObservableObject {
+    @Published var phase: GamePhase = .title
+    @Published var isDailyMode: Bool = false
+    @Published var score: Int = 0
