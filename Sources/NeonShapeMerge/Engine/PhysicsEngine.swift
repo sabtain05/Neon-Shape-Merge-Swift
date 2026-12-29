@@ -128,3 +128,8 @@ final class PhysicsEngine: ObservableObject {
     }
 
     @discardableResult
+    func dropCurrentOrb() -> Bool {
+        guard phase == .playing, dropTimer <= 0 else { return false }
+        let r = GameConstants.levelRadii[currentLevel]
+        let clampedX = min(max(hoverX, r + 5.0), GameConstants.boxWidth - r - 5.0)
+        orbs.append(
