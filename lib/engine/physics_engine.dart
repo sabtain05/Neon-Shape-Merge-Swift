@@ -593,3 +593,8 @@ class PhysicsEngine {
       if (rx == null || ry == null || vx == null || vy == null ||
           lvl == null || ang == null || angV == null || armedInt == null) {
         continue;
+      }
+      if (lvl >= 0 && lvl < 10) {
+        final double r = kLevelRadii[lvl];
+        loaded.add(
+          Orb(
