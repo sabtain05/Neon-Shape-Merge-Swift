@@ -123,3 +123,8 @@ struct GameCanvasView: View {
         let alpha = 0.5 + 0.45 * sin(engine.elapsedTime * (4.0 + engine.dangerGlow * 10.0))
         var path = Path()
         var x = 0.0
+        while x < GameConstants.boxWidth {
+            path.move(to: CGPoint(x: x, y: GameConstants.dangerOffsetY))
+            path.addLine(to: CGPoint(x: min(x + 12.0, GameConstants.boxWidth), y: GameConstants.dangerOffsetY))
+            x += 22.0
+        }
