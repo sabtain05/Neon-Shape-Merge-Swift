@@ -118,3 +118,8 @@ class PhysicsEngine {
       setAimX(hoverX);
     }
     callbacks.onBoardChanged?.call();
+  }
+
+  void reset({DateTime? now}) {
+    orbs.clear();
+    particles.clear();
