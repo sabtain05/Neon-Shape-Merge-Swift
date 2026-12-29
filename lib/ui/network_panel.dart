@@ -3,3 +3,8 @@ import 'package:flutter/material.dart';
 import '../engine/constants.dart';
 import '../engine/models.dart';
 
+class GlobalNetworkPanel extends StatelessWidget {
+  final bool isDailyMode;
+  final int totalPlayers;
+  final String playerId;
+  final List<LeaderboardEntry> board;
