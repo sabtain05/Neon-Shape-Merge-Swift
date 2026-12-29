@@ -18,3 +18,8 @@ const Color kBgColor = Color(0xFF0A0F1E);
 const Color kPanelBg = Color(0xFF0F1428);
 const Color kBoxBorderBg = Color(0xFF283C64);
 const Color kNeonCyan = Color(0xFF00FFFF);
+const Color kNeonGold = Color(0xFFFFD700);
+const Color kDangerRed = Color(0xFFFF1E38);
+
+const List<Color> kLevelColors = [
+  Color(0xFF00FFFF),
