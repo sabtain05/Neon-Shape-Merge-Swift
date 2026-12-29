@@ -53,3 +53,8 @@ final class NetworkService: ObservableObject {
 
     func getOrCreatePlayerId() -> String {
         if let saved = storage.string(forKey: "neon_player_id"),
+           saved.count >= 6 && saved.count <= 32 {
+            return saved
+        }
+        let ts = String(Int(Date().timeIntervalSince1970 * 1000), radix: 36)
+        let salt = String(UInt32.random(in: 1000...UInt32.max), radix: 36)
