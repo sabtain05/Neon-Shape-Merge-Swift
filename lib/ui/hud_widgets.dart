@@ -148,3 +148,8 @@ class TopHudBar extends StatelessWidget {
     if (rival.name != null) {
       return Text(
         'RIVAL: +${rival.pointsNeeded} to pass ${rival.name}',
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: const TextStyle(
+          color: kNeonGold,
+          fontSize: 11,
