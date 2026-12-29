@@ -238,3 +238,8 @@ class NetworkService {
   static List<String> parseTickerData(Map<String, dynamic> data) {
     final List<MapEntry<int, String>> items = [];
     for (final v in data.values) {
+      if (v is! Map<String, dynamic>) continue;
+      final String raw = (v['text'] ?? '').toString();
+      final String text = raw.length > 44 ? raw.substring(0, 44) : raw;
+      final int time = (v['time'] is num) ? (v['time'] as num).toInt() : 0;
+      if (text.isNotEmpty) {
