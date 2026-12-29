@@ -178,3 +178,8 @@ class PhysicsEngine {
         final double dy = math.sqrt(math.max(0.0, rSum * rSum - dx * dx));
         final double candY = orb.y - dy;
         if (candY < bestY) bestY = candY;
+      }
+    }
+    return bestY.clamp(kSpawnOffsetY, kBoxHeight - r);
+  }
+
