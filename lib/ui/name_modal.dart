@@ -13,3 +13,8 @@ Future<String?> showNeonNameModal(
   return showDialog<String>(
     context: context,
     barrierDismissible: isEdit,
+    barrierColor: const Color(0xCC060A16),
+    builder: (ctx) {
+      return Dialog(
+        backgroundColor: const Color(0xF50F162C),
+        shape: RoundedRectangleBorder(
