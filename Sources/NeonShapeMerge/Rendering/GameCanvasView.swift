@@ -153,3 +153,8 @@ struct GameCanvasView: View {
         let ringRect = CGRect(x: engine.hoverX - r, y: ghostY - r, width: r * 2, height: r * 2)
         context.stroke(Path(ellipseIn: ringRect), with: .color(curCol.opacity(0.34)), lineWidth: 2.2)
     }
+
+    private func drawShockwaves(in context: inout GraphicsContext) {
+        context.drawLayer { layer in
+            layer.blendMode = .plusLighter
+            for sw in engine.shockwaves {
