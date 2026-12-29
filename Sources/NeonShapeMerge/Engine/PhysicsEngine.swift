@@ -228,3 +228,8 @@ final class PhysicsEngine: ObservableObject {
         if hitRedLine {
             triggerGameOver()
             return
+        }
+
+        let targetGlow = min(max(1.0 - closestDist / 120.0, 0.0), 1.0)
+        dangerGlow += (targetGlow - dangerGlow) * (clampedDt * 8.0)
+        updateVfx(dt: clampedDt)
