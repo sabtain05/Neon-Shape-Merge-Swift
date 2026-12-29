@@ -338,3 +338,8 @@ class PhysicsEngine {
           final double targetAngVel = c.vx / math.max(c.radius, 12.0);
           c.angVel = c.angVel + (targetAngVel - c.angVel) * 0.15;
           if (imp > 95.0) {
+            c.squash = math.min(0.26, imp / 1300.0);
+            if (imp > maxImpact) {
+              maxImpact = imp;
+              maxImpactLvl = c.level;
+            }
