@@ -213,3 +213,8 @@ final class PhysicsEngine: ObservableObject {
 
             if !orbs[i].dead {
                 if !orbs[i].armed && (orbs[i].y - orbs[i].radius > GameConstants.dangerOffsetY + 4.0) {
+                    orbs[i].armed = true
+                }
+                if orbs[i].armed {
+                    let distToLine = (orbs[i].y - orbs[i].radius) - GameConstants.dangerOffsetY
+                    if distToLine < closestDist { closestDist = distToLine }
