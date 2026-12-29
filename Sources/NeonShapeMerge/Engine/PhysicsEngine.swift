@@ -313,3 +313,8 @@ final class PhysicsEngine: ObservableObject {
 
             let count = orbs.count
             for i in 0..<count where !orbs[i].dead {
+                for j in (i + 1)..<count where !orbs[j].dead {
+                    let dx = orbs[j].x - orbs[i].x
+                    let dy = orbs[j].y - orbs[i].y
+                    let dist2 = dx * dx + dy * dy
+                    let rSum = orbs[i].radius + orbs[j].radius
