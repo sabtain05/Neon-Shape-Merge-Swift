@@ -333,3 +333,8 @@ class PhysicsEngine {
           final double imp = c.vy.abs();
           c.y = kBoxHeight - c.radius;
           c.vy *= -kRestitution;
+          c.vx *= kFriction;
+          c.armed = true;
+          final double targetAngVel = c.vx / math.max(c.radius, 12.0);
+          c.angVel = c.angVel + (targetAngVel - c.angVel) * 0.15;
+          if (imp > 95.0) {
