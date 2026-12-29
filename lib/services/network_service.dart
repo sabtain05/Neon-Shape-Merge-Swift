@@ -18,3 +18,8 @@ class RivalInfo {
     this.pointsNeeded = 0,
     this.isRankOne = false,
   });
+}
+
+class NetworkService {
+  final StorageService _storage;
+  final math.Random _rand = math.Random();
