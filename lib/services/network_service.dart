@@ -48,3 +48,8 @@ class NetworkService {
       const Duration(seconds: 15),
       (_) => unawaited(fetchNetworkData()),
     );
+  }
+
+  void dispose() {
+    _pollTimer?.cancel();
+  }
