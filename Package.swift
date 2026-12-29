@@ -8,3 +8,8 @@ let package = Package(
     ],
     products: [
         .library(
+            name: "NeonShapeMerge",
+            targets: ["NeonShapeMerge"]
+        )
+    ],
+    targets: [
