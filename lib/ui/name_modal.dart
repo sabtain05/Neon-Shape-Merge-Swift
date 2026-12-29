@@ -88,3 +88,8 @@ Future<String?> showNeonNameModal(
                     onPressed: () {
                       Navigator.of(ctx).pop(isEdit ? null : '');
                     },
+                    child: Text(isEdit ? 'CANCEL' : 'GUEST'),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: ElevatedButton(
