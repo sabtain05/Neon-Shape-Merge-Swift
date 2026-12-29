@@ -148,3 +148,8 @@ class GameCanvasPainter extends CustomPainter {
         0.45 * math.sin(engine.elapsedTime * (4.0 + engine.dangerGlow * 10.0));
     final Paint linePaint = Paint()
       ..color = kDangerRed.withValues(alpha: alpha.clamp(0.0, 1.0))
+      ..strokeWidth = 2.5 + engine.dangerGlow * 1.5
+      ..strokeCap = StrokeCap.round;
+    for (double x = 0.0; x < kBoxWidth; x += 22.0) {
+      final double endX = math.min(x + 12.0, kBoxWidth);
+      canvas.drawLine(
