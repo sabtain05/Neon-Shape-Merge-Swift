@@ -38,3 +38,8 @@ struct Shockwave {
     var x: Double
     var y: Double
     var radius: Double
+    var maxRadius: Double
+    var color: Color
+    var life: Double
+    var maxLife: Double
+}
