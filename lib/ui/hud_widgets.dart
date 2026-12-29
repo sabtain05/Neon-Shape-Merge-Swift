@@ -168,3 +168,8 @@ class TopHudBar extends StatelessWidget {
       );
     }
     return const SizedBox(height: 13);
+  }
+}
+
+class _PillButton extends StatelessWidget {
+  final String label;
