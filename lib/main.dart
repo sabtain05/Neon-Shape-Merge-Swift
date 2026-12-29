@@ -78,3 +78,8 @@ class _GameScreenState extends State<GameScreen>
       onUpdate: () {
         if (mounted) setState(() {});
       },
+    );
+    _engine = PhysicsEngine(
+      callbacks: EngineCallbacks(
+        onDrop: _feedback.playDrop,
+        onSwap: _feedback.playSwap,
