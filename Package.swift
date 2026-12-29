@@ -29,3 +29,5 @@ let package = Package(
         )
     ]
 )
+
+// Pure Swift iOS package
