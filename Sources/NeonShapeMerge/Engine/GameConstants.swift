@@ -33,3 +33,7 @@ enum GameConstants {
         Color.white
     ]
 
+    static let levelRadii: [Double] = [
+        16.0, 21.0, 27.0, 35.0, 46.0, 60.0, 78.0, 101.0, 131.0, 170.0
+    ]
+}
