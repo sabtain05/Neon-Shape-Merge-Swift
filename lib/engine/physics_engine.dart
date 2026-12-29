@@ -543,3 +543,8 @@ class PhysicsEngine {
         y: y,
         radius: 12.0,
         maxRadius: maxR,
+        color: color,
+        life: life,
+        maxLife: life,
+      ),
+    );
