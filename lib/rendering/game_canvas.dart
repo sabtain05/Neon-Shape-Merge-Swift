@@ -243,3 +243,8 @@ class GameCanvasPainter extends CustomPainter {
         ),
       )
         ..textDirection = TextDirection.ltr
+        ..layout();
+      tp.paint(canvas, Offset(t.x - tp.width * 0.5, t.y - tp.height * 0.5));
+    }
+  }
+
