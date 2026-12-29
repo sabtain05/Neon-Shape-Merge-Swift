@@ -58,3 +58,8 @@ struct MergeEvent {
     let y: Double
     let nextLevel: Int
     let v1x: Double
+    let v1y: Double
+    let v2x: Double
+    let v2y: Double
+}
+
