@@ -28,3 +28,8 @@ class Orb {
     required this.mass,
     this.dead = false,
     this.armed = false,
+    this.scaleAnim = 0.0,
+    this.angle = 0.0,
+    this.angVel = 0.0,
+    this.squash = 0.0,
+    this.flash = 0.0,
