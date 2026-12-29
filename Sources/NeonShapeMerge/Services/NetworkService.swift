@@ -113,3 +113,8 @@ final class NetworkService: ObservableObject {
         )
         async let classicRes = requestJson(
             method: "GET",
+            urlString: "\(GameConstants.firebaseDbUrl)/leaderboard_classic.json?orderBy=%22score%22&limitToLast=10"
+        )
+        async let dailyRes = requestJson(
+            method: "GET",
+            urlString: "\(GameConstants.firebaseDbUrl)/leaderboard_daily/\(dayKey).json?orderBy=%22score%22&limitToLast=10"
