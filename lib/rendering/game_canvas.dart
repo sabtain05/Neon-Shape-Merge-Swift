@@ -173,3 +173,8 @@ class GameCanvasPainter extends CustomPainter {
 
     for (double y = kSpawnOffsetY + r; y < ghostY - r; y += 18.0) {
       final double segEnd = math.min(y + 9.0, ghostY - r);
+      canvas.drawLine(
+        Offset(engine.hoverX, y),
+        Offset(engine.hoverX, segEnd),
+        dashPaint,
+      );
