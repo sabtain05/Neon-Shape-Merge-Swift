@@ -113,3 +113,8 @@ class _GameScreenState extends State<GameScreen>
 
   @override
   void dispose() {
+    _ticker.dispose();
+    _network.dispose();
+    super.dispose();
+  }
+
