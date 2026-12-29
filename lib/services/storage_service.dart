@@ -23,3 +23,8 @@ class StorageService {
       }
     } catch (_) {
       // Fallback to in-memory cache if filesystem is unavailable.
+    }
+  }
+
+  String? getString(String key) => _cache[key];
+
