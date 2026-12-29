@@ -303,3 +303,8 @@ class PhysicsEngine {
 
         if (c.x - c.radius < 0.0) {
           final double imp = c.vx.abs();
+          c.x = c.radius;
+          c.vx *= -kRestitution;
+          c.vy *= kFriction;
+          c.angVel -= c.vy / math.max(c.radius * 2.5, 12.0) * 0.2;
+          if (imp > 85.0) {
