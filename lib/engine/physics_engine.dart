@@ -23,3 +23,8 @@ class EngineCallbacks {
     this.onMerge,
     this.onSupernova,
     this.onGameOver,
+    this.onHighScore,
+    this.onHighTierMerge,
+    this.onBoardChanged,
+  });
+}
