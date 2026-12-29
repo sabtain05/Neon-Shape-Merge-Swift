@@ -153,3 +153,8 @@ class _LeaderboardRow extends StatelessWidget {
   });
 
   @override
+  Widget build(BuildContext context) {
+    final Color col = isSelf
+        ? kNeonCyan
+        : (rank == 1 ? kNeonGold : Colors.white.withValues(alpha: 0.9));
+    return Padding(
