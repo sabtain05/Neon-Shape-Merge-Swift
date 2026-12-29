@@ -483,3 +483,8 @@ final class PhysicsEngine: ObservableObject {
             out += String(format: "%.2f,%.2f,%.2f,%.2f,%d,%.3f,%.3f,%d;", c.x, c.y, c.vx, c.vy, c.level, c.angle, c.angVel, c.armed ? 1 : 0)
         }
         return out
+    }
+
+    @discardableResult
+    func deserializeBoard(_ raw: String) -> Bool {
+        let parts = raw.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
