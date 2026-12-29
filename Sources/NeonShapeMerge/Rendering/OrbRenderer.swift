@@ -28,3 +28,8 @@ enum OrbRenderer {
                 halo.addFilter(.blur(radius: sr * 0.36))
                 halo.fill(
                     Path(ellipseIn: haloRect),
+                    with: .color(baseCol.opacity(0.42 * alpha))
+                )
+            }
+
+            let bodyRect = CGRect(x: -sr, y: -sr, width: sr * 2, height: sr * 2)
