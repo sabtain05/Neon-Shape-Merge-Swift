@@ -123,3 +123,8 @@ class TopHudBar extends StatelessWidget {
                 ],
               ),
             ],
+          ),
+          const SizedBox(width: 8),
+          _SlotBox(
+            label: holdLevel >= 0 ? 'USE' : 'HOLD',
+            borderColor: holdLevel >= 0 ? kNeonGold : kNeonCyan,
