@@ -58,3 +58,8 @@ class NetworkService {
     final String cleaned = raw
         .replaceAll(RegExp(r'[^a-zA-Z0-9 _-]'), '')
         .trim();
+    if (cleaned.isNotEmpty) {
+      return cleaned.length > 15 ? cleaned.substring(0, 15) : cleaned;
+    }
+    return 'Guest_${100 + _rand.nextInt(900)}';
+  }
