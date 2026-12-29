@@ -163,3 +163,8 @@ struct GameCanvasView: View {
                 layer.stroke(Path(ellipseIn: rect), with: .color(sw.color.opacity(a * 0.78)), lineWidth: max(1.5, 5.0 * a))
             }
         }
+    }
+
+    private func drawParticles(in context: inout GraphicsContext) {
+        context.drawLayer { layer in
+            layer.blendMode = .plusLighter
