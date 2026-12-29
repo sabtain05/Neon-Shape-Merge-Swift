@@ -43,3 +43,8 @@ struct Shockwave {
     var life: Double
     var maxLife: Double
 }
+
+struct FloatingText {
+    var x: Double
+    var y: Double
+    var text: String
