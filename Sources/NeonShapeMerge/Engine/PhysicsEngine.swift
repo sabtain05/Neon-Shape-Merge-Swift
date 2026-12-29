@@ -138,3 +138,8 @@ final class PhysicsEngine: ObservableObject {
                 y: GameConstants.spawnOffsetY,
                 level: currentLevel,
                 radius: r,
+                mass: r * r,
+                angVel: Double.random(in: -15...15) * 0.05,
+                squash: 0.18,
+                flash: 0.25
+            )
