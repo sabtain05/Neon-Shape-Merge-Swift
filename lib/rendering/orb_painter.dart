@@ -38,3 +38,8 @@ void drawNeonOrb(
     0.26,
   )!;
   final Paint bodyPaint = Paint()
+    ..shader = RadialGradient(
+      colors: [
+        coreDark.withValues(alpha: alpha),
+        baseCol.withValues(alpha: (0.48 * alpha).clamp(0.0, 1.0)),
+        baseCol.withValues(alpha: (0.94 * alpha).clamp(0.0, 1.0)),
