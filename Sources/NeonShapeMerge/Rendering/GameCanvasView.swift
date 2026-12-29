@@ -203,3 +203,8 @@ struct GameCanvasView: View {
 struct MiniOrbView: View {
     let level: Int
     let radius: Double
+    var alpha: Double = 1.0
+    var angle: Double = 0.0
+
+    var body: some View {
+        let dim = radius * 2.6
