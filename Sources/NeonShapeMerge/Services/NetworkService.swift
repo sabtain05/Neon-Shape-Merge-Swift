@@ -223,3 +223,8 @@ final class NetworkService: ObservableObject {
         for value in data.values {
             guard let dict = value as? [String: Any] else { continue }
             let raw = (dict["text"] as? String) ?? ""
+            let text = String(raw.prefix(44))
+            let time = (dict["time"] as? NSNumber)?.intValue ?? 0
+            if !text.isEmpty {
+                items.append((time, text))
+            }
