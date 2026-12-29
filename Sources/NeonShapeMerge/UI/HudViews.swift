@@ -153,3 +153,8 @@ struct EvolutionRingBar: View {
     var body: some View {
         HStack {
             ForEach(0..<10, id: \.self) { i in
+                let unlocked = i <= maxTierReached
+                MiniOrbView(
+                    level: i,
+                    radius: 5.5 + Double(i) * 0.72,
+                    alpha: unlocked ? 1.0 : 0.25,
