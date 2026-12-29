@@ -293,3 +293,8 @@ class PhysicsEngine {
     int maxImpactLvl = 0;
 
     for (int step = 0; step < kSubsteps; step++) {
+      for (final c in orbs) {
+        if (c.dead) continue;
+        c.vy += kGravity * sdt;
+        c.x += c.vx * sdt;
+        c.y += c.vy * sdt;
