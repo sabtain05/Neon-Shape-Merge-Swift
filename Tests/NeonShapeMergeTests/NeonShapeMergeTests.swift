@@ -43,3 +43,8 @@ final class NeonShapeMergeTests: XCTestCase {
         ]
 
         engine.stepPhysics(dt: GameConstants.fixedDt)
+        XCTAssertTrue(supernovaTriggered)
+        XCTAssertTrue(engine.orbs.isEmpty)
+        XCTAssertEqual(engine.score, 11000)
+    }
+
