@@ -43,3 +43,8 @@ class GameCanvasPainter extends CustomPainter {
     _drawDangerLine(canvas);
     _drawGhostAim(canvas);
 
+    for (final orb in engine.orbs) {
+      drawNeonOrb(
+        canvas,
+        center: Offset(orb.x, orb.y),
+        radius: orb.radius,
