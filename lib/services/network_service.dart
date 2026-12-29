@@ -83,3 +83,8 @@ class NetworkService {
       await registerProfile(savedName);
       return true;
     }
+    return false;
+  }
+
+  Future<void> registerProfile(String rawName) async {
+    playerId = await getOrCreatePlayerId();
