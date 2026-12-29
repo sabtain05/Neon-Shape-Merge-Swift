@@ -153,3 +153,8 @@ final class NetworkService: ObservableObject {
             : "/leaderboard_classic/\(playerId).json"
 
         let res = await requestJson(
+            method: "PUT",
+            urlString: "\(GameConstants.firebaseDbUrl)\(path)",
+            body: [
+                "name": username,
+                "score": score,
