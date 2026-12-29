@@ -253,3 +253,8 @@ class _GameScreenState extends State<GameScreen>
                       constraints.maxHeight,
                     );
                     return Stack(
+                      children: [
+                        GestureDetector(
+                          behavior: HitTestBehavior.opaque,
+                          onPanDown: (details) {
+                            if (_engine.phase == GamePhase.playing) {
