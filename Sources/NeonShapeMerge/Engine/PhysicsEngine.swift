@@ -508,3 +508,8 @@ final class PhysicsEngine: ObservableObject {
             loaded.append(
                 Orb(
                     x: rx, y: ry, vx: vx, vy: vy,
+                    level: lvl, radius: r, mass: r * r,
+                    armed: armedInt != 0, scaleAnim: 1.0,
+                    angle: ang, angVel: angV
+                )
+            )
