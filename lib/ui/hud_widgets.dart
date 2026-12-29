@@ -268,3 +268,8 @@ class _SlotBox extends StatelessWidget {
   }
 }
 
+class EvolutionRingBar extends StatelessWidget {
+  final int maxTierReached;
+  final double elapsedTime;
+
+  const EvolutionRingBar({
