@@ -243,3 +243,8 @@ class _SlotBox extends StatelessWidget {
                 color: borderColor,
                 fontSize: 9,
                 fontWeight: FontWeight.w800,
+              ),
+            ),
+            const SizedBox(height: 3),
+            if (orbLevel >= 0)
+              MiniOrbWidget(
