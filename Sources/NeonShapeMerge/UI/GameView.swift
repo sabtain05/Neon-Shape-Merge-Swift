@@ -138,3 +138,8 @@ public struct GameView: View {
     private var gameOverOverlay: some View {
         ZStack {
             Color.black.opacity(0.80)
+            VStack(spacing: 12) {
+                Text("GAME OVER")
+                    .font(.system(size: 34, weight: .black, design: .rounded))
+                    .foregroundColor(GameConstants.dangerRed)
+                Text(controller.engine.isDailyMode ? "DAILY FINAL SCORE" : "FINAL SCORE")
