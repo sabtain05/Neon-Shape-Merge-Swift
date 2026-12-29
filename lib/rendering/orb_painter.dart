@@ -163,3 +163,6 @@ void _drawStar(
       path.lineTo(px, py);
     }
   }
+  path.close();
+  canvas.drawPath(path, paint);
+}
