@@ -43,3 +43,8 @@ struct NetworkPanelView: View {
                         .font(.system(size: 11, weight: .heavy))
                         .foregroundColor(modeCol)
                         .padding(.bottom, 1)
+
+                    if board.isEmpty {
+                        Text("No scores yet")
+                            .font(.system(size: 11))
+                            .foregroundColor(.white.opacity(0.5))
