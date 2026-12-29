@@ -173,3 +173,8 @@ class _LeaderboardRow extends StatelessWidget {
                     ? FontWeight.w800
                     : FontWeight.w500,
               ),
+            ),
+          ),
+          Text(
+            '${entry.score}',
+            style: TextStyle(
