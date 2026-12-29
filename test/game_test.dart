@@ -88,3 +88,8 @@ void main() {
     engine.holdLevel = 3;
     engine.orbs.add(
       Orb(
+        x: 220,
+        y: 540,
+        vx: 12,
+        vy: -40,
+        level: 2,
