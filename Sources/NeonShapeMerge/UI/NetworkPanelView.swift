@@ -8,3 +8,8 @@ struct NetworkPanelView: View {
     let ticker: [String]
 
     var body: some View {
+        let modeCol = isDailyMode ? GameConstants.neonGold : GameConstants.neonCyan
+        VStack(spacing: 4) {
+            HStack(alignment: .top, spacing: 10) {
+                VStack(alignment: .leading, spacing: 3) {
+                    Text("GLOBAL NETWORK")
