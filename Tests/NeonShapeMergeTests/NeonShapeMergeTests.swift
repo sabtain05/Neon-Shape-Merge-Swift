@@ -78,3 +78,8 @@ final class NeonShapeMergeTests: XCTestCase {
             Orb(x: 220, y: 540, vx: 12, vy: -40, level: 2, radius: r, mass: r * r, armed: true, scaleAnim: 1.0)
         ]
         let raw = engine.serializeBoard()
+
+        let restored = PhysicsEngine()
+        XCTAssertTrue(restored.deserializeBoard(raw))
+        XCTAssertEqual(restored.score, 1240)
+        XCTAssertEqual(restored.holdLevel, 3)
