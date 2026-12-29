@@ -348,3 +348,8 @@ class _GameScreenState extends State<GameScreen>
                 fontSize: 12,
                 fontWeight: FontWeight.w600,
                 letterSpacing: 1.0,
+              ),
+            ),
+            const SizedBox(height: 22),
+            const Text(
+              'TAP TO START',
