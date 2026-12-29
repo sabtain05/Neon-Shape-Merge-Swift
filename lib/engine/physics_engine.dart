@@ -448,3 +448,8 @@ class PhysicsEngine {
         final Color mCol = kLevelColors[math.min(m.nextLevel - 1, 9)];
         _spawnParticles(m.x, m.y, mCol, 18 + m.nextLevel * 3, 1.0 + m.nextLevel * 0.06);
         _spawnShockwave(
+          m.x,
+          m.y,
+          kLevelRadii[math.min(m.nextLevel, 9)] * 2.5 + 40.0,
+          mCol,
+          0.42 + m.nextLevel * 0.03,
