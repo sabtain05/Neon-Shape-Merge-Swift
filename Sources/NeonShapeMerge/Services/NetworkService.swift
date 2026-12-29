@@ -168,3 +168,8 @@ final class NetworkService: ObservableObject {
         }
     }
 
+    func pushMergeTicker(tier: Int) async {
+        guard !username.isEmpty else { return }
+        let now = Date()
+        let msg = tier >= 10
+            ? "\(username) hit SUPERNOVA!"
