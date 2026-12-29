@@ -193,3 +193,8 @@ class GameCanvasPainter extends CustomPainter {
       final Paint paint = Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = math.max(1.5, 5.0 * a)
+        ..blendMode = BlendMode.plus
+        ..color = sw.color.withValues(alpha: (a * 0.78).clamp(0.0, 1.0));
+      canvas.drawCircle(Offset(sw.x, sw.y), sw.radius, paint);
+    }
+  }
