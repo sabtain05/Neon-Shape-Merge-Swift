@@ -188,3 +188,8 @@ final class PhysicsEngine: ObservableObject {
         if screenShake > 0 { screenShake = max(0, screenShake - clampedDt * 55.0) }
         if comboTimer > 0 {
             comboTimer -= clampedDt
+            if comboTimer <= 0 { combo = 0 }
+        }
+        if dropTimer > 0 { dropTimer = max(0, dropTimer - clampedDt) }
+
+        if hitstopTimer > 0 {
