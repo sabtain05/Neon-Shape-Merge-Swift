@@ -78,3 +78,8 @@ struct GameCanvasView: View {
         )
 
         var gridPath = Path()
+        let cols = 12
+        let rows = 15
+        for i in 1..<cols {
+            let x = Double(i) * (GameConstants.boxWidth / Double(cols))
+            gridPath.move(to: CGPoint(x: x, y: 0))
