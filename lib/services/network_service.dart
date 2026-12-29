@@ -278,3 +278,4 @@ class NetworkService {
       client.close(force: true);
     }
   }
+}
