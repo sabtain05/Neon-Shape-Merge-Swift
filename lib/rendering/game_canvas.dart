@@ -98,3 +98,8 @@ class GameCanvasPainter extends CustomPainter {
     const double cellH = kBoxHeight / rows;
 
     final Paint gridPaint = Paint()
+      ..color = kNeonCyan.withValues(alpha: 0.08)
+      ..strokeWidth = 1.2;
+
+    for (int i = 1; i < cols; i++) {
+      final double x = i * cellW;
