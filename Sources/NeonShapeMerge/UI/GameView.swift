@@ -158,3 +158,8 @@ public struct GameView: View {
             controller.restart()
         }
     }
+
+    private func toBoxX(_ localX: CGFloat, in size: CGSize) -> Double {
+        let scale = min(size.width / GameConstants.boxWidth, size.height / GameConstants.boxHeight)
+        let offsetX = (size.width - GameConstants.boxWidth * scale) * 0.5
+        return (Double(localX) - Double(offsetX)) / max(Double(scale), 0.001)
