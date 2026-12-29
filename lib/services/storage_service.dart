@@ -8,3 +8,8 @@ class StorageService {
   Future<void> init([Directory? baseDir]) async {
     try {
       final Directory dir = baseDir ?? Directory.systemTemp;
+      final File target = File('${dir.path}/neon_shape_merge_store.json');
+      _file = target;
+      if (await target.exists()) {
+        final String raw = await target.readAsString();
+        final dynamic decoded = jsonDecode(raw);
